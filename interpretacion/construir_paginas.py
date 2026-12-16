@@ -52,7 +52,14 @@ def matrix_html(path):
 <details><summary>Denominaciones de los doce sectores</summary><ul>{glossary}</ul></details></section>'''
 
 
-def public_link(href):
+def public_link(href, portatil):
+    fuente = f"{REPO}/blob/fd987be82e7873b391af5fbdf20182b3309ed8cd/boveda/2026-12-15/"
+    if href.startswith(fuente):
+        nombre, _, ancla = href[len(fuente):].partition("#")
+        raiz = "../" if portatil else "https://adelasantos12.github.io/legaldata-mx/"
+        if nombre.endswith(".md") and ancla:
+            return f"{raiz}lectura/{nombre[:-3]}.html#{ancla}"
+
     direct = {"README.md": "index.html", "METODOLOGIA.md": "metodologia.html"}
     if href in direct:
         return direct[href]
@@ -70,15 +77,16 @@ def slug(title):
     return re.sub(r"[^a-z0-9]+", "-", normalized.lower()).strip("-")
 
 
-def render(markdown, title, target, marked, matrix):
+def render(markdown, title, target, marked, matrix, portatil):
     result = subprocess.run([marked, str(HERE / markdown)], text=True, capture_output=True, check=True).stdout
-    result = re.sub(r'href="([^"]+)"', lambda m: f'href="{public_link(m[1])}"', result)
+    result = re.sub(r'href="([^"]+)"', lambda m: f'href="{public_link(m[1], portatil)}"', result)
     result = re.sub(r'<h2>([^<]+)</h2>', lambda m: f'<h2 id="{slug(m[1])}">{m[1]}</h2>', result)
     result = result.replace("<table>", '<div class="tablewrap"><table>').replace("</table>", "</table></div>")
     if markdown == "README.md":
         assert "<!-- MATRIZ_SECTORIAL -->" in result
         result = result.replace("<!-- MATRIZ_SECTORIAL -->", matrix)
-    nav = [("../index.html", "Remisiones"), ("../actores/index.html", "Actores y responsabilidades"),
+    inicio = "../red_federal.html" if portatil else "../index.html"
+    nav = [(inicio, "Remisiones"), ("../actores/index.html", "Actores y responsabilidades"),
            ("index.html", "Lectura teórica"), ("metodologia.html", "Metodología y algoritmo")]
     links = "".join(f'<a href="{url}"' + (' aria-current="page"' if target == url else '') + f'>{label}</a>'
                     for url, label in nav)
@@ -97,8 +105,10 @@ def render(markdown, title, target, marked, matrix):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--marked", default="marked", help="Ejecutable de la CLI de marked")
+    parser.add_argument("--portatil", action="store_true", help="Usa el lector y la matriz de la descarga sin conexión")
     args = parser.parse_args()
-    matrix = matrix_html(HERE.parent.parent/"matriz_12x12.csv")
-    render("README.md", "Lectura teórica de la red", "index.html", args.marked, matrix)
-    render("METODOLOGIA.md", "Metodología, algoritmo y reproducción", "metodologia.html", args.marked, matrix)
+    datos = HERE.parent if args.portatil else HERE.parent.parent
+    matrix = matrix_html(datos / "matriz_12x12.csv")
+    render("README.md", "Lectura teórica de la red", "index.html", args.marked, matrix, args.portatil)
+    render("METODOLOGIA.md", "Metodología, algoritmo y reproducción", "metodologia.html", args.marked, matrix, args.portatil)
 

@@ -47,17 +47,16 @@ footer{padding-bottom:18px;color:var(--muted);font-size:.78rem}.sr{position:abso
 const $=id=>document.getElementById(id), N=new Intl.NumberFormat("es-MX");
 const fmt=n=>N.format(n), fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
-function referenciaLocal(url, raiz) {
- const prefijo="https://github.com/Adelasantos12/legaldata-mx/blob/fd987be82e7873b391af5fbdf20182b3309ed8cd/";
- if(!url.startsWith(prefijo)) return url;
- const [ruta, ancla]=url.slice(prefijo.length).split("#");
- if(!ancla) return raiz+ruta;
- const archivo=ruta.split("/").pop().replace(/\.md$/, ".html");
- return raiz+"lectura/"+archivo+"#"+ancla;
-}
-function anchor(text,url){url=referenciaLocal(url,"");const a=el("a",text);a.href=url;a.target="_blank";a.rel="noopener";return a}
+function anchor(text,url){const a=el("a",text);a.href=url;a.target="_blank";a.rel="noopener";return a}
 function button(text,fn,cls){const b=el("button",text,cls);b.onclick=fn;return b}
-const pinned="https://github.com/Adelasantos12/legaldata-mx/blob/fd987be82e7873b391af5fbdf20182b3309ed8cd/";
+const raizDelCorte = "";
+function enlaceAlTexto(rutaMarkdown, articulo) {
+ const archivo = rutaMarkdown.split("/").pop().replace(/\.md$/, ".html");
+ const url = raizDelCorte + "lectura/" + encodeURIComponent(archivo);
+ if (articulo === undefined) return url;
+ const id = ("Artículo " + articulo).toLowerCase().replace(/[^\p{L}\p{N}_ -]/gu, "").replace(/ +/g, "-");
+ return url + "#" + encodeURIComponent(id);
+}
 const shortS=["Administración pública","Desarrollo social y DD. HH.","Economía y comercio","Educación y cultura","Hacienda y finanzas","Infraestructura y transporte","Justicia","Medio ambiente y territorio","Relaciones internacionales","Salud","Seguridad y defensa","Trabajo y seguridad social"];
 let data,all,cset,scope="federal",sector=0,flow="out",mode="ley",selected=null,pair=null,article=null,neighbor="out",ranking="citas";
 let shape="circular";
@@ -190,8 +189,7 @@ function listEntries(panel,items,render,limit=12){
  const more=button("Mostrar más",add);panel.append(ul,more);add()
 }
 function lawRow(i,num,fn,asPercent=false){const b=button("",fn,"row"),title=el("span");title.append(dot(data.nodes[i][3]),document.createTextNode(sh(i)));b.append(title,el("b",asPercent?percent(num):fmt(num)));b.title=primaryName(i);return b}
-function articleUrl(i,label){const slug=("Artículo "+label).toLowerCase().replace(/[^\p{L}\p{N} _-]/gu,"").replace(/ +/g,"-");return pinned+data.nodes[i][6]+"#"+encodeURIComponent(slug)}
-function lawLinks(panel,i,page){const d=el("div",undefined,"actions");d.append(anchor("Texto congelado en Markdown",pinned+data.nodes[i][6]),anchor(page?"PDF · p. "+page:"PDF oficial",data.nodes[i][7]+(page?"#page="+page:"")));panel.append(d)}
+function lawLinks(panel,i,page){const d=el("div",undefined,"actions");d.append(anchor("Leer el ordenamiento", enlaceAlTexto(data.nodes[i][6])),anchor("Markdown íntegro", raizDelCorte+data.nodes[i][6]),anchor(page?"PDF · p. "+page:"PDF oficial",data.nodes[i][7]+(page?"#page="+page:"")));panel.append(d)}
 function inspector(){
  const p=$("panel");p.replaceChildren();
  if(pair){
@@ -199,7 +197,7 @@ function inspector(){
   p.append(button("← Volver",()=>{pair=null;article=null;refresh()}),el("h2",sh(e.a)+" → "+sh(e.b)),el("p",fmt(e.rows.length)+" artículo(s) de origen · "+fmt(e.mentions)+" mención(es)."));
   if(mode!=="dos")p.append(button("Ver esta conexión en dos modos",()=>{mode="dos";refresh()}));
   p.append(el("h3","Artículos de "+sh(e.a)),el("p","La página corresponde a la primera mención del artículo. El enlace del artículo abre el Markdown congelado."));const ul=el("ul",undefined,"evidence");
-  e.rows.forEach(r=>{const li=el("li");li.append(anchor("Artículo "+r[0],articleUrl(e.a,r[0])),document.createTextNode(" · "),anchor("p. "+r[1],data.nodes[e.a][7]+"#page="+r[1]),document.createTextNode(" · "+fmt(r[2])+" mención(es)"));ul.append(li)});p.append(ul);lawLinks(p,e.a);
+  e.rows.forEach(r=>{const li=el("li");li.append(anchor("Artículo "+r[0],enlaceAlTexto(data.nodes[e.a][6], r[0])),document.createTextNode(" · "),anchor("p. "+r[1],data.nodes[e.a][7]+"#page="+r[1]),document.createTextNode(" · "+fmt(r[2])+" mención(es)"));ul.append(li)});p.append(ul);lawLinks(p,e.a);
   const texts=data.passages[e.a+"-"+e.b]||[];if(texts.length){p.append(el("h3","Pasajes de la cohorte"));for(const v of texts){const q=el("div",undefined,"pass");q.append(el("b","Art. "+v[0]+" · p. "+v[1]),el("p","…"+v[2]+"…"));p.append(q)}}
   return
  }
