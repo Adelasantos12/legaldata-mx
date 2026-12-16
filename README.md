@@ -25,6 +25,8 @@ De 5,626 vínculos artículo–ordenamiento, 3,236 cruzan materias. En el piloto
 
 El archivo portátil se descarga como un ZIP generado por GitHub a partir de la rama del corte. Incluye los dos visores, la lectura teórica, 322 Markdown, seis grafos GEXF y la réplica de la medición. Tras descomprimirlo, se abre `red_federal.html`.
 
+Cada vínculo de evidencia abre el encabezado del artículo en el lector de la bóveda, con la página del PDF y el Markdown íntegro. Por ejemplo, el [artículo 18 de la ley de inclusión](https://adelasantos12.github.io/legaldata-mx/lectura/236_LGIPD.html#art%C3%ADculo-18) identifica una responsabilidad de las instituciones públicas de vivienda. Para reconstruir los 322 lectores desde la raíz del repositorio se puede ejecutar `python3 mediciones/2026-12-15/atlas/construir_lectores.py --salida lectura`. La comprobación de enlaces de ambos visores se ejecuta con `node mediciones/2026-12-15/atlas/verificar_enlaces.mjs lectura`.
+
 ## Medición de las remisiones
 
 [Abrir el atlas interactivo en GitHub Pages](https://adelasantos12.github.io/legaldata-mx/) · [Ver el atlas en PDF](https://adelasantos12.github.io/legaldata-mx/atlas_remisiones_2026-12-15.pdf)
