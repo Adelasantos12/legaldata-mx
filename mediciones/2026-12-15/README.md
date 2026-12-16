@@ -54,7 +54,7 @@ La colección incluye los 322 instrumentos del catálogo. Para la red principal 
 
 Se reconocieron títulos oficiales, denominaciones anteriores documentadas y tres formas breves declaradas. La medición usa el articulado ordinario. Las referencias a un reglamento, las autorreferencias y las anáforas sin referente seguro tienen un registro separado. Las denominaciones elípticas, las siglas no codificadas y las remisiones implícitas pueden quedar fuera.
 
-Nueve ocurrencias de la colección completa nombran un número de artículo para el cual no se localizó un rótulo coincidente en el instrumento señalado. Se conservaron identificadas en la auditoría. La referencia al ordenamiento y la identificación del artículo de destino se verificaron por separado. Las filas con un destino de artículo sin confirmar se excluyen al construir vínculos artículo–artículo con destino demostrado.
+Nueve ocurrencias de la colección completa nombran un número de artículo para el cual no se localizó un rótulo coincidente en el instrumento señalado. La revisión documental posterior identificó siete localizadores externos en leyes anteriores y dos referencias internas. [Revisión de los nueve localizadores y sensibilidad de la medición](atlas/README.md#revisión-de-nueve-localizadores). La referencia al ordenamiento y la identificación del artículo de destino se verificaron por separado. Las filas con un destino de artículo sin confirmar se excluyen al construir vínculos artículo–artículo con destino demostrado.
 
 
 Una segunda ejecución tomó como único texto de entrada los 322 Markdown del commit. Recuperó los mismos 43,648 cuerpos de artículo de la colección tras normalizar espacios. Las dos ejecuciones coincidieron en ocurrencias, páginas, decisiones y vínculos. El GraphML global y los doce sectoriales son idénticos byte por byte. [Instrucciones de réplica](REPRODUCIR.md).
@@ -64,4 +64,9 @@ Una segunda ejecución tomó como único texto de entrada los 322 Markdown del c
 - [Matriz de los 21 pares de discapacidad](pares_discapacidad.csv) y [42 pasajes con enlace a la página oficial](pasajes_discapacidad.csv).
 - [Resultados por macromateria](sectores.csv) y [matriz de flujos entre sectores](matriz_12x12.csv).
 - [Red global, doce redes sectoriales, incidencias, registros de evidencia y controles de réplica](remisiones_federales_2026-12-15.zip). Los GraphML pueden abrirse en Gephi o Cytoscape.
+
+
+## Mapa interactivo
+
+El atlas permite explorar las 315 leyes e instrumentos, las doce macromaterias y el recorte de discapacidad. Cada dirección se abre en sus artículos y páginas de origen. [Abrir la guía y descargar el mapa](atlas/README.md).
 

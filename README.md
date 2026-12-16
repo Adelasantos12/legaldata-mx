@@ -18,3 +18,6 @@ El catálogo reúne 314 instrumentos seleccionados, uno en transición gradual, 
 La red principal contiene 5,626 vínculos artículo–ordenamiento. En las siete leyes seleccionadas para el estudio de la discapacidad hay 7 de 21 pares con remisión. El cálculo independiente desde los Markdown y desde los PDF oficiales produjo los mismos 13 grafos. [Informe de resultados](mediciones/2026-12-15/README.md) · [42 pasajes con enlaces a los PDF](mediciones/2026-12-15/pasajes_discapacidad.csv) · [Paquete de redes y auditoría](mediciones/2026-12-15/remisiones_federales_2026-12-15.zip).
 
 Proyecto de Adela Santos. Fuente documental primaria, [Cámara de Diputados del H. Congreso de la Unión](https://www.diputados.gob.mx/LeyesBiblio/index.htm).
+
+[Mapa interactivo de remisiones por sector, evidencia por artículo y medición de discapacidad](mediciones/2026-12-15/atlas/README.md).
+

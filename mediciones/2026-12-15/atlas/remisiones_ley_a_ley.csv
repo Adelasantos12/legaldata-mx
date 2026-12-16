@@ -1,0 +1,2406 @@
+﻿id_origen,id_destino,sector_origen,sector_destino,articulos_citantes,menciones
+001,115,Administración pública,"Hacienda, finanzas y fisco",1,1
+001,126,Administración pública,Trabajo y seguridad social,1,1
+001,173,Administración pública,Trabajo y seguridad social,1,1
+001,247,Administración pública,Seguridad y defensa,1,1
+001,250,Administración pública,Seguridad y defensa,1,1
+002,001,Justicia y sistema penal,Administración pública,10,10
+002,003,Justicia y sistema penal,"Economía, comercio y empresa",2,2
+002,008,Justicia y sistema penal,Justicia y sistema penal,29,29
+002,063,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+002,065,Justicia y sistema penal,"Economía, comercio y empresa",1,1
+002,108,Justicia y sistema penal,"Infraestructura, comunicaciones y transporte",1,1
+002,173,Justicia y sistema penal,Trabajo y seguridad social,1,2
+002,184,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+002,203,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+003,001,"Economía, comercio y empresa",Administración pública,1,1
+003,002,"Economía, comercio y empresa",Justicia y sistema penal,4,4
+003,008,"Economía, comercio y empresa",Justicia y sistema penal,7,7
+003,153,"Economía, comercio y empresa",Administración pública,1,1
+003,158,"Economía, comercio y empresa",Administración pública,1,1
+003,218,"Economía, comercio y empresa","Hacienda, finanzas y fisco",3,4
+004,001,Seguridad y defensa,Administración pública,3,4
+004,007,Seguridad y defensa,Justicia y sistema penal,4,13
+004,010,Seguridad y defensa,Justicia y sistema penal,1,1
+004,136,Seguridad y defensa,Justicia y sistema penal,1,1
+005,001,Justicia y sistema penal,Administración pública,1,1
+005,002,Justicia y sistema penal,Justicia y sistema penal,1,1
+005,172,Justicia y sistema penal,"Medio ambiente, territorio y recursos naturales",1,1
+005,270,Justicia y sistema penal,Justicia y sistema penal,4,4
+006,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+006,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+006,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+006,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,5,6
+006,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",6,16
+006,021,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,2
+006,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+006,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+006,081,"Hacienda, finanzas y fisco",Trabajo y seguridad social,4,4
+006,113,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",9,14
+006,114,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",12,23
+006,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",49,95
+006,118,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+006,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+006,126,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+006,127,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+006,132,"Hacienda, finanzas y fisco",Administración pública,1,1
+006,140,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+006,145,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+006,148,"Hacienda, finanzas y fisco",Administración pública,1,1
+006,150,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,3
+006,154,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,2
+006,171,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,2
+006,173,"Hacienda, finanzas y fisco",Trabajo y seguridad social,3,3
+006,178,"Hacienda, finanzas y fisco",Administración pública,1,1
+006,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+006,210,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+006,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+006,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+006,253,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+006,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+006,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+007,001,Justicia y sistema penal,Administración pública,2,2
+007,002,Justicia y sistema penal,Justicia y sistema penal,1,1
+007,004,Justicia y sistema penal,Seguridad y defensa,4,5
+007,008,Justicia y sistema penal,Justicia y sistema penal,1,1
+007,009,Justicia y sistema penal,Justicia y sistema penal,1,1
+007,075,Justicia y sistema penal,Seguridad y defensa,1,1
+008,001,Justicia y sistema penal,Administración pública,8,8
+008,002,Justicia y sistema penal,Justicia y sistema penal,3,3
+008,003,Justicia y sistema penal,"Economía, comercio y empresa",1,1
+008,036,Justicia y sistema penal,"Economía, comercio y empresa",1,1
+008,082,Justicia y sistema penal,"Relaciones internacionales, migración y asuntos exteriores",1,1
+008,128,Justicia y sistema penal,"Relaciones internacionales, migración y asuntos exteriores",2,2
+008,143,Justicia y sistema penal,Justicia y sistema penal,1,2
+008,184,Justicia y sistema penal,Desarrollo social y derechos humanos,6,6
+008,203,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+008,229,Justicia y sistema penal,Justicia y sistema penal,3,3
+008,270,Justicia y sistema penal,Justicia y sistema penal,4,5
+009,001,Justicia y sistema penal,Administración pública,3,3
+009,002,Justicia y sistema penal,Justicia y sistema penal,1,1
+009,006,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,5
+009,008,Justicia y sistema penal,Justicia y sistema penal,1,1
+009,010,Justicia y sistema penal,Justicia y sistema penal,2,2
+009,182,Justicia y sistema penal,Justicia y sistema penal,1,1
+009,184,Justicia y sistema penal,Desarrollo social y derechos humanos,5,5
+009,221,Justicia y sistema penal,Justicia y sistema penal,2,2
+009,251,Justicia y sistema penal,Administración pública,1,1
+009,270,Justicia y sistema penal,Justicia y sistema penal,2,2
+010,001,Justicia y sistema penal,Administración pública,3,3
+010,003,Justicia y sistema penal,"Economía, comercio y empresa",1,1
+010,006,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,3
+010,009,Justicia y sistema penal,Justicia y sistema penal,4,6
+010,015,Justicia y sistema penal,Administración pública,1,1
+010,018,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+010,036,Justicia y sistema penal,"Economía, comercio y empresa",1,1
+010,058,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+010,063,Justicia y sistema penal,"Hacienda, finanzas y fisco",2,2
+010,081,Justicia y sistema penal,Trabajo y seguridad social,1,1
+010,082,Justicia y sistema penal,"Relaciones internacionales, migración y asuntos exteriores",1,1
+010,086,Justicia y sistema penal,"Infraestructura, comunicaciones y transporte",1,1
+010,106,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+010,108,Justicia y sistema penal,"Infraestructura, comunicaciones y transporte",1,1
+010,122,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+010,136,Justicia y sistema penal,Justicia y sistema penal,1,1
+010,137,Justicia y sistema penal,Seguridad y defensa,3,4
+010,140,Justicia y sistema penal,"Economía, comercio y empresa",1,2
+010,156,Justicia y sistema penal,"Economía, comercio y empresa",1,1
+010,160,Justicia y sistema penal,Administración pública,1,2
+010,161,Justicia y sistema penal,"Medio ambiente, territorio y recursos naturales",1,3
+010,170,Justicia y sistema penal,"Educación, ciencia, cultura y deporte",6,7
+010,173,Justicia y sistema penal,Trabajo y seguridad social,1,1
+010,175,Justicia y sistema penal,Seguridad y defensa,1,1
+010,182,Justicia y sistema penal,Justicia y sistema penal,3,3
+010,184,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+010,203,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+010,207,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+010,214,Justicia y sistema penal,Administración pública,1,1
+010,215,Justicia y sistema penal,Salud,7,12
+010,218,Justicia y sistema penal,"Hacienda, finanzas y fisco",3,3
+010,221,Justicia y sistema penal,Justicia y sistema penal,1,1
+010,223,Justicia y sistema penal,"Medio ambiente, territorio y recursos naturales",1,1
+010,240,Justicia y sistema penal,Justicia y sistema penal,1,1
+010,241,Justicia y sistema penal,Justicia y sistema penal,4,4
+010,242,Justicia y sistema penal,Justicia y sistema penal,3,4
+010,285,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+011,001,Administración pública,Administración pública,34,42
+011,017,Administración pública,"Medio ambiente, territorio y recursos naturales",1,1
+011,146,Administración pública,"Hacienda, finanzas y fisco",2,2
+011,163,Administración pública,Administración pública,1,1
+011,173,Administración pública,Trabajo y seguridad social,1,1
+011,201,Administración pública,Administración pública,4,6
+011,208,Administración pública,Administración pública,1,1
+012,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+013,006,"Economía, comercio y empresa","Hacienda, finanzas y fisco",44,74
+013,031,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+013,035,"Economía, comercio y empresa","Economía, comercio y empresa",7,10
+013,079,"Economía, comercio y empresa","Hacienda, finanzas y fisco",8,9
+013,113,"Economía, comercio y empresa","Hacienda, finanzas y fisco",3,3
+013,114,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+013,115,"Economía, comercio y empresa","Hacienda, finanzas y fisco",8,9
+013,145,"Economía, comercio y empresa","Hacienda, finanzas y fisco",3,3
+013,178,"Economía, comercio y empresa",Administración pública,4,11
+013,179,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+013,207,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+014,001,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+014,008,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+014,021,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+014,050,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+014,088,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+014,108,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+014,189,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+014,217,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+015,001,Administración pública,Administración pública,5,6
+015,002,Administración pública,Justicia y sistema penal,4,4
+015,003,Administración pública,"Economía, comercio y empresa",1,1
+015,008,Administración pública,Justicia y sistema penal,2,2
+015,025,Administración pública,Administración pública,1,1
+015,039,Administración pública,"Hacienda, finanzas y fisco",1,1
+015,060,Administración pública,"Infraestructura, comunicaciones y transporte",3,3
+015,086,Administración pública,"Infraestructura, comunicaciones y transporte",1,1
+015,152,Administración pública,"Hacienda, finanzas y fisco",2,2
+015,153,Administración pública,Administración pública,5,5
+015,214,Administración pública,Administración pública,4,4
+015,243,Administración pública,"Hacienda, finanzas y fisco",1,1
+016,001,"Infraestructura, comunicaciones y transporte",Administración pública,1,2
+016,027,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",5,7
+016,060,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",2,2
+016,108,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+016,152,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+016,153,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+016,189,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+017,001,"Medio ambiente, territorio y recursos naturales",Administración pública,3,4
+017,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+017,006,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",3,3
+017,010,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,3,3
+017,014,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",4,4
+017,037,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+017,039,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",2,2
+017,050,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+017,059,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,3
+017,060,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+017,083,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+017,088,"Medio ambiente, territorio y recursos naturales",Administración pública,4,5
+017,145,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",3,5
+017,153,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+017,161,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+017,172,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+017,185,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",3,3
+017,189,"Medio ambiente, territorio y recursos naturales",Administración pública,4,4
+017,213,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+017,215,"Medio ambiente, territorio y recursos naturales",Salud,1,1
+017,219,"Medio ambiente, territorio y recursos naturales",Administración pública,4,5
+017,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",8,8
+017,249,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+018,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+018,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+018,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+018,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,3,4
+018,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+018,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+018,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+018,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+018,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+018,153,"Hacienda, finanzas y fisco",Administración pública,1,1
+018,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,4
+018,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,4
+018,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+018,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+019,001,Justicia y sistema penal,Administración pública,2,2
+019,009,Justicia y sistema penal,Justicia y sistema penal,1,1
+019,010,Justicia y sistema penal,Justicia y sistema penal,1,2
+019,153,Justicia y sistema penal,Administración pública,1,1
+019,215,Justicia y sistema penal,Salud,1,2
+021,001,Justicia y sistema penal,Administración pública,26,38
+021,008,Justicia y sistema penal,Justicia y sistema penal,3,4
+021,009,Justicia y sistema penal,Justicia y sistema penal,1,1
+021,010,Justicia y sistema penal,Justicia y sistema penal,2,2
+021,011,Justicia y sistema penal,Administración pública,2,2
+021,270,Justicia y sistema penal,Justicia y sistema penal,2,2
+021,302,Justicia y sistema penal,Justicia y sistema penal,2,2
+022,001,Seguridad y defensa,Administración pública,1,1
+022,252,Seguridad y defensa,Seguridad y defensa,3,3
+023,075,Seguridad y defensa,Seguridad y defensa,1,2
+023,116,Seguridad y defensa,Seguridad y defensa,1,2
+023,267,Seguridad y defensa,Seguridad y defensa,2,3
+024,001,Desarrollo social y derechos humanos,Administración pública,1,1
+024,088,Desarrollo social y derechos humanos,Administración pública,1,1
+024,117,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+024,153,Desarrollo social y derechos humanos,Administración pública,2,2
+024,173,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+024,199,Desarrollo social y derechos humanos,"Educación, ciencia, cultura y deporte",1,1
+024,203,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,2,2
+024,215,Desarrollo social y derechos humanos,Salud,8,9
+025,001,Administración pública,Administración pública,4,4
+025,002,Administración pública,Justicia y sistema penal,1,1
+025,003,Administración pública,"Economía, comercio y empresa",2,2
+025,008,Administración pública,Justicia y sistema penal,1,1
+025,014,Administración pública,"Medio ambiente, territorio y recursos naturales",2,2
+025,015,Administración pública,Administración pública,6,7
+025,039,Administración pública,"Hacienda, finanzas y fisco",1,1
+025,050,Administración pública,Administración pública,1,1
+025,086,Administración pública,"Infraestructura, comunicaciones y transporte",5,5
+025,140,Administración pública,"Economía, comercio y empresa",1,1
+025,152,Administración pública,"Hacienda, finanzas y fisco",4,5
+025,153,Administración pública,Administración pública,2,2
+025,154,Administración pública,Justicia y sistema penal,1,1
+025,189,Administración pública,Administración pública,1,1
+025,219,Administración pública,Administración pública,1,1
+025,251,Administración pública,Administración pública,1,1
+026,001,Desarrollo social y derechos humanos,Administración pública,2,2
+026,008,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+026,082,Desarrollo social y derechos humanos,"Relaciones internacionales, migración y asuntos exteriores",1,1
+026,183,Desarrollo social y derechos humanos,"Educación, ciencia, cultura y deporte",1,1
+026,189,Desarrollo social y derechos humanos,Administración pública,1,1
+027,001,"Infraestructura, comunicaciones y transporte",Administración pública,3,3
+027,002,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,4,4
+027,010,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,1,1
+027,016,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+027,060,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+027,108,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+027,145,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+027,153,"Infraestructura, comunicaciones y transporte",Administración pública,4,4
+027,157,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",3,3
+027,173,"Infraestructura, comunicaciones y transporte",Trabajo y seguridad social,1,1
+027,178,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+027,189,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+027,214,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+027,219,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+027,312,"Infraestructura, comunicaciones y transporte","Relaciones internacionales, migración y asuntos exteriores",1,1
+028,001,Trabajo y seguridad social,Administración pública,1,1
+028,115,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,2
+028,153,Trabajo y seguridad social,Administración pública,2,2
+028,215,Trabajo y seguridad social,Salud,1,1
+029,001,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+029,040,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",3,3
+029,088,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+029,089,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+029,124,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+029,125,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+029,153,"Medio ambiente, territorio y recursos naturales",Administración pública,3,3
+029,157,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+029,190,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+029,196,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+029,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+029,238,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+029,251,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+030,010,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+030,040,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+030,153,"Medio ambiente, territorio y recursos naturales",Administración pública,5,5
+030,165,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+030,166,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+030,168,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+030,196,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+030,215,"Medio ambiente, territorio y recursos naturales",Salud,7,9
+030,222,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",3,4
+030,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",4,5
+031,001,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+031,003,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+031,153,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+032,108,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+032,152,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+032,153,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+032,173,"Infraestructura, comunicaciones y transporte",Trabajo y seguridad social,1,1
+033,001,"Economía, comercio y empresa",Administración pública,1,1
+033,040,"Economía, comercio y empresa","Economía, comercio y empresa",6,8
+034,001,Justicia y sistema penal,Administración pública,1,1
+034,021,Justicia y sistema penal,Justicia y sistema penal,1,1
+034,144,Justicia y sistema penal,Justicia y sistema penal,1,2
+034,214,Justicia y sistema penal,Administración pública,3,3
+034,270,Justicia y sistema penal,Justicia y sistema penal,5,5
+035,001,"Economía, comercio y empresa",Administración pública,1,2
+035,003,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+035,006,"Economía, comercio y empresa","Hacienda, finanzas y fisco",5,7
+035,153,"Economía, comercio y empresa",Administración pública,1,1
+035,154,"Economía, comercio y empresa",Justicia y sistema penal,1,1
+036,003,"Economía, comercio y empresa","Economía, comercio y empresa",7,7
+036,008,"Economía, comercio y empresa",Justicia y sistema penal,1,1
+036,063,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+036,122,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+036,149,"Economía, comercio y empresa",Administración pública,1,1
+036,207,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+036,217,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+037,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+037,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+038,088,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,1,1
+038,312,"Relaciones internacionales, migración y asuntos exteriores","Relaciones internacionales, migración y asuntos exteriores",1,1
+039,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+039,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,5
+039,024,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+039,044,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+039,053,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,2
+039,062,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,2
+039,113,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+039,114,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+039,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+039,145,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+039,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",6,6
+039,192,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,5
+039,197,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,2
+039,199,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",3,4
+039,215,"Hacienda, finanzas y fisco",Salud,3,7
+039,226,"Hacienda, finanzas y fisco",Seguridad y defensa,1,1
+039,302,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+040,001,"Economía, comercio y empresa",Administración pública,5,6
+040,014,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+040,039,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+040,087,"Economía, comercio y empresa","Economía, comercio y empresa",2,2
+040,088,"Economía, comercio y empresa",Administración pública,5,7
+040,126,"Economía, comercio y empresa",Trabajo y seguridad social,3,3
+040,152,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+040,168,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+040,173,"Economía, comercio y empresa",Trabajo y seguridad social,2,2
+040,222,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",3,3
+040,223,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",3,3
+040,251,"Economía, comercio y empresa",Administración pública,6,7
+041,013,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+041,035,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+041,040,"Economía, comercio y empresa","Economía, comercio y empresa",2,2
+041,060,"Economía, comercio y empresa","Infraestructura, comunicaciones y transporte",7,7
+041,088,"Economía, comercio y empresa",Administración pública,1,1
+041,153,"Economía, comercio y empresa",Administración pública,2,2
+041,214,"Economía, comercio y empresa",Administración pública,1,1
+042,001,"Economía, comercio y empresa",Administración pública,2,2
+042,002,"Economía, comercio y empresa",Justicia y sistema penal,1,1
+042,003,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+042,008,"Economía, comercio y empresa",Justicia y sistema penal,2,2
+042,014,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+042,036,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+042,040,"Economía, comercio y empresa","Economía, comercio y empresa",8,10
+042,140,"Economía, comercio y empresa","Economía, comercio y empresa",2,2
+042,149,"Economía, comercio y empresa",Administración pública,1,1
+042,207,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+042,218,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+043,001,Seguridad y defensa,Administración pública,2,2
+043,004,Seguridad y defensa,Seguridad y defensa,4,4
+043,075,Seguridad y defensa,Seguridad y defensa,1,1
+044,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+044,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+044,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+044,025,"Hacienda, finanzas y fisco",Administración pública,2,2
+044,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",6,6
+044,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+044,064,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+044,106,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+044,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+044,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,7
+044,192,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",9,9
+044,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+044,212,"Hacienda, finanzas y fisco",Seguridad y defensa,2,2
+044,215,"Hacienda, finanzas y fisco",Salud,2,2
+044,266,"Hacienda, finanzas y fisco",Administración pública,1,1
+044,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+045,004,Seguridad y defensa,Seguridad y defensa,1,1
+045,252,Seguridad y defensa,Seguridad y defensa,1,1
+046,003,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+046,210,"Economía, comercio y empresa",Desarrollo social y derechos humanos,1,1
+046,249,"Economía, comercio y empresa",Administración pública,3,4
+049,001,"Economía, comercio y empresa",Administración pública,2,2
+049,040,"Economía, comercio y empresa","Economía, comercio y empresa",3,3
+049,251,"Economía, comercio y empresa",Administración pública,1,1
+051,001,Justicia y sistema penal,Administración pública,1,1
+052,002,Administración pública,Justicia y sistema penal,1,1
+052,003,Administración pública,"Economía, comercio y empresa",4,4
+052,008,Administración pública,Justicia y sistema penal,1,1
+052,149,Administración pública,Administración pública,1,1
+052,153,Administración pública,Administración pública,3,4
+052,210,Administración pública,Desarrollo social y derechos humanos,1,1
+052,251,Administración pública,Administración pública,1,2
+053,001,"Hacienda, finanzas y fisco",Administración pública,14,22
+053,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+053,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+053,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+053,044,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",7,12
+053,088,"Hacienda, finanzas y fisco",Administración pública,1,1
+053,146,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+053,149,"Hacienda, finanzas y fisco",Administración pública,1,1
+053,151,"Hacienda, finanzas y fisco",Trabajo y seguridad social,2,3
+053,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,8
+053,153,"Hacienda, finanzas y fisco",Administración pública,1,1
+053,189,"Hacienda, finanzas y fisco",Administración pública,1,1
+053,192,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,8
+053,214,"Hacienda, finanzas y fisco",Administración pública,20,30
+053,219,"Hacienda, finanzas y fisco",Administración pública,3,3
+053,225,"Hacienda, finanzas y fisco",Administración pública,4,4
+053,266,"Hacienda, finanzas y fisco",Administración pública,1,1
+054,006,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+054,062,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+054,153,"Economía, comercio y empresa",Administración pública,1,1
+054,179,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+054,213,"Economía, comercio y empresa",Administración pública,1,2
+054,219,"Economía, comercio y empresa",Administración pública,1,1
+055,040,"Economía, comercio y empresa","Economía, comercio y empresa",2,2
+055,279,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+056,170,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",1,1
+056,188,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",1,1
+056,199,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",2,2
+057,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+057,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+057,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+057,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,2
+057,040,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+057,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+057,088,"Hacienda, finanzas y fisco",Administración pública,1,1
+057,309,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+058,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+058,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+058,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+058,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,4
+058,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",4,4
+058,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+058,081,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+058,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+058,100,"Hacienda, finanzas y fisco",Seguridad y defensa,1,1
+058,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+058,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",21,29
+058,140,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+058,157,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+058,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",19,22
+058,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+058,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,4
+058,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+059,001,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+059,017,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+059,083,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+059,089,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+059,124,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+059,125,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+059,153,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+060,001,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+060,031,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",1,1
+060,035,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",1,1
+060,054,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",1,1
+060,140,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",1,1
+060,145,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+060,151,"Infraestructura, comunicaciones y transporte",Trabajo y seguridad social,1,1
+060,153,"Infraestructura, comunicaciones y transporte",Administración pública,4,4
+061A,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+061A,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,9
+061A,012,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+061A,015,"Hacienda, finanzas y fisco",Administración pública,1,1
+061A,044,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+061A,056,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+061A,062,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+061A,083,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",1,1
+061A,092,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,4
+061A,096,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",1,1
+061A,104,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,2
+061A,113,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,10
+061A,114,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,6
+061A,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,31
+061A,117,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+061A,127,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+061A,135,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",2,2
+061A,140,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+061A,145,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,3
+061A,146,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,3
+061A,148,"Hacienda, finanzas y fisco",Administración pública,1,1
+061A,150,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+061A,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",10,14
+061A,170,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+061A,178,"Hacienda, finanzas y fisco",Administración pública,3,11
+061A,221,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,2
+061A,245,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,3
+061A,251,"Hacienda, finanzas y fisco",Administración pública,1,1
+061A,287,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+061A,309,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+061A,315A,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,5
+062,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+062,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,4
+062,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+062,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+062,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",7,12
+062,125,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",9,11
+062,145,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,2
+062,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+063,001,"Hacienda, finanzas y fisco",Administración pública,7,8
+063,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+063,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+063,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,5
+063,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,2
+063,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,3,4
+063,015,"Hacienda, finanzas y fisco",Administración pública,1,2
+063,021,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+063,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+063,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+063,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+063,092,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",32,61
+063,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+063,101,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",8,9
+063,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,7
+063,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+063,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",15,16
+063,126,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+063,131,"Hacienda, finanzas y fisco",Administración pública,2,2
+063,140,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,4
+063,149,"Hacienda, finanzas y fisco",Administración pública,2,2
+063,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+063,153,"Hacienda, finanzas y fisco",Administración pública,2,2
+063,157,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+063,162,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,2
+063,173,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,2
+063,183,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+063,216,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+063,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",12,12
+063,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",12,15
+063,251,"Hacienda, finanzas y fisco",Administración pública,3,5
+063,284,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,5
+063,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",7,8
+063,287,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+063,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+063,300,"Hacienda, finanzas y fisco",Trabajo y seguridad social,2,2
+064,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,3
+064,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",3,4
+064,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",9,9
+064,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,4,4
+064,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,3,4
+064,015,"Hacienda, finanzas y fisco",Administración pública,1,2
+064,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",3,3
+064,057,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+064,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+064,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",10,11
+064,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+064,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+064,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",16,17
+064,126,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+064,131,"Hacienda, finanzas y fisco",Administración pública,1,1
+064,140,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+064,157,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+064,162,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,2
+064,215,"Hacienda, finanzas y fisco",Salud,2,3
+064,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",9,11
+064,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",8,14
+064,284,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+064,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,9
+064,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+064,309,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,5
+065,001,"Economía, comercio y empresa",Administración pública,4,5
+065,142,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+065,153,"Economía, comercio y empresa",Administración pública,1,1
+066,001,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+066,030,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",4,4
+066,152,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+066,153,"Medio ambiente, territorio y recursos naturales",Administración pública,3,3
+066,161,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+066,196,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",4,4
+066,222,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+066,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",5,6
+066,238,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",4,7
+067,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+067,090,"Hacienda, finanzas y fisco",Administración pública,1,1
+067,243,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+067,251,"Hacienda, finanzas y fisco",Administración pública,1,1
+068,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+068,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,4
+068,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,4
+068,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+068,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,5
+068,151,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+068,179,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+068,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,2
+068,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,5
+068,300,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+069,089,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+069,124,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",4,6
+069,125,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",3,4
+069,153,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+069,214,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+070,001,Desarrollo social y derechos humanos,Administración pública,8,8
+070,010,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+070,015,Desarrollo social y derechos humanos,Administración pública,1,1
+070,086,Desarrollo social y derechos humanos,"Infraestructura, comunicaciones y transporte",1,1
+070,214,Desarrollo social y derechos humanos,Administración pública,5,6
+070,225,Desarrollo social y derechos humanos,Administración pública,1,1
+070,239,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+070,266,Desarrollo social y derechos humanos,Administración pública,2,2
+071,001,Desarrollo social y derechos humanos,Administración pública,3,3
+071,063,Desarrollo social y derechos humanos,"Hacienda, finanzas y fisco",1,1
+071,088,Desarrollo social y derechos humanos,Administración pública,1,2
+071,149,Desarrollo social y derechos humanos,Administración pública,1,1
+071,178,Desarrollo social y derechos humanos,Administración pública,1,1
+071,197,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+072,001,"Medio ambiente, territorio y recursos naturales",Administración pública,7,7
+072,015,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+072,086,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+072,122,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,2
+072,124,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",6,7
+072,146,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",2,3
+072,152,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",4,5
+072,173,"Medio ambiente, territorio y recursos naturales",Trabajo y seguridad social,1,1
+072,189,"Medio ambiente, territorio y recursos naturales",Administración pública,3,4
+072,192,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+072,214,"Medio ambiente, territorio y recursos naturales",Administración pública,4,4
+073,001,"Medio ambiente, territorio y recursos naturales",Administración pública,6,6
+073,015,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+073,029,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+073,062,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,2
+073,086,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+073,110,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+073,122,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,2
+073,125,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",5,7
+073,146,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,2
+073,152,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",3,4
+073,173,"Medio ambiente, territorio y recursos naturales",Trabajo y seguridad social,1,1
+073,189,"Medio ambiente, territorio y recursos naturales",Administración pública,2,3
+073,192,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+073,214,"Medio ambiente, territorio y recursos naturales",Administración pública,4,4
+074,001,Justicia y sistema penal,Administración pública,6,6
+074,008,Justicia y sistema penal,Justicia y sistema penal,1,1
+074,009,Justicia y sistema penal,Justicia y sistema penal,2,2
+074,010,Justicia y sistema penal,Justicia y sistema penal,1,2
+074,015,Justicia y sistema penal,Administración pública,2,2
+074,021,Justicia y sistema penal,Justicia y sistema penal,2,4
+074,025,Justicia y sistema penal,Administración pública,1,1
+074,086,Justicia y sistema penal,"Infraestructura, comunicaciones y transporte",2,2
+074,088,Justicia y sistema penal,Administración pública,1,1
+074,090,Justicia y sistema penal,Administración pública,1,1
+074,136,Justicia y sistema penal,Justicia y sistema penal,1,2
+074,152,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+074,153,Justicia y sistema penal,Administración pública,1,1
+074,154,Justicia y sistema penal,Justicia y sistema penal,1,1
+074,213,Justicia y sistema penal,Administración pública,1,1
+074,214,Justicia y sistema penal,Administración pública,9,10
+074,219,Justicia y sistema penal,Administración pública,1,1
+074,221,Justicia y sistema penal,Justicia y sistema penal,1,3
+074,225,Justicia y sistema penal,Administración pública,1,1
+074,228,Justicia y sistema penal,Justicia y sistema penal,1,1
+074,229,Justicia y sistema penal,Justicia y sistema penal,2,2
+074,239,Justicia y sistema penal,Justicia y sistema penal,1,1
+074,241,Justicia y sistema penal,Justicia y sistema penal,1,1
+074,246,Justicia y sistema penal,Justicia y sistema penal,3,5
+074,266,Justicia y sistema penal,Administración pública,2,2
+074,312,Justicia y sistema penal,"Relaciones internacionales, migración y asuntos exteriores",1,1
+075,001,Seguridad y defensa,Administración pública,6,8
+075,004,Seguridad y defensa,Seguridad y defensa,3,3
+075,009,Seguridad y defensa,Justicia y sistema penal,5,8
+075,010,Seguridad y defensa,Justicia y sistema penal,2,2
+075,082,Seguridad y defensa,"Relaciones internacionales, migración y asuntos exteriores",1,1
+075,100,Seguridad y defensa,Seguridad y defensa,1,1
+075,116,Seguridad y defensa,Seguridad y defensa,1,1
+075,117,Seguridad y defensa,Trabajo y seguridad social,1,1
+075,136,Seguridad y defensa,Justicia y sistema penal,2,2
+075,137,Seguridad y defensa,Seguridad y defensa,2,2
+075,151,Seguridad y defensa,Trabajo y seguridad social,3,3
+075,158,Seguridad y defensa,Administración pública,1,1
+075,182,Seguridad y defensa,Justicia y sistema penal,1,1
+075,213,Seguridad y defensa,Administración pública,1,1
+075,214,Seguridad y defensa,Administración pública,2,2
+075,215,Seguridad y defensa,Salud,2,2
+075,219,Seguridad y defensa,Administración pública,1,1
+075,226,Seguridad y defensa,Seguridad y defensa,5,5
+075,229,Seguridad y defensa,Justicia y sistema penal,1,1
+075,241,Seguridad y defensa,Justicia y sistema penal,1,1
+075,242,Seguridad y defensa,Justicia y sistema penal,1,1
+075,250,Seguridad y defensa,Seguridad y defensa,2,2
+076,001,Seguridad y defensa,Administración pública,4,6
+076,008,Seguridad y defensa,Justicia y sistema penal,1,1
+076,010,Seguridad y defensa,Justicia y sistema penal,1,1
+076,082,Seguridad y defensa,"Relaciones internacionales, migración y asuntos exteriores",1,1
+076,100,Seguridad y defensa,Seguridad y defensa,1,1
+076,136,Seguridad y defensa,Justicia y sistema penal,2,2
+076,137,Seguridad y defensa,Seguridad y defensa,1,1
+076,210,Seguridad y defensa,Desarrollo social y derechos humanos,1,3
+076,215,Seguridad y defensa,Salud,1,1
+076,226,Seguridad y defensa,Seguridad y defensa,2,2
+076,242,Seguridad y defensa,Justicia y sistema penal,1,1
+077,001,Desarrollo social y derechos humanos,Administración pública,2,2
+077,117,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+077,149,Desarrollo social y derechos humanos,Administración pública,3,5
+077,173,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+077,215,Desarrollo social y derechos humanos,Salud,1,1
+077,251,Desarrollo social y derechos humanos,Administración pública,1,2
+078,251,Administración pública,Administración pública,1,1
+079,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,3
+079,035,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,2
+079,222,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",1,1
+080,117,Salud,Trabajo y seguridad social,1,1
+080,149,Salud,Administración pública,5,5
+080,151,Salud,Trabajo y seguridad social,2,2
+081,001,Trabajo y seguridad social,Administración pública,1,1
+081,006,Trabajo y seguridad social,"Hacienda, finanzas y fisco",4,7
+081,008,Trabajo y seguridad social,Justicia y sistema penal,1,1
+081,010,Trabajo y seguridad social,Justicia y sistema penal,1,1
+081,036,Trabajo y seguridad social,"Economía, comercio y empresa",1,2
+081,095,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+081,117,Trabajo y seguridad social,Trabajo y seguridad social,6,9
+081,118,Trabajo y seguridad social,Trabajo y seguridad social,1,1
+081,122,Trabajo y seguridad social,"Hacienda, finanzas y fisco",2,2
+081,126,Trabajo y seguridad social,Trabajo y seguridad social,6,11
+081,140,Trabajo y seguridad social,"Economía, comercio y empresa",1,1
+081,163,Trabajo y seguridad social,Administración pública,1,1
+081,173,Trabajo y seguridad social,Trabajo y seguridad social,2,2
+081,217,Trabajo y seguridad social,"Economía, comercio y empresa",4,5
+082,001,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,3,6
+082,065,"Relaciones internacionales, migración y asuntos exteriores","Economía, comercio y empresa",1,1
+082,074,"Relaciones internacionales, migración y asuntos exteriores",Justicia y sistema penal,1,1
+082,128,"Relaciones internacionales, migración y asuntos exteriores","Relaciones internacionales, migración y asuntos exteriores",2,2
+082,153,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,3,3
+082,184,"Relaciones internacionales, migración y asuntos exteriores",Desarrollo social y derechos humanos,2,2
+082,203,"Relaciones internacionales, migración y asuntos exteriores",Desarrollo social y derechos humanos,10,12
+082,210,"Relaciones internacionales, migración y asuntos exteriores",Desarrollo social y derechos humanos,1,1
+082,214,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,1,1
+082,226,"Relaciones internacionales, migración y asuntos exteriores",Seguridad y defensa,1,2
+082,313,"Relaciones internacionales, migración y asuntos exteriores","Relaciones internacionales, migración y asuntos exteriores",1,1
+083,017,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+083,115,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+083,149,"Medio ambiente, territorio y recursos naturales",Administración pública,1,3
+083,153,"Medio ambiente, territorio y recursos naturales",Administración pública,5,5
+083,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,3
+084,001,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,4,4
+084,153,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,1,1
+085,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,6,6
+085,003,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",6,7
+085,008,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,3,3
+085,010,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+085,096,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",10,10
+085,140,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",3,3
+085,153,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+085,161,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+085,172,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",3,3
+085,173,"Medio ambiente, territorio y recursos naturales",Trabajo y seguridad social,2,2
+085,189,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+085,199,"Medio ambiente, territorio y recursos naturales","Educación, ciencia, cultura y deporte",1,1
+085,218,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",2,2
+086,001,"Infraestructura, comunicaciones y transporte",Administración pública,4,5
+086,002,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,2,2
+086,003,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",1,1
+086,008,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,2,2
+086,015,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+086,025,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+086,032,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+086,039,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+086,060,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",2,2
+086,152,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",3,3
+086,153,"Infraestructura, comunicaciones y transporte",Administración pública,4,4
+086,187,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",1,1
+086,214,"Infraestructura, comunicaciones y transporte",Administración pública,3,3
+086,223,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",1,1
+087,001,"Economía, comercio y empresa",Administración pública,1,1
+087,153,"Economía, comercio y empresa",Administración pública,3,3
+088,001,Administración pública,Administración pública,2,2
+088,149,Administración pública,Administración pública,3,3
+088,152,Administración pública,"Hacienda, finanzas y fisco",2,3
+088,214,Administración pública,Administración pública,1,1
+088,236,Administración pública,Desarrollo social y derechos humanos,1,1
+088,251,Administración pública,Administración pública,1,1
+088,279,Administración pública,"Economía, comercio y empresa",1,1
+089,001,Administración pública,Administración pública,1,1
+089,029,Administración pública,"Medio ambiente, territorio y recursos naturales",2,4
+089,059,Administración pública,"Medio ambiente, territorio y recursos naturales",2,3
+089,088,Administración pública,Administración pública,1,1
+089,124,Administración pública,"Medio ambiente, territorio y recursos naturales",5,8
+089,125,Administración pública,"Medio ambiente, territorio y recursos naturales",4,5
+089,132,Administración pública,Administración pública,1,1
+089,152,Administración pública,"Hacienda, finanzas y fisco",1,1
+089,153,Administración pública,Administración pública,2,2
+089,157,Administración pública,"Economía, comercio y empresa",2,2
+089,190,Administración pública,"Medio ambiente, territorio y recursos naturales",2,3
+089,214,Administración pública,Administración pública,1,1
+089,223,Administración pública,"Medio ambiente, territorio y recursos naturales",1,1
+089,251,Administración pública,Administración pública,1,1
+090,001,Administración pública,Administración pública,1,1
+090,193,Administración pública,"Educación, ciencia, cultura y deporte",1,1
+091,040,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+091,145,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+091,153,"Economía, comercio y empresa",Administración pública,1,1
+091,196,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",2,2
+091,222,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",2,2
+092,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+092,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+092,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",8,8
+092,149,"Hacienda, finanzas y fisco",Administración pública,1,1
+092,151,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+092,153,"Hacienda, finanzas y fisco",Administración pública,1,1
+094,001,Seguridad y defensa,Administración pública,1,1
+094,010,Seguridad y defensa,Justicia y sistema penal,1,1
+094,016,Seguridad y defensa,"Infraestructura, comunicaciones y transporte",1,1
+094,027,Seguridad y defensa,"Infraestructura, comunicaciones y transporte",2,2
+094,153,Seguridad y defensa,Administración pública,1,1
+094,267,Seguridad y defensa,Seguridad y defensa,1,1
+095,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",3,4
+095,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+095,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,5,5
+095,151,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+095,163,"Hacienda, finanzas y fisco",Administración pública,1,1
+095,189,"Hacienda, finanzas y fisco",Administración pública,1,1
+095,284,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+096,003,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",1,1
+096,006,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+096,085,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",2,2
+096,145,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+096,152,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+096,173,"Infraestructura, comunicaciones y transporte",Trabajo y seguridad social,1,1
+097,280,Seguridad y defensa,Seguridad y defensa,2,2
+098,008,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+100,001,Seguridad y defensa,Administración pública,5,5
+100,008,Seguridad y defensa,Justicia y sistema penal,1,1
+100,009,Seguridad y defensa,Justicia y sistema penal,1,1
+100,136,Seguridad y defensa,Justicia y sistema penal,2,2
+100,153,Seguridad y defensa,Administración pública,1,1
+100,270,Seguridad y defensa,Justicia y sistema penal,1,1
+101,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+101,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+101,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+101,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,3,3
+101,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+101,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+103,001,Desarrollo social y derechos humanos,Administración pública,1,1
+103,199,Desarrollo social y derechos humanos,"Educación, ciencia, cultura y deporte",1,1
+104,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+104,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,5
+104,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+104,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+104,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+104,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+104,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+104,153,"Hacienda, finanzas y fisco",Administración pública,1,1
+104,178,"Hacienda, finanzas y fisco",Administración pública,1,1
+104,192,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+104,251,"Hacienda, finanzas y fisco",Administración pública,1,3
+105,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+106,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+106,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+106,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+106,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,3
+106,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+106,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+106,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+106,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+106,153,"Hacienda, finanzas y fisco",Administración pública,1,1
+106,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",4,4
+106,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",8,11
+106,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+106,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+107,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+107,006,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+107,008,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+107,027,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+107,085,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+107,153,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+107,161,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+107,172,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+107,222,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+107,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+108,001,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+108,003,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",2,2
+108,006,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+108,050,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+108,173,"Infraestructura, comunicaciones y transporte",Trabajo y seguridad social,3,5
+109,001,"Infraestructura, comunicaciones y transporte",Administración pública,9,10
+109,010,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,1,1
+109,014,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",1,1
+109,088,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+109,132,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+109,147,"Infraestructura, comunicaciones y transporte",Desarrollo social y derechos humanos,1,1
+109,149,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+109,153,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+109,187,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",2,2
+109,197,"Infraestructura, comunicaciones y transporte",Desarrollo social y derechos humanos,6,6
+109,216,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",2,2
+109,251,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+110,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+110,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,3
+110,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+110,163,"Hacienda, finanzas y fisco",Administración pública,1,1
+110,243,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+110,284,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+110,300,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+112,001,"Hacienda, finanzas y fisco",Administración pública,4,5
+112,053,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+112,062,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+112,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+112,125,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",1,1
+112,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,4
+113,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",13,18
+113,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",5,5
+113,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+113,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+113,081,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+113,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",10,16
+113,117,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+113,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+113,145,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+113,170,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+113,173,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+113,199,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+113,210,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+113,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+113,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+114,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",10,17
+114,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",3,4
+114,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,5
+114,113,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,12
+114,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+114,132,"Hacienda, finanzas y fisco",Administración pública,1,1
+114,148,"Hacienda, finanzas y fisco",Administración pública,2,2
+115,001,"Hacienda, finanzas y fisco",Administración pública,8,10
+115,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",62,101
+115,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",6,6
+115,014,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",2,2
+115,026,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+115,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",3,3
+115,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",6,7
+115,062,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+115,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+115,064,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+115,081,"Hacienda, finanzas y fisco",Trabajo y seguridad social,3,4
+115,083,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",1,1
+115,113,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",7,10
+115,114,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+115,116,"Hacienda, finanzas y fisco",Seguridad y defensa,1,2
+115,117,"Hacienda, finanzas y fisco",Trabajo y seguridad social,4,9
+115,118,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+115,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",11,25
+115,125,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",1,1
+115,126,"Hacienda, finanzas y fisco",Trabajo y seguridad social,8,14
+115,147,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+115,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+115,170,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",2,2
+115,173,"Hacienda, finanzas y fisco",Trabajo y seguridad social,6,6
+115,183,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",3,3
+115,188,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+115,189,"Hacienda, finanzas y fisco",Administración pública,1,1
+115,193,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+115,199,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",5,6
+115,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+115,216,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,3
+115,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+115,236,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+115,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+115,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,2
+116,002,Seguridad y defensa,Justicia y sistema penal,1,1
+116,004,Seguridad y defensa,Seguridad y defensa,1,1
+116,005,Seguridad y defensa,Justicia y sistema penal,1,1
+116,008,Seguridad y defensa,Justicia y sistema penal,7,8
+116,010,Seguridad y defensa,Justicia y sistema penal,1,1
+116,023,Seguridad y defensa,Seguridad y defensa,1,1
+116,075,Seguridad y defensa,Seguridad y defensa,1,1
+116,097,Seguridad y defensa,Seguridad y defensa,1,1
+116,115,Seguridad y defensa,"Hacienda, finanzas y fisco",1,1
+116,117,Seguridad y defensa,Trabajo y seguridad social,1,1
+116,149,Seguridad y defensa,Administración pública,3,3
+116,214,Seguridad y defensa,Administración pública,1,1
+116,218,Seguridad y defensa,"Hacienda, finanzas y fisco",1,1
+116,251,Seguridad y defensa,Administración pública,1,2
+116,264,Seguridad y defensa,Seguridad y defensa,1,1
+116,267,Seguridad y defensa,Seguridad y defensa,1,1
+117,006,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+117,081,Trabajo y seguridad social,Trabajo y seguridad social,4,6
+117,088,Trabajo y seguridad social,Administración pública,2,2
+117,126,Trabajo y seguridad social,Trabajo y seguridad social,7,10
+117,151,Trabajo y seguridad social,Trabajo y seguridad social,4,4
+117,173,Trabajo y seguridad social,Trabajo y seguridad social,3,4
+117,214,Trabajo y seguridad social,Administración pública,1,1
+117,284,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+118,001,Trabajo y seguridad social,Administración pública,1,1
+118,006,Trabajo y seguridad social,"Hacienda, finanzas y fisco",7,15
+118,010,Trabajo y seguridad social,Justicia y sistema penal,1,1
+118,052,Trabajo y seguridad social,Administración pública,1,2
+118,053,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+118,081,Trabajo y seguridad social,Trabajo y seguridad social,4,8
+118,126,Trabajo y seguridad social,Trabajo y seguridad social,7,13
+118,149,Trabajo y seguridad social,Administración pública,1,1
+118,152,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+118,173,Trabajo y seguridad social,Trabajo y seguridad social,6,9
+118,192,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+119,001,Trabajo y seguridad social,Administración pública,1,1
+119,002,Trabajo y seguridad social,Justicia y sistema penal,1,1
+119,063,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+119,095,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+119,149,Trabajo y seguridad social,Administración pública,6,6
+119,173,Trabajo y seguridad social,Trabajo y seguridad social,5,6
+119,251,Trabajo y seguridad social,Administración pública,2,2
+120,001,Desarrollo social y derechos humanos,Administración pública,2,3
+120,088,Desarrollo social y derechos humanos,Administración pública,2,2
+120,117,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+120,149,Desarrollo social y derechos humanos,Administración pública,1,1
+120,151,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+120,189,Desarrollo social y derechos humanos,Administración pública,1,1
+121,001,Desarrollo social y derechos humanos,Administración pública,5,5
+121,149,Desarrollo social y derechos humanos,Administración pública,6,6
+121,184,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+121,214,Desarrollo social y derechos humanos,Administración pública,1,1
+121,251,Desarrollo social y derechos humanos,Administración pública,1,2
+122,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",7,7
+122,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+122,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+122,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,3,3
+122,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",5,5
+122,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",6,10
+122,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+122,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+122,081,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,2
+122,153,"Hacienda, finanzas y fisco",Administración pública,1,1
+122,157,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+122,173,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+122,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",46,70
+122,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",6,9
+122,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,4
+124,001,"Medio ambiente, territorio y recursos naturales",Administración pública,4,4
+124,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+124,003,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",2,2
+124,014,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,3
+124,015,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+124,029,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+124,060,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+124,089,"Medio ambiente, territorio y recursos naturales",Administración pública,3,3
+124,140,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",2,2
+124,153,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+124,157,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",2,2
+124,189,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+125,001,"Medio ambiente, territorio y recursos naturales",Administración pública,4,4
+125,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+125,003,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",2,2
+125,006,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",2,3
+125,014,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,3
+125,015,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+125,035,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+125,050,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+125,060,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+125,062,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",9,11
+125,073,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",3,3
+125,083,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,2
+125,086,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+125,089,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+125,110,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+125,122,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+125,153,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+125,205,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,2,2
+126,001,Trabajo y seguridad social,Administración pública,2,2
+126,002,Trabajo y seguridad social,Justicia y sistema penal,1,1
+126,006,Trabajo y seguridad social,"Hacienda, finanzas y fisco",3,3
+126,010,Trabajo y seguridad social,Justicia y sistema penal,1,1
+126,081,Trabajo y seguridad social,Trabajo y seguridad social,2,2
+126,118,Trabajo y seguridad social,Trabajo y seguridad social,2,2
+126,152,Trabajo y seguridad social,"Hacienda, finanzas y fisco",2,3
+126,163,Trabajo y seguridad social,Administración pública,1,1
+126,173,Trabajo y seguridad social,Trabajo y seguridad social,16,22
+126,251,Trabajo y seguridad social,Administración pública,1,1
+126,270,Trabajo y seguridad social,Justicia y sistema penal,1,1
+126,284,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+127,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+127,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+127,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+127,163,"Hacienda, finanzas y fisco",Administración pública,2,2
+127,266,"Hacienda, finanzas y fisco",Administración pública,1,1
+128,001,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,5,7
+128,117,"Relaciones internacionales, migración y asuntos exteriores",Trabajo y seguridad social,4,8
+128,145,"Relaciones internacionales, migración y asuntos exteriores","Hacienda, finanzas y fisco",1,1
+128,153,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,1,1
+128,184,"Relaciones internacionales, migración y asuntos exteriores",Desarrollo social y derechos humanos,1,1
+128,214,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,7,10
+128,251,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,1,2
+129,001,Seguridad y defensa,Administración pública,2,2
+129,004,Seguridad y defensa,Seguridad y defensa,1,1
+130,145,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",2,3
+131,153,Administración pública,Administración pública,1,1
+131,173,Administración pública,Trabajo y seguridad social,1,1
+131,251,Administración pública,Administración pública,1,1
+132,001,Administración pública,Administración pública,6,6
+132,006,Administración pública,"Hacienda, finanzas y fisco",1,1
+132,008,Administración pública,Justicia y sistema penal,1,1
+132,100,Administración pública,Seguridad y defensa,1,1
+132,145,Administración pública,"Hacienda, finanzas y fisco",1,1
+132,152,Administración pública,"Hacienda, finanzas y fisco",2,5
+132,172,Administración pública,"Medio ambiente, territorio y recursos naturales",1,1
+132,214,Administración pública,Administración pública,2,4
+132,266,Administración pública,Administración pública,2,2
+133,001,Seguridad y defensa,Administración pública,4,4
+133,009,Seguridad y defensa,Justicia y sistema penal,5,5
+133,075,Seguridad y defensa,Seguridad y defensa,1,1
+133,100,Seguridad y defensa,Seguridad y defensa,3,3
+133,136,Seguridad y defensa,Justicia y sistema penal,1,2
+133,158,Seguridad y defensa,Administración pública,9,9
+133,213,Seguridad y defensa,Administración pública,10,10
+133,219,Seguridad y defensa,Administración pública,11,11
+133,226,Seguridad y defensa,Seguridad y defensa,3,3
+134,001,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+134,002,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,1,1
+134,008,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,1,1
+134,108,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+134,153,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+134,173,"Infraestructura, comunicaciones y transporte",Trabajo y seguridad social,1,1
+134,189,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+134,251,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+135,001,"Infraestructura, comunicaciones y transporte",Administración pública,3,3
+135,002,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,1,1
+135,003,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",1,1
+135,008,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,1,1
+135,012,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+135,026,"Infraestructura, comunicaciones y transporte",Desarrollo social y derechos humanos,1,1
+135,060,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+135,065,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",3,4
+135,108,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+135,140,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",3,4
+135,153,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+135,157,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",6,9
+135,158,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+135,170,"Infraestructura, comunicaciones y transporte","Educación, ciencia, cultura y deporte",1,1
+135,189,"Infraestructura, comunicaciones y transporte",Administración pública,3,3
+135,201,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+135,214,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+135,219,"Infraestructura, comunicaciones y transporte",Administración pública,3,3
+136,001,Justicia y sistema penal,Administración pública,2,2
+136,006,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,5
+136,009,Justicia y sistema penal,Justicia y sistema penal,10,10
+136,010,Justicia y sistema penal,Justicia y sistema penal,4,6
+136,082,Justicia y sistema penal,"Relaciones internacionales, migración y asuntos exteriores",1,1
+136,137,Justicia y sistema penal,Seguridad y defensa,1,1
+136,182,Justicia y sistema penal,Justicia y sistema penal,1,1
+136,215,Justicia y sistema penal,Salud,1,1
+136,240,Justicia y sistema penal,Justicia y sistema penal,1,1
+136,241,Justicia y sistema penal,Justicia y sistema penal,1,1
+136,242,Justicia y sistema penal,Justicia y sistema penal,1,1
+137,001,Seguridad y defensa,Administración pública,1,1
+137,010,Seguridad y defensa,Justicia y sistema penal,2,2
+137,226,Seguridad y defensa,Seguridad y defensa,1,1
+138,001,Administración pública,Administración pública,4,4
+138,015,Administración pública,Administración pública,3,3
+138,053,Administración pública,"Hacienda, finanzas y fisco",1,1
+138,086,Administración pública,"Infraestructura, comunicaciones y transporte",1,1
+138,088,Administración pública,Administración pública,1,1
+138,152,Administración pública,"Hacienda, finanzas y fisco",7,7
+138,153,Administración pública,Administración pública,1,1
+138,214,Administración pública,Administración pública,6,6
+138,219,Administración pública,Administración pública,1,1
+138,251,Administración pública,Administración pública,1,1
+139,001,"Educación, ciencia, cultura y deporte",Administración pública,2,2
+139,153,"Educación, ciencia, cultura y deporte",Administración pública,3,3
+139,170,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",6,9
+139,173,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+139,188,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",1,1
+140,001,"Economía, comercio y empresa",Administración pública,10,10
+140,008,"Economía, comercio y empresa",Justicia y sistema penal,3,3
+140,010,"Economía, comercio y empresa",Justicia y sistema penal,2,3
+140,125,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+140,149,"Economía, comercio y empresa",Administración pública,1,1
+140,152,"Economía, comercio y empresa","Hacienda, finanzas y fisco",2,2
+140,157,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+140,163,"Economía, comercio y empresa",Administración pública,1,1
+140,214,"Economía, comercio y empresa",Administración pública,1,1
+141,001,Administración pública,Administración pública,3,3
+141,201,Administración pública,Administración pública,1,1
+141,224,Administración pública,Justicia y sistema penal,1,1
+142,003,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+142,217,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+143,001,Justicia y sistema penal,Administración pública,2,2
+143,002,Justicia y sistema penal,Justicia y sistema penal,2,2
+143,014,Justicia y sistema penal,"Medio ambiente, territorio y recursos naturales",1,1
+143,145,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+143,203,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+143,229,Justicia y sistema penal,Justicia y sistema penal,2,2
+144,001,Justicia y sistema penal,Administración pública,1,1
+144,270,Justicia y sistema penal,Justicia y sistema penal,3,4
+145,001,"Hacienda, finanzas y fisco",Administración pública,2,4
+145,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",15,15
+145,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,3
+145,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",3,5
+145,016,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",5,7
+145,017,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",7,10
+145,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,4
+145,027,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",2,2
+145,032,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",1,1
+145,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,3
+145,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,3
+145,060,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",2,2
+145,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,4
+145,064,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+145,065,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,2
+145,079,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+145,082,"Hacienda, finanzas y fisco","Relaciones internacionales, migración y asuntos exteriores",3,3
+145,083,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",6,6
+145,096,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",2,2
+145,104,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+145,106,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+145,114,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+145,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,5
+145,117,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+145,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",6,9
+145,126,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+145,128,"Hacienda, finanzas y fisco","Relaciones internacionales, migración y asuntos exteriores",3,3
+145,131,"Hacienda, finanzas y fisco",Administración pública,1,1
+145,135,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",6,9
+145,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+145,153,"Hacienda, finanzas y fisco",Administración pública,1,1
+145,173,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+145,187,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",1,3
+145,195,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+145,199,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+145,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,5
+145,215,"Hacienda, finanzas y fisco",Salud,1,1
+145,221,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+145,222,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",1,1
+145,223,"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",2,2
+145,229,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+145,251,"Hacienda, finanzas y fisco",Administración pública,1,1
+145,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+145,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+145,307,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",4,4
+146,044,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+146,251,"Hacienda, finanzas y fisco",Administración pública,1,1
+147,002,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+147,024,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+147,088,Desarrollo social y derechos humanos,Administración pública,1,1
+147,153,Desarrollo social y derechos humanos,Administración pública,1,1
+147,215,Desarrollo social y derechos humanos,Salud,1,1
+149,001,Administración pública,Administración pública,2,2
+149,088,Administración pública,Administración pública,2,2
+149,140,Administración pública,"Economía, comercio y empresa",1,1
+149,163,Administración pública,Administración pública,1,1
+149,189,Administración pública,Administración pública,1,1
+149,251,Administración pública,Administración pública,4,4
+150,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",11,15
+151,008,Trabajo y seguridad social,Justicia y sistema penal,1,1
+151,117,Trabajo y seguridad social,Trabajo y seguridad social,4,5
+151,173,Trabajo y seguridad social,Trabajo y seguridad social,3,3
+151,214,Trabajo y seguridad social,Administración pública,2,2
+151,235,Trabajo y seguridad social,Desarrollo social y derechos humanos,1,1
+152,001,"Hacienda, finanzas y fisco",Administración pública,9,14
+152,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+152,015,"Hacienda, finanzas y fisco",Administración pública,1,1
+152,032,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",1,1
+152,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,6
+152,040,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+152,086,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",1,1
+152,088,"Hacienda, finanzas y fisco",Administración pública,2,2
+152,090,"Hacienda, finanzas y fisco",Administración pública,1,1
+152,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+152,112,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,5
+152,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+152,131,"Hacienda, finanzas y fisco",Administración pública,1,1
+152,146,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,6
+152,149,"Hacienda, finanzas y fisco",Administración pública,3,3
+152,153,"Hacienda, finanzas y fisco",Administración pública,2,2
+152,173,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+152,189,"Hacienda, finanzas y fisco",Administración pública,1,1
+152,208,"Hacienda, finanzas y fisco",Administración pública,1,1
+152,212,"Hacienda, finanzas y fisco",Seguridad y defensa,1,1
+152,251,"Hacienda, finanzas y fisco",Administración pública,2,5
+152,277,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",3,3
+153,003,Administración pública,"Economía, comercio y empresa",1,1
+153,006,Administración pública,"Hacienda, finanzas y fisco",1,1
+153,008,Administración pública,Justicia y sistema penal,1,1
+153,163,Administración pública,Administración pública,1,1
+154,006,Justicia y sistema penal,"Hacienda, finanzas y fisco",5,6
+154,008,Justicia y sistema penal,Justicia y sistema penal,4,4
+154,021,Justicia y sistema penal,Justicia y sistema penal,1,1
+154,035,Justicia y sistema penal,"Economía, comercio y empresa",2,3
+154,053,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+154,115,Justicia y sistema penal,"Hacienda, finanzas y fisco",2,2
+154,127,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,2
+154,149,Justicia y sistema penal,Administración pública,1,1
+154,162,Justicia y sistema penal,Justicia y sistema penal,2,4
+154,214,Justicia y sistema penal,Administración pública,2,2
+154,272,Justicia y sistema penal,Justicia y sistema penal,5,5
+155,001,"Economía, comercio y empresa",Administración pública,1,1
+155,030,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+155,040,"Economía, comercio y empresa","Economía, comercio y empresa",5,5
+155,088,"Economía, comercio y empresa",Administración pública,1,1
+155,152,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+155,153,"Economía, comercio y empresa",Administración pública,2,2
+155,166,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",3,3
+155,168,"Economía, comercio y empresa","Economía, comercio y empresa",4,4
+156,003,"Economía, comercio y empresa","Economía, comercio y empresa",2,2
+156,006,"Economía, comercio y empresa","Hacienda, finanzas y fisco",2,2
+156,008,"Economía, comercio y empresa",Justicia y sistema penal,2,2
+156,010,"Economía, comercio y empresa",Justicia y sistema penal,1,1
+156,149,"Economía, comercio y empresa",Administración pública,1,1
+156,153,"Economía, comercio y empresa",Administración pública,2,2
+156,157,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+156,173,"Economía, comercio y empresa",Trabajo y seguridad social,1,1
+156,311,"Economía, comercio y empresa","Relaciones internacionales, migración y asuntos exteriores",1,1
+156,312,"Economía, comercio y empresa","Relaciones internacionales, migración y asuntos exteriores",1,1
+157,002,"Economía, comercio y empresa",Justicia y sistema penal,1,1
+157,003,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+157,006,"Economía, comercio y empresa","Hacienda, finanzas y fisco",2,2
+157,008,"Economía, comercio y empresa",Justicia y sistema penal,2,2
+157,027,"Economía, comercio y empresa","Infraestructura, comunicaciones y transporte",2,3
+157,117,"Economía, comercio y empresa",Trabajo y seguridad social,1,1
+157,140,"Economía, comercio y empresa","Economía, comercio y empresa",2,2
+157,151,"Economía, comercio y empresa",Trabajo y seguridad social,1,1
+157,153,"Economía, comercio y empresa",Administración pública,5,5
+157,176,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+157,199,"Economía, comercio y empresa","Educación, ciencia, cultura y deporte",1,1
+157,203,"Economía, comercio y empresa",Desarrollo social y derechos humanos,3,3
+157,217,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+157,275,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+157,284,"Economía, comercio y empresa","Hacienda, finanzas y fisco",2,2
+158,001,Administración pública,Administración pública,2,2
+158,008,Administración pública,Justicia y sistema penal,1,1
+158,153,Administración pública,Administración pública,1,2
+158,215,Administración pública,Salud,1,1
+158,288,Administración pública,"Hacienda, finanzas y fisco",1,1
+159,001,"Educación, ciencia, cultura y deporte",Administración pública,4,4
+159,002,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,1,1
+159,003,"Educación, ciencia, cultura y deporte","Economía, comercio y empresa",2,2
+159,008,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,1,1
+159,121,"Educación, ciencia, cultura y deporte",Desarrollo social y derechos humanos,1,1
+159,153,"Educación, ciencia, cultura y deporte",Administración pública,3,3
+159,156,"Educación, ciencia, cultura y deporte","Economía, comercio y empresa",1,1
+159,170,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",3,3
+159,183,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",1,1
+159,194,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",2,2
+159,195,"Educación, ciencia, cultura y deporte",Desarrollo social y derechos humanos,2,2
+160,001,Administración pública,Administración pública,8,9
+160,053,Administración pública,"Hacienda, finanzas y fisco",1,1
+160,138,Administración pública,Administración pública,1,1
+160,152,Administración pública,"Hacienda, finanzas y fisco",3,3
+160,173,Administración pública,Trabajo y seguridad social,1,1
+160,214,Administración pública,Administración pública,3,3
+161,001,"Medio ambiente, territorio y recursos naturales",Administración pública,4,4
+161,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,3,3
+161,008,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,9,10
+161,009,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+161,010,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,2
+161,017,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+161,021,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+161,085,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+161,189,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+161,196,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+161,222,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+161,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",6,9
+161,238,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+162,001,Justicia y sistema penal,Administración pública,1,1
+162,002,Justicia y sistema penal,Justicia y sistema penal,2,3
+162,006,Justicia y sistema penal,"Hacienda, finanzas y fisco",3,3
+162,050,Justicia y sistema penal,Administración pública,1,1
+162,153,Justicia y sistema penal,Administración pública,2,2
+162,154,Justicia y sistema penal,Justicia y sistema penal,1,1
+162,173,Justicia y sistema penal,Trabajo y seguridad social,1,2
+162,189,Justicia y sistema penal,Administración pública,1,1
+163,001,Administración pública,Administración pública,2,3
+163,266,Administración pública,Administración pública,1,1
+163,270,Administración pública,Justicia y sistema penal,1,1
+164,001,Administración pública,Administración pública,2,2
+164,201,Administración pública,Administración pública,1,1
+164,224,Administración pública,Justicia y sistema penal,1,1
+165,006,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+165,013,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+165,152,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+165,153,"Medio ambiente, territorio y recursos naturales",Administración pública,3,4
+165,215,"Medio ambiente, territorio y recursos naturales",Salud,1,1
+166,152,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+166,153,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+167,137,Seguridad y defensa,Seguridad y defensa,2,2
+167,145,Seguridad y defensa,"Hacienda, finanzas y fisco",3,3
+167,153,Seguridad y defensa,Administración pública,3,3
+167,226,Seguridad y defensa,Seguridad y defensa,1,1
+168,145,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+168,153,"Economía, comercio y empresa",Administración pública,2,3
+169,002,"Economía, comercio y empresa",Justicia y sistema penal,1,1
+169,003,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+169,006,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+169,013,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+169,050,"Economía, comercio y empresa",Administración pública,1,1
+169,053,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+169,096,"Economía, comercio y empresa","Infraestructura, comunicaciones y transporte",1,2
+169,122,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+169,153,"Economía, comercio y empresa",Administración pública,4,4
+169,189,"Economía, comercio y empresa",Administración pública,2,2
+169,226,"Economía, comercio y empresa",Seguridad y defensa,1,1
+169,251,"Economía, comercio y empresa",Administración pública,1,1
+170,002,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,1,1
+170,003,"Educación, ciencia, cultura y deporte","Economía, comercio y empresa",2,2
+170,008,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,2,2
+170,010,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,1,1
+170,013,"Educación, ciencia, cultura y deporte","Economía, comercio y empresa",1,1
+170,153,"Educación, ciencia, cultura y deporte",Administración pública,3,3
+170,205,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,1,1
+170,217,"Educación, ciencia, cultura y deporte","Economía, comercio y empresa",1,1
+170,310,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+171,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+171,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+172,001,"Medio ambiente, territorio y recursos naturales",Administración pública,6,6
+172,108,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+172,189,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+172,215,"Medio ambiente, territorio y recursos naturales",Salud,1,1
+173,001,Trabajo y seguridad social,Administración pública,6,6
+173,006,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+173,081,Trabajo y seguridad social,Trabajo y seguridad social,1,1
+173,108,Trabajo y seguridad social,"Infraestructura, comunicaciones y transporte",3,3
+173,115,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+173,118,Trabajo y seguridad social,Trabajo y seguridad social,2,2
+173,122,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+173,126,Trabajo y seguridad social,Trabajo y seguridad social,9,10
+173,170,Trabajo y seguridad social,"Educación, ciencia, cultura y deporte",1,1
+173,181,Trabajo y seguridad social,Desarrollo social y derechos humanos,1,1
+173,199,Trabajo y seguridad social,"Educación, ciencia, cultura y deporte",1,1
+173,213,Trabajo y seguridad social,Administración pública,1,1
+173,214,Trabajo y seguridad social,Administración pública,2,2
+173,215,Trabajo y seguridad social,Salud,1,1
+173,219,Trabajo y seguridad social,Administración pública,4,5
+173,235,Trabajo y seguridad social,Desarrollo social y derechos humanos,1,1
+173,270,Trabajo y seguridad social,Justicia y sistema penal,1,1
+174,009,Salud,Justicia y sistema penal,1,1
+174,010,Salud,Justicia y sistema penal,1,2
+174,153,Salud,Administración pública,1,1
+174,215,Salud,Salud,2,2
+175,006,Seguridad y defensa,"Hacienda, finanzas y fisco",1,1
+175,008,Seguridad y defensa,Justicia y sistema penal,3,3
+175,013,Seguridad y defensa,"Economía, comercio y empresa",1,1
+175,035,Seguridad y defensa,"Economía, comercio y empresa",1,1
+175,100,Seguridad y defensa,Seguridad y defensa,3,3
+175,137,Seguridad y defensa,Seguridad y defensa,1,1
+175,140,Seguridad y defensa,"Economía, comercio y empresa",1,1
+175,153,Seguridad y defensa,Administración pública,1,1
+175,215,Seguridad y defensa,Salud,1,1
+175,238,Seguridad y defensa,"Medio ambiente, territorio y recursos naturales",1,1
+176,217,"Economía, comercio y empresa","Economía, comercio y empresa",2,2
+177,001,"Economía, comercio y empresa",Administración pública,2,2
+177,030,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+177,194,"Economía, comercio y empresa","Educación, ciencia, cultura y deporte",2,2
+178,001,Administración pública,Administración pública,2,2
+178,002,Administración pública,Justicia y sistema penal,1,3
+178,009,Administración pública,Justicia y sistema penal,3,3
+178,010,Administración pública,Justicia y sistema penal,1,1
+178,013,Administración pública,"Economía, comercio y empresa",2,2
+178,104,Administración pública,"Hacienda, finanzas y fisco",4,4
+178,115,Administración pública,"Hacienda, finanzas y fisco",3,3
+178,122,Administración pública,"Hacienda, finanzas y fisco",1,1
+178,137,Administración pública,Seguridad y defensa,1,1
+178,149,Administración pública,Administración pública,4,4
+178,170,Administración pública,"Educación, ciencia, cultura y deporte",1,1
+178,173,Administración pública,Trabajo y seguridad social,2,2
+178,189,Administración pública,Administración pública,1,1
+178,214,Administración pública,Administración pública,2,2
+178,218,Administración pública,"Hacienda, finanzas y fisco",1,1
+178,245,Administración pública,Justicia y sistema penal,1,1
+178,251,Administración pública,Administración pública,1,2
+179,001,"Hacienda, finanzas y fisco",Administración pública,4,5
+179,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+179,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+179,009,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+179,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,5,5
+179,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+179,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+179,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+179,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+179,064,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+179,074,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+179,081,"Hacienda, finanzas y fisco",Trabajo y seguridad social,2,2
+179,101,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+179,106,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+179,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+179,148,"Hacienda, finanzas y fisco",Administración pública,1,1
+179,153,"Hacienda, finanzas y fisco",Administración pública,4,4
+179,205,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+179,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+179,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+179,219,"Hacienda, finanzas y fisco",Administración pública,2,2
+179,251,"Hacienda, finanzas y fisco",Administración pública,1,1
+179,274,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+179,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+179,287,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,4
+180,009,Justicia y sistema penal,Justicia y sistema penal,1,1
+180,010,Justicia y sistema penal,Justicia y sistema penal,1,1
+180,051,Justicia y sistema penal,Justicia y sistema penal,1,1
+180,074,Justicia y sistema penal,Justicia y sistema penal,1,1
+180,136,Justicia y sistema penal,Justicia y sistema penal,1,1
+180,242,Justicia y sistema penal,Justicia y sistema penal,4,4
+181,001,Desarrollo social y derechos humanos,Administración pública,4,4
+181,008,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+181,088,Desarrollo social y derechos humanos,Administración pública,1,1
+181,149,Desarrollo social y derechos humanos,Administración pública,2,2
+181,173,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+181,236,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+181,251,Desarrollo social y derechos humanos,Administración pública,1,2
+182,001,Justicia y sistema penal,Administración pública,3,3
+182,009,Justicia y sistema penal,Justicia y sistema penal,1,1
+182,010,Justicia y sistema penal,Justicia y sistema penal,1,1
+182,085,Justicia y sistema penal,"Medio ambiente, territorio y recursos naturales",1,1
+182,100,Justicia y sistema penal,Seguridad y defensa,2,2
+182,136,Justicia y sistema penal,Justicia y sistema penal,1,1
+182,226,Justicia y sistema penal,Seguridad y defensa,1,1
+183,008,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,1,1
+183,010,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,2,2
+183,145,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,1
+183,153,"Educación, ciencia, cultura y deporte",Administración pública,3,5
+184,001,Desarrollo social y derechos humanos,Administración pública,4,5
+184,009,Desarrollo social y derechos humanos,Justicia y sistema penal,2,2
+184,010,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+184,014,Desarrollo social y derechos humanos,"Medio ambiente, territorio y recursos naturales",1,1
+184,173,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+184,213,Desarrollo social y derechos humanos,Administración pública,1,1
+184,221,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+184,226,Desarrollo social y derechos humanos,Seguridad y defensa,4,4
+185,001,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+185,017,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,5
+186,001,Administración pública,Administración pública,4,4
+186,008,Administración pública,Justicia y sistema penal,1,1
+186,149,Administración pública,Administración pública,3,3
+186,153,Administración pública,Administración pública,2,2
+186,183,Administración pública,"Educación, ciencia, cultura y deporte",5,5
+186,189,Administración pública,Administración pública,2,2
+186,214,Administración pública,Administración pública,1,1
+186,219,Administración pública,Administración pública,1,1
+186,251,Administración pública,Administración pública,1,1
+187,001,"Medio ambiente, territorio y recursos naturales",Administración pública,11,14
+187,014,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,2
+187,044,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+187,088,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+187,109,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+187,212,"Medio ambiente, territorio y recursos naturales",Seguridad y defensa,3,3
+187,214,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+187,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+188,115,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,1
+188,186,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+189,001,Administración pública,Administración pública,13,17
+189,002,Administración pública,Justicia y sistema penal,3,3
+189,008,Administración pública,Justicia y sistema penal,2,2
+189,015,Administración pública,Administración pública,2,2
+189,026,Administración pública,Desarrollo social y derechos humanos,2,2
+189,086,Administración pública,"Infraestructura, comunicaciones y transporte",2,2
+189,145,Administración pública,"Hacienda, finanzas y fisco",2,2
+189,149,Administración pública,Administración pública,1,1
+189,152,Administración pública,"Hacienda, finanzas y fisco",1,1
+189,153,Administración pública,Administración pública,4,4
+189,161,Administración pública,"Medio ambiente, territorio y recursos naturales",1,1
+189,172,Administración pública,"Medio ambiente, territorio y recursos naturales",2,3
+189,178,Administración pública,Administración pública,1,1
+189,183,Administración pública,"Educación, ciencia, cultura y deporte",3,3
+189,251,Administración pública,Administración pública,1,2
+190,001,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+190,017,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+190,088,"Medio ambiente, territorio y recursos naturales",Administración pública,3,3
+190,149,"Medio ambiente, territorio y recursos naturales",Administración pública,4,4
+190,152,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+190,199,"Medio ambiente, territorio y recursos naturales","Educación, ciencia, cultura y deporte",1,1
+190,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+190,251,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+191,001,Administración pública,Administración pública,6,6
+191,053,Administración pública,"Hacienda, finanzas y fisco",2,2
+191,153,Administración pública,Administración pública,1,1
+191,197,Administración pública,Desarrollo social y derechos humanos,1,1
+191,201,Administración pública,Administración pública,2,2
+191,214,Administración pública,Administración pública,1,1
+191,219,Administración pública,Administración pública,2,2
+192,001,"Hacienda, finanzas y fisco",Administración pública,4,5
+192,011,"Hacienda, finanzas y fisco",Administración pública,1,1
+192,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",9,14
+192,053,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+192,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",7,8
+192,189,"Hacienda, finanzas y fisco",Administración pública,1,2
+192,197,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+193,001,"Educación, ciencia, cultura y deporte",Administración pública,3,3
+193,008,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,1,1
+193,010,"Educación, ciencia, cultura y deporte",Justicia y sistema penal,1,1
+193,015,"Educación, ciencia, cultura y deporte",Administración pública,1,2
+193,086,"Educación, ciencia, cultura y deporte","Infraestructura, comunicaciones y transporte",1,2
+193,149,"Educación, ciencia, cultura y deporte",Administración pública,3,3
+193,152,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,1
+193,153,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+193,173,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,2,2
+193,199,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",1,1
+193,226,"Educación, ciencia, cultura y deporte",Seguridad y defensa,2,2
+193,251,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+194,001,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+194,152,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,1
+194,170,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",1,1
+194,235,"Educación, ciencia, cultura y deporte",Desarrollo social y derechos humanos,1,1
+194,251,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+195,001,Desarrollo social y derechos humanos,Administración pública,5,5
+195,149,Desarrollo social y derechos humanos,Administración pública,1,1
+195,151,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+196,001,"Medio ambiente, territorio y recursos naturales",Administración pública,4,6
+196,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+196,014,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+196,035,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+196,040,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",3,4
+196,088,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+196,149,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+196,153,"Medio ambiente, territorio y recursos naturales",Administración pública,3,4
+196,161,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+196,166,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+196,178,"Medio ambiente, territorio y recursos naturales",Administración pública,1,2
+196,190,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,2
+196,218,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+196,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",7,7
+196,251,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+197,001,Desarrollo social y derechos humanos,Administración pública,4,4
+197,088,Desarrollo social y derechos humanos,Administración pública,3,3
+197,152,Desarrollo social y derechos humanos,"Hacienda, finanzas y fisco",1,1
+197,203,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+198,001,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+198,088,"Medio ambiente, territorio y recursos naturales",Administración pública,2,4
+198,132,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+198,153,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+198,190,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+198,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",4,4
+198,238,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+198,275,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+199,001,"Educación, ciencia, cultura y deporte",Administración pública,17,19
+199,088,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+199,153,"Educación, ciencia, cultura y deporte",Administración pública,2,2
+199,173,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+199,181,"Educación, ciencia, cultura y deporte",Desarrollo social y derechos humanos,1,1
+199,183,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",1,1
+199,187,"Educación, ciencia, cultura y deporte","Medio ambiente, territorio y recursos naturales",1,1
+199,189,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+199,200,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",5,5
+199,203,"Educación, ciencia, cultura y deporte",Desarrollo social y derechos humanos,1,1
+199,212,"Educación, ciencia, cultura y deporte",Seguridad y defensa,1,1
+199,214,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+199,215,"Educación, ciencia, cultura y deporte",Salud,2,2
+199,227,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",7,8
+199,236,"Educación, ciencia, cultura y deporte",Desarrollo social y derechos humanos,1,1
+200,001,"Educación, ciencia, cultura y deporte",Administración pública,20,21
+200,053,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,1
+200,088,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+200,153,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+200,173,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+200,199,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",12,14
+200,212,"Educación, ciencia, cultura y deporte",Seguridad y defensa,1,1
+201,001,Administración pública,Administración pública,4,5
+201,011,Administración pública,Administración pública,3,3
+201,179,Administración pública,"Hacienda, finanzas y fisco",1,1
+201,184,Administración pública,Desarrollo social y derechos humanos,3,4
+201,208,Administración pública,Administración pública,13,18
+201,210,Administración pública,Desarrollo social y derechos humanos,1,1
+201,214,Administración pública,Administración pública,4,7
+201,224,Administración pública,Justicia y sistema penal,5,5
+201,225,Administración pública,Administración pública,1,1
+201,228,Administración pública,Justicia y sistema penal,1,1
+201,266,Administración pública,Administración pública,2,3
+201,317,Administración pública,Administración pública,1,1
+202,001,Desarrollo social y derechos humanos,Administración pública,3,3
+202,040,Desarrollo social y derechos humanos,"Economía, comercio y empresa",1,1
+202,088,Desarrollo social y derechos humanos,Administración pública,1,1
+202,140,Desarrollo social y derechos humanos,"Economía, comercio y empresa",1,2
+202,156,Desarrollo social y derechos humanos,"Economía, comercio y empresa",1,1
+202,214,Desarrollo social y derechos humanos,Administración pública,2,2
+202,215,Desarrollo social y derechos humanos,Salud,2,3
+203,001,Desarrollo social y derechos humanos,Administración pública,20,22
+203,009,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+203,024,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,2,2
+203,082,Desarrollo social y derechos humanos,"Relaciones internacionales, migración y asuntos exteriores",2,2
+203,153,Desarrollo social y derechos humanos,Administración pública,2,2
+203,181,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+203,184,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,2,2
+203,199,Desarrollo social y derechos humanos,"Educación, ciencia, cultura y deporte",1,1
+203,213,Desarrollo social y derechos humanos,Administración pública,1,1
+203,215,Desarrollo social y derechos humanos,Salud,2,2
+203,221,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+203,251,Desarrollo social y derechos humanos,Administración pública,1,1
+205,001,Justicia y sistema penal,Administración pública,9,10
+205,003,Justicia y sistema penal,"Economía, comercio y empresa",1,1
+205,008,Justicia y sistema penal,Justicia y sistema penal,5,5
+205,035,Justicia y sistema penal,"Economía, comercio y empresa",1,1
+205,154,Justicia y sistema penal,Justicia y sistema penal,1,1
+205,173,Justicia y sistema penal,Trabajo y seguridad social,1,1
+205,179,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+205,214,Justicia y sistema penal,Administración pública,3,3
+205,219,Justicia y sistema penal,Administración pública,2,2
+206,001,"Infraestructura, comunicaciones y transporte",Administración pública,5,6
+206,032,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",2,2
+206,060,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+206,123,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+206,184,"Infraestructura, comunicaciones y transporte",Desarrollo social y derechos humanos,1,1
+206,187,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",3,3
+206,190,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",1,1
+206,213,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+206,219,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+206,221,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,2,3
+206,236,"Infraestructura, comunicaciones y transporte",Desarrollo social y derechos humanos,1,1
+207,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,5
+207,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+207,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,5,5
+207,013,"Hacienda, finanzas y fisco","Economía, comercio y empresa",3,4
+207,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+207,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,3
+207,040,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+207,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+207,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+207,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+207,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,5
+207,105,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+207,106,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+207,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,6
+207,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,6
+207,146,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+207,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",10,11
+207,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",9,14
+207,243,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+207,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+207,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+207,287,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+207,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+208,001,Administración pública,Administración pública,2,2
+208,006,Administración pública,"Hacienda, finanzas y fisco",1,1
+208,184,Administración pública,Desarrollo social y derechos humanos,1,1
+208,201,Administración pública,Administración pública,8,8
+208,212,Administración pública,Seguridad y defensa,1,1
+209,001,"Economía, comercio y empresa",Administración pública,5,5
+209,017,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,2
+209,030,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+209,039,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+209,049,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+209,153,"Economía, comercio y empresa",Administración pública,8,9
+209,163,"Economía, comercio y empresa",Administración pública,1,1
+209,165,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+209,178,"Economía, comercio y empresa",Administración pública,1,1
+209,223,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",3,3
+209,251,"Economía, comercio y empresa",Administración pública,4,4
+210,215,Desarrollo social y derechos humanos,Salud,1,1
+211,001,Desarrollo social y derechos humanos,Administración pública,2,2
+211,153,Desarrollo social y derechos humanos,Administración pública,1,1
+212,040,Seguridad y defensa,"Economía, comercio y empresa",1,1
+212,088,Seguridad y defensa,Administración pública,2,2
+212,152,Seguridad y defensa,"Hacienda, finanzas y fisco",2,2
+213,001,Administración pública,Administración pública,3,3
+213,008,Administración pública,Justicia y sistema penal,1,1
+213,153,Administración pública,Administración pública,1,1
+213,203,Administración pública,Desarrollo social y derechos humanos,1,1
+213,219,Administración pública,Administración pública,7,9
+214,001,Administración pública,Administración pública,2,5
+214,002,Administración pública,Justicia y sistema penal,1,1
+214,006,Administración pública,"Hacienda, finanzas y fisco",3,3
+214,021,Administración pública,Justicia y sistema penal,1,1
+214,117,Administración pública,Trabajo y seguridad social,1,1
+214,138,Administración pública,Administración pública,1,1
+214,140,Administración pública,"Economía, comercio y empresa",1,1
+214,149,Administración pública,Administración pública,1,1
+214,151,Administración pública,Trabajo y seguridad social,1,1
+214,153,Administración pública,Administración pública,1,1
+214,154,Administración pública,Justicia y sistema penal,1,1
+214,184,Administración pública,Desarrollo social y derechos humanos,1,1
+214,217,Administración pública,"Economía, comercio y empresa",1,1
+214,225,Administración pública,Administración pública,4,6
+214,251,Administración pública,Administración pública,1,1
+215,001,Salud,Administración pública,10,10
+215,002,Salud,Justicia y sistema penal,1,1
+215,005,Salud,Justicia y sistema penal,1,1
+215,010,Salud,Justicia y sistema penal,4,4
+215,015,Salud,Administración pública,2,2
+215,039,Salud,"Hacienda, finanzas y fisco",1,3
+215,053,Salud,"Hacienda, finanzas y fisco",1,1
+215,152,Salud,"Hacienda, finanzas y fisco",1,1
+215,153,Salud,Administración pública,1,1
+215,165,Salud,"Medio ambiente, territorio y recursos naturales",2,2
+215,173,Salud,Trabajo y seguridad social,1,1
+215,192,Salud,"Hacienda, finanzas y fisco",5,7
+215,205,Salud,Justicia y sistema penal,1,1
+215,210,Salud,Desarrollo social y derechos humanos,1,1
+215,214,Salud,Administración pública,1,1
+215,226,Salud,Seguridad y defensa,1,1
+215,229,Salud,Justicia y sistema penal,2,2
+215,251,Salud,Administración pública,2,3
+215,305,Salud,Administración pública,1,1
+216,036,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+216,065,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+216,071,"Economía, comercio y empresa",Desarrollo social y derechos humanos,1,1
+216,126,"Economía, comercio y empresa",Trabajo y seguridad social,1,1
+216,217,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+216,285,"Economía, comercio y empresa","Hacienda, finanzas y fisco",4,4
+217,003,"Economía, comercio y empresa","Economía, comercio y empresa",11,14
+217,006,"Economía, comercio y empresa","Hacienda, finanzas y fisco",2,2
+217,065,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+217,122,"Economía, comercio y empresa","Hacienda, finanzas y fisco",2,2
+218,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",14,16
+218,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+218,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+218,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,4
+218,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+219,001,Administración pública,Administración pública,9,10
+219,062,Administración pública,"Hacienda, finanzas y fisco",1,1
+219,066,Administración pública,"Medio ambiente, territorio y recursos naturales",1,2
+219,110,Administración pública,"Hacienda, finanzas y fisco",1,3
+219,112,Administración pública,"Hacienda, finanzas y fisco",1,1
+219,125,Administración pública,"Medio ambiente, territorio y recursos naturales",1,3
+219,140,Administración pública,"Economía, comercio y empresa",1,1
+219,145,Administración pública,"Hacienda, finanzas y fisco",1,2
+219,153,Administración pública,Administración pública,1,1
+219,192,Administración pública,"Hacienda, finanzas y fisco",2,2
+219,270,Administración pública,Justicia y sistema penal,1,1
+219,312,Administración pública,"Relaciones internacionales, migración y asuntos exteriores",1,1
+220,008,"Economía, comercio y empresa",Justicia y sistema penal,1,1
+220,153,"Economía, comercio y empresa",Administración pública,1,2
+220,157,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+220,210,"Economía, comercio y empresa",Desarrollo social y derechos humanos,1,1
+220,223,"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",1,1
+221,001,Justicia y sistema penal,Administración pública,6,6
+221,002,Justicia y sistema penal,Justicia y sistema penal,1,1
+221,009,Justicia y sistema penal,Justicia y sistema penal,2,2
+221,074,Justicia y sistema penal,Justicia y sistema penal,1,1
+221,136,Justicia y sistema penal,Justicia y sistema penal,1,1
+221,173,Justicia y sistema penal,Trabajo y seguridad social,1,1
+221,215,Justicia y sistema penal,Salud,1,1
+221,226,Justicia y sistema penal,Seguridad y defensa,2,2
+222,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+222,050,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+222,153,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+222,161,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+222,165,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+222,166,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+222,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",19,19
+222,251,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+223,001,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+223,006,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+223,008,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+223,013,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,2
+223,017,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",6,6
+223,035,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+223,083,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+223,088,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+223,153,"Medio ambiente, territorio y recursos naturales",Administración pública,3,3
+223,161,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,2
+223,166,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",1,1
+223,172,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+223,196,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",4,4
+223,209,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+223,220,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+223,222,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+223,251,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+224,001,Justicia y sistema penal,Administración pública,12,15
+224,008,Justicia y sistema penal,Justicia y sistema penal,2,2
+224,173,Justicia y sistema penal,Trabajo y seguridad social,1,1
+224,184,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+224,201,Justicia y sistema penal,Administración pública,5,5
+224,270,Justicia y sistema penal,Justicia y sistema penal,2,2
+225,001,Administración pública,Administración pública,5,7
+225,149,Administración pública,Administración pública,2,2
+225,214,Administración pública,Administración pública,4,4
+225,219,Administración pública,Administración pública,1,1
+225,251,Administración pública,Administración pública,1,2
+226,001,Seguridad y defensa,Administración pública,13,13
+226,009,Seguridad y defensa,Justicia y sistema penal,5,5
+226,039,Seguridad y defensa,"Hacienda, finanzas y fisco",4,4
+226,100,Seguridad y defensa,Seguridad y defensa,1,1
+226,116,Seguridad y defensa,Seguridad y defensa,1,1
+226,137,Seguridad y defensa,Seguridad y defensa,1,1
+226,184,Seguridad y defensa,Desarrollo social y derechos humanos,3,3
+226,214,Seguridad y defensa,Administración pública,1,1
+226,244,Seguridad y defensa,Justicia y sistema penal,2,2
+226,250,Seguridad y defensa,Seguridad y defensa,1,1
+227,001,"Educación, ciencia, cultura y deporte",Administración pública,5,5
+227,039,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,2
+227,153,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+227,186,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+227,199,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",3,3
+227,213,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+227,219,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+228,001,Justicia y sistema penal,Administración pública,2,2
+228,010,Justicia y sistema penal,Justicia y sistema penal,3,3
+228,184,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+228,270,Justicia y sistema penal,Justicia y sistema penal,1,2
+229,001,Justicia y sistema penal,Administración pública,6,7
+229,009,Justicia y sistema penal,Justicia y sistema penal,13,16
+229,010,Justicia y sistema penal,Justicia y sistema penal,4,4
+229,021,Justicia y sistema penal,Justicia y sistema penal,1,1
+229,024,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+229,074,Justicia y sistema penal,Justicia y sistema penal,1,1
+229,180,Justicia y sistema penal,Justicia y sistema penal,2,2
+229,201,Justicia y sistema penal,Administración pública,1,1
+229,203,Justicia y sistema penal,Desarrollo social y derechos humanos,2,2
+229,210,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+229,215,Justicia y sistema penal,Salud,1,1
+229,221,Justicia y sistema penal,Justicia y sistema penal,9,9
+229,226,Justicia y sistema penal,Seguridad y defensa,4,5
+229,237,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+229,244,Justicia y sistema penal,Justicia y sistema penal,1,1
+229,247,Justicia y sistema penal,Seguridad y defensa,1,1
+229,270,Justicia y sistema penal,Justicia y sistema penal,1,1
+229,282,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+230,001,"Educación, ciencia, cultura y deporte",Administración pública,5,8
+230,013,"Educación, ciencia, cultura y deporte","Economía, comercio y empresa",1,1
+230,030,"Educación, ciencia, cultura y deporte","Medio ambiente, territorio y recursos naturales",1,1
+230,039,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,1
+230,071,"Educación, ciencia, cultura y deporte",Desarrollo social y derechos humanos,1,1
+230,088,"Educación, ciencia, cultura y deporte",Administración pública,3,3
+230,115,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,1
+230,149,"Educación, ciencia, cultura y deporte",Administración pública,7,8
+230,152,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",6,8
+230,160,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+230,214,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+230,251,"Educación, ciencia, cultura y deporte",Administración pública,2,2
+230,312,"Educación, ciencia, cultura y deporte","Relaciones internacionales, migración y asuntos exteriores",1,1
+231,215,Salud,Salud,13,13
+232,001,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+232,002,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+232,008,"Medio ambiente, territorio y recursos naturales",Justicia y sistema penal,1,1
+232,153,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+232,214,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+232,249,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+233,001,Salud,Administración pública,4,4
+233,002,Salud,Justicia y sistema penal,1,1
+233,080,Salud,Salud,1,1
+233,088,Salud,Administración pública,2,2
+233,149,Salud,Administración pública,1,1
+233,153,Salud,Administración pública,1,1
+233,199,Salud,"Educación, ciencia, cultura y deporte",1,1
+233,215,Salud,Salud,2,2
+233,251,Salud,Administración pública,1,1
+234,203,Salud,Desarrollo social y derechos humanos,1,1
+234,215,Salud,Salud,3,5
+235,001,Desarrollo social y derechos humanos,Administración pública,3,3
+235,070,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,3,3
+235,088,Desarrollo social y derechos humanos,Administración pública,1,1
+235,163,Desarrollo social y derechos humanos,Administración pública,1,1
+235,173,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+235,181,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,2,2
+235,184,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+235,203,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+235,214,Desarrollo social y derechos humanos,Administración pública,1,1
+235,251,Desarrollo social y derechos humanos,Administración pública,1,1
+236,001,Desarrollo social y derechos humanos,Administración pública,2,2
+236,149,Desarrollo social y derechos humanos,Administración pública,3,3
+236,163,Desarrollo social y derechos humanos,Administración pública,1,1
+236,173,Desarrollo social y derechos humanos,Trabajo y seguridad social,1,1
+236,197,Desarrollo social y derechos humanos,Desarrollo social y derechos humanos,1,1
+236,199,Desarrollo social y derechos humanos,"Educación, ciencia, cultura y deporte",1,1
+236,251,Desarrollo social y derechos humanos,Administración pública,2,2
+237,001,Desarrollo social y derechos humanos,Administración pública,1,1
+237,226,Desarrollo social y derechos humanos,Seguridad y defensa,6,6
+238,001,"Medio ambiente, territorio y recursos naturales",Administración pública,3,4
+238,006,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+238,035,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+238,060,"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",1,1
+238,083,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+238,140,"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",1,1
+238,153,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+238,161,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",2,2
+238,198,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",3,3
+238,223,"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",7,7
+238,251,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+239,001,Justicia y sistema penal,Administración pública,1,1
+239,009,Justicia y sistema penal,Justicia y sistema penal,10,12
+239,010,Justicia y sistema penal,Justicia y sistema penal,3,3
+239,070,Justicia y sistema penal,Desarrollo social y derechos humanos,3,3
+239,180,Justicia y sistema penal,Justicia y sistema penal,1,1
+239,219,Justicia y sistema penal,Administración pública,1,1
+239,221,Justicia y sistema penal,Justicia y sistema penal,10,11
+239,226,Justicia y sistema penal,Seguridad y defensa,3,3
+239,270,Justicia y sistema penal,Justicia y sistema penal,2,2
+240,001,Justicia y sistema penal,Administración pública,3,3
+240,009,Justicia y sistema penal,Justicia y sistema penal,4,4
+240,010,Justicia y sistema penal,Justicia y sistema penal,2,2
+240,133,Justicia y sistema penal,Seguridad y defensa,3,3
+240,136,Justicia y sistema penal,Justicia y sistema penal,1,1
+240,226,Justicia y sistema penal,Seguridad y defensa,3,4
+240,244,Justicia y sistema penal,Justicia y sistema penal,3,3
+240,245,Justicia y sistema penal,Justicia y sistema penal,1,1
+240,270,Justicia y sistema penal,Justicia y sistema penal,1,1
+241,001,Justicia y sistema penal,Administración pública,8,8
+241,006,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+241,008,Justicia y sistema penal,Justicia y sistema penal,1,1
+241,010,Justicia y sistema penal,Justicia y sistema penal,6,6
+241,082,Justicia y sistema penal,"Relaciones internacionales, migración y asuntos exteriores",3,3
+241,084,Justicia y sistema penal,"Relaciones internacionales, migración y asuntos exteriores",1,1
+241,136,Justicia y sistema penal,Justicia y sistema penal,4,4
+241,197,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+241,210,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+241,215,Justicia y sistema penal,Salud,2,2
+241,226,Justicia y sistema penal,Seguridad y defensa,3,3
+241,251,Justicia y sistema penal,Administración pública,1,1
+241,270,Justicia y sistema penal,Justicia y sistema penal,1,1
+241,313,Justicia y sistema penal,"Relaciones internacionales, migración y asuntos exteriores",1,1
+242,001,Justicia y sistema penal,Administración pública,3,3
+242,009,Justicia y sistema penal,Justicia y sistema penal,4,5
+242,010,Justicia y sistema penal,Justicia y sistema penal,5,5
+242,136,Justicia y sistema penal,Justicia y sistema penal,2,2
+242,221,Justicia y sistema penal,Justicia y sistema penal,1,1
+242,226,Justicia y sistema penal,Seguridad y defensa,2,4
+242,270,Justicia y sistema penal,Justicia y sistema penal,1,1
+244,001,Justicia y sistema penal,Administración pública,4,4
+244,009,Justicia y sistema penal,Justicia y sistema penal,4,4
+244,010,Justicia y sistema penal,Justicia y sistema penal,1,1
+244,201,Justicia y sistema penal,Administración pública,1,1
+244,215,Justicia y sistema penal,Salud,3,3
+244,221,Justicia y sistema penal,Justicia y sistema penal,1,1
+244,226,Justicia y sistema penal,Seguridad y defensa,2,3
+244,246,Justicia y sistema penal,Justicia y sistema penal,3,3
+244,270,Justicia y sistema penal,Justicia y sistema penal,1,1
+245,001,Justicia y sistema penal,Administración pública,2,3
+245,002,Justicia y sistema penal,Justicia y sistema penal,2,2
+245,009,Justicia y sistema penal,Justicia y sistema penal,2,2
+245,010,Justicia y sistema penal,Justicia y sistema penal,1,7
+245,014,Justicia y sistema penal,"Medio ambiente, territorio y recursos naturales",1,1
+245,136,Justicia y sistema penal,Justicia y sistema penal,1,2
+245,178,Justicia y sistema penal,Administración pública,1,1
+245,182,Justicia y sistema penal,Justicia y sistema penal,2,2
+245,214,Justicia y sistema penal,Administración pública,1,1
+245,215,Justicia y sistema penal,Salud,1,1
+245,219,Justicia y sistema penal,Administración pública,1,1
+245,221,Justicia y sistema penal,Justicia y sistema penal,1,1
+245,226,Justicia y sistema penal,Seguridad y defensa,1,1
+245,240,Justicia y sistema penal,Justicia y sistema penal,1,1
+245,241,Justicia y sistema penal,Justicia y sistema penal,1,1
+245,242,Justicia y sistema penal,Justicia y sistema penal,1,1
+246,001,Justicia y sistema penal,Administración pública,1,1
+246,009,Justicia y sistema penal,Justicia y sistema penal,1,2
+247,001,Seguridad y defensa,Administración pública,2,2
+247,009,Seguridad y defensa,Justicia y sistema penal,1,1
+247,226,Seguridad y defensa,Seguridad y defensa,3,3
+248,001,Justicia y sistema penal,Administración pública,2,2
+248,009,Justicia y sistema penal,Justicia y sistema penal,1,2
+248,010,Justicia y sistema penal,Justicia y sistema penal,2,3
+248,203,Justicia y sistema penal,Desarrollo social y derechos humanos,2,2
+248,215,Justicia y sistema penal,Salud,2,2
+248,221,Justicia y sistema penal,Justicia y sistema penal,3,3
+248,237,Justicia y sistema penal,Desarrollo social y derechos humanos,1,1
+248,241,Justicia y sistema penal,Justicia y sistema penal,1,1
+248,242,Justicia y sistema penal,Justicia y sistema penal,1,1
+248,244,Justicia y sistema penal,Justicia y sistema penal,1,1
+248,246,Justicia y sistema penal,Justicia y sistema penal,1,1
+249,001,Administración pública,Administración pública,1,1
+249,210,Administración pública,Desarrollo social y derechos humanos,1,1
+249,214,Administración pública,Administración pública,2,2
+249,312,Administración pública,"Relaciones internacionales, migración y asuntos exteriores",1,1
+250,137,Seguridad y defensa,Seguridad y defensa,2,3
+250,226,Seguridad y defensa,Seguridad y defensa,1,1
+250,247,Seguridad y defensa,Seguridad y defensa,1,1
+251,001,Administración pública,Administración pública,8,13
+251,009,Administración pública,Justicia y sistema penal,1,1
+251,015,Administración pública,Administración pública,1,2
+251,027,Administración pública,"Infraestructura, comunicaciones y transporte",1,1
+251,040,Administración pública,"Economía, comercio y empresa",1,2
+251,086,Administración pública,"Infraestructura, comunicaciones y transporte",1,2
+251,100,Administración pública,Seguridad y defensa,1,1
+251,124,Administración pública,"Medio ambiente, territorio y recursos naturales",1,3
+251,125,Administración pública,"Medio ambiente, territorio y recursos naturales",1,3
+251,128,Administración pública,"Relaciones internacionales, migración y asuntos exteriores",1,1
+251,131,Administración pública,Administración pública,1,1
+251,170,Administración pública,"Educación, ciencia, cultura y deporte",1,1
+251,173,Administración pública,Trabajo y seguridad social,1,1
+251,187,Administración pública,"Medio ambiente, territorio y recursos naturales",1,2
+251,189,Administración pública,Administración pública,1,1
+251,190,Administración pública,"Medio ambiente, territorio y recursos naturales",1,1
+251,214,Administración pública,Administración pública,1,2
+251,215,Administración pública,Salud,1,1
+251,225,Administración pública,Administración pública,1,1
+251,226,Administración pública,Seguridad y defensa,1,1
+251,230,Administración pública,"Educación, ciencia, cultura y deporte",1,1
+251,245,Administración pública,Justicia y sistema penal,2,6
+251,303,Administración pública,"Medio ambiente, territorio y recursos naturales",1,1
+252,001,Seguridad y defensa,Administración pública,7,9
+252,004,Seguridad y defensa,Seguridad y defensa,1,1
+252,022,Seguridad y defensa,Seguridad y defensa,2,2
+252,045,Seguridad y defensa,Seguridad y defensa,2,2
+252,116,Seguridad y defensa,Seguridad y defensa,3,3
+253,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+253,127,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+253,131,"Hacienda, finanzas y fisco",Administración pública,1,1
+253,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+253,214,"Hacienda, finanzas y fisco",Administración pública,1,1
+253,251,"Hacienda, finanzas y fisco",Administración pública,1,2
+254,001,Justicia y sistema penal,Administración pública,12,12
+254,011,Justicia y sistema penal,Administración pública,2,2
+254,151,Justicia y sistema penal,Trabajo y seguridad social,3,3
+254,163,Justicia y sistema penal,Administración pública,2,2
+254,215,Justicia y sistema penal,Salud,1,1
+254,226,Justicia y sistema penal,Seguridad y defensa,8,8
+255,001,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+255,173,"Medio ambiente, territorio y recursos naturales",Trabajo y seguridad social,1,1
+256,117,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+256,151,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,2,2
+257,173,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+258,001,Justicia y sistema penal,Administración pública,2,2
+258,014,Justicia y sistema penal,"Medio ambiente, territorio y recursos naturales",1,3
+258,151,Justicia y sistema penal,Trabajo y seguridad social,1,1
+258,163,Justicia y sistema penal,Administración pública,1,1
+258,270,Justicia y sistema penal,Justicia y sistema penal,2,2
+259,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",8,11
+259,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+259,149,"Hacienda, finanzas y fisco",Administración pública,1,1
+259,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+260,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+260,015,"Hacienda, finanzas y fisco",Administración pública,2,2
+260,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+260,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",13,16
+260,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+260,189,"Hacienda, finanzas y fisco",Administración pública,1,1
+261,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+261,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,4
+261,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",16,22
+261,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+261,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+261,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+261,285,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+261,287,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,3
+262,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",7,9
+262,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+262,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+263,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",8,10
+263,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+264,063,Seguridad y defensa,"Hacienda, finanzas y fisco",7,9
+264,110,Seguridad y defensa,"Hacienda, finanzas y fisco",1,1
+264,218,Seguridad y defensa,"Hacienda, finanzas y fisco",1,1
+265,001,Trabajo y seguridad social,Administración pública,3,3
+265,149,Trabajo y seguridad social,Administración pública,5,5
+265,152,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+265,173,Trabajo y seguridad social,Trabajo y seguridad social,6,13
+265,219,Trabajo y seguridad social,Administración pública,1,1
+266,001,Administración pública,Administración pública,12,18
+266,163,Administración pública,Administración pública,1,1
+266,214,Administración pública,Administración pública,2,4
+266,316,Administración pública,Administración pública,2,2
+267,001,Seguridad y defensa,Administración pública,3,4
+267,004,Seguridad y defensa,Seguridad y defensa,2,2
+267,007,Seguridad y defensa,Justicia y sistema penal,1,1
+267,023,Seguridad y defensa,Seguridad y defensa,2,2
+267,116,Seguridad y defensa,Seguridad y defensa,1,1
+267,129,Seguridad y defensa,Seguridad y defensa,1,1
+267,152,Seguridad y defensa,"Hacienda, finanzas y fisco",1,1
+268,151,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+268,183,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",1,3
+269,001,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+269,117,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+269,151,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+270,001,Justicia y sistema penal,Administración pública,40,67
+270,008,Justicia y sistema penal,Justicia y sistema penal,4,4
+270,009,Justicia y sistema penal,Justicia y sistema penal,6,6
+270,010,Justicia y sistema penal,Justicia y sistema penal,1,6
+270,021,Justicia y sistema penal,Justicia y sistema penal,14,26
+270,034,Justicia y sistema penal,Justicia y sistema penal,4,4
+270,036,Justicia y sistema penal,"Economía, comercio y empresa",2,2
+270,039,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+270,075,Justicia y sistema penal,Seguridad y defensa,1,1
+270,076,Justicia y sistema penal,Seguridad y defensa,1,1
+270,100,Justicia y sistema penal,Seguridad y defensa,1,1
+270,136,Justicia y sistema penal,Justicia y sistema penal,2,2
+270,189,Justicia y sistema penal,Administración pública,1,1
+270,201,Justicia y sistema penal,Administración pública,5,7
+270,205,Justicia y sistema penal,Justicia y sistema penal,3,5
+270,214,Justicia y sistema penal,Administración pública,17,28
+270,224,Justicia y sistema penal,Justicia y sistema penal,1,1
+270,225,Justicia y sistema penal,Administración pública,1,1
+270,240,Justicia y sistema penal,Justicia y sistema penal,1,1
+270,241,Justicia y sistema penal,Justicia y sistema penal,2,2
+270,242,Justicia y sistema penal,Justicia y sistema penal,1,1
+270,248,Justicia y sistema penal,Justicia y sistema penal,1,1
+270,302,Justicia y sistema penal,Justicia y sistema penal,1,1
+272,001,Justicia y sistema penal,Administración pública,3,3
+272,006,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,2
+272,035,Justicia y sistema penal,"Economía, comercio y empresa",2,2
+272,053,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,1
+272,115,Justicia y sistema penal,"Hacienda, finanzas y fisco",1,2
+272,152,Justicia y sistema penal,"Hacienda, finanzas y fisco",3,4
+272,153,Justicia y sistema penal,Administración pública,1,2
+272,154,Justicia y sistema penal,Justicia y sistema penal,5,6
+272,158,Justicia y sistema penal,Administración pública,2,2
+272,162,Justicia y sistema penal,Justicia y sistema penal,1,1
+272,201,Justicia y sistema penal,Administración pública,1,1
+272,205,Justicia y sistema penal,Justicia y sistema penal,1,1
+272,214,Justicia y sistema penal,Administración pública,10,11
+272,219,Justicia y sistema penal,Administración pública,2,2
+274,132,"Hacienda, finanzas y fisco",Administración pública,1,1
+277,001,"Infraestructura, comunicaciones y transporte",Administración pública,4,4
+277,002,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,1,1
+277,003,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",2,2
+277,008,"Infraestructura, comunicaciones y transporte",Justicia y sistema penal,1,1
+277,015,"Infraestructura, comunicaciones y transporte",Administración pública,3,3
+277,032,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+277,039,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+277,044,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",2,2
+277,065,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",1,1
+277,081,"Infraestructura, comunicaciones y transporte",Trabajo y seguridad social,1,1
+277,086,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",3,3
+277,122,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",3,3
+277,124,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",1,1
+277,146,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",7,7
+277,149,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+277,152,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",11,11
+277,153,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+277,189,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+277,190,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",1,1
+277,192,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",2,2
+277,214,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+277,217,"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",2,2
+277,219,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+277,223,"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",1,1
+277,251,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+279,001,"Economía, comercio y empresa",Administración pública,3,3
+279,088,"Economía, comercio y empresa",Administración pública,2,2
+279,152,"Economía, comercio y empresa","Hacienda, finanzas y fisco",1,1
+279,173,"Economía, comercio y empresa",Trabajo y seguridad social,3,4
+279,251,"Economía, comercio y empresa",Administración pública,2,2
+279,275,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+280,116,Seguridad y defensa,Seguridad y defensa,2,3
+281,004,Seguridad y defensa,Seguridad y defensa,1,1
+281,023,Seguridad y defensa,Seguridad y defensa,3,5
+281,116,Seguridad y defensa,Seguridad y defensa,2,2
+281,267,Seguridad y defensa,Seguridad y defensa,2,2
+284,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+284,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+284,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+284,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+284,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+284,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+284,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+284,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+284,101,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+284,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,5
+284,140,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,2
+284,145,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+284,153,"Hacienda, finanzas y fisco",Administración pública,2,2
+284,157,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+284,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+284,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+284,287,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+284,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+285,001,"Hacienda, finanzas y fisco",Administración pública,3,3
+285,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,5
+285,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+285,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,3,4
+285,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,8
+285,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+285,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+285,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+285,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+285,153,"Hacienda, finanzas y fisco",Administración pública,1,1
+285,216,"Hacienda, finanzas y fisco","Economía, comercio y empresa",12,20
+285,218,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+285,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+285,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+286,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+286,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,5
+286,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+286,009,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+286,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,2
+286,036,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,3
+286,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,11
+286,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",4,4
+286,126,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+286,153,"Hacienda, finanzas y fisco",Administración pública,2,2
+286,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",13,22
+286,284,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+286,287,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+286,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+287,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+287,008,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+287,009,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+287,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,2,4
+287,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+287,068,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+287,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,3
+287,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,4
+287,201,"Hacienda, finanzas y fisco",Administración pública,1,1
+287,207,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+287,214,"Hacienda, finanzas y fisco",Administración pública,1,1
+287,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+287,274,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+287,284,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,6
+287,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+287,288,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+288,002,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+288,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+288,010,"Hacienda, finanzas y fisco",Justicia y sistema penal,1,1
+288,018,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+288,058,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+288,063,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+288,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+288,110,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+288,122,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+288,153,"Hacienda, finanzas y fisco",Administración pública,2,2
+288,157,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+288,217,"Hacienda, finanzas y fisco","Economía, comercio y empresa",1,1
+288,286,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+291,090,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+292,001,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+292,149,"Educación, ciencia, cultura y deporte",Administración pública,2,2
+292,163,"Educación, ciencia, cultura y deporte",Administración pública,2,2
+292,173,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+293,117,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,1,1
+293,151,"Educación, ciencia, cultura y deporte",Trabajo y seguridad social,2,2
+294,267,Seguridad y defensa,Seguridad y defensa,1,1
+295,189,"Medio ambiente, territorio y recursos naturales",Administración pública,1,1
+296,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+297,001,"Hacienda, finanzas y fisco",Administración pública,2,2
+298,001,Administración pública,Administración pública,3,3
+299,001,Administración pública,Administración pública,6,6
+299,008,Administración pública,Justicia y sistema penal,1,1
+300,008,Trabajo y seguridad social,Justicia y sistema penal,1,1
+300,063,Trabajo y seguridad social,"Hacienda, finanzas y fisco",1,1
+300,118,Trabajo y seguridad social,Trabajo y seguridad social,2,2
+300,126,Trabajo y seguridad social,Trabajo y seguridad social,2,3
+300,173,Trabajo y seguridad social,Trabajo y seguridad social,3,3
+302,001,Justicia y sistema penal,Administración pública,9,13
+302,008,Justicia y sistema penal,Justicia y sistema penal,1,1
+302,021,Justicia y sistema penal,Justicia y sistema penal,3,3
+302,270,Justicia y sistema penal,Justicia y sistema penal,3,3
+303,001,"Medio ambiente, territorio y recursos naturales",Administración pública,2,2
+303,006,"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",1,1
+304,001,"Educación, ciencia, cultura y deporte",Administración pública,11,11
+304,149,"Educación, ciencia, cultura y deporte",Administración pública,2,2
+304,152,"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",1,1
+304,199,"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",3,3
+304,219,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+304,251,"Educación, ciencia, cultura y deporte",Administración pública,1,1
+305,001,Administración pública,Administración pública,1,1
+305,173,Administración pública,Trabajo y seguridad social,3,4
+305,226,Administración pública,Seguridad y defensa,1,1
+306,001,Desarrollo social y derechos humanos,Administración pública,1,1
+306,008,Desarrollo social y derechos humanos,Justicia y sistema penal,2,2
+306,021,Desarrollo social y derechos humanos,Justicia y sistema penal,1,1
+307,060,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+307,108,"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",1,1
+307,152,"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",1,1
+307,153,"Infraestructura, comunicaciones y transporte",Administración pública,2,2
+307,173,"Infraestructura, comunicaciones y transporte",Trabajo y seguridad social,1,1
+307,189,"Infraestructura, comunicaciones y transporte",Administración pública,1,1
+308,001,"Economía, comercio y empresa",Administración pública,1,1
+308,040,"Economía, comercio y empresa","Economía, comercio y empresa",1,1
+309,001,"Hacienda, finanzas y fisco",Administración pública,1,1
+309,003,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,2
+309,064,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",3,3
+309,095,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+310,153,Administración pública,Administración pública,1,1
+310,193,Administración pública,"Educación, ciencia, cultura y deporte",1,1
+310,199,Administración pública,"Educación, ciencia, cultura y deporte",1,1
+311,001,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,3,3
+311,035,"Relaciones internacionales, migración y asuntos exteriores","Economía, comercio y empresa",1,1
+311,173,"Relaciones internacionales, migración y asuntos exteriores",Trabajo y seguridad social,1,1
+311,312,"Relaciones internacionales, migración y asuntos exteriores","Relaciones internacionales, migración y asuntos exteriores",2,2
+311,318,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,1,1
+312,001,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,1,1
+312,008,"Relaciones internacionales, migración y asuntos exteriores",Justicia y sistema penal,1,1
+312,266,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,1,1
+313,001,"Relaciones internacionales, migración y asuntos exteriores",Administración pública,3,3
+313,051,"Relaciones internacionales, migración y asuntos exteriores",Justicia y sistema penal,1,1
+313,082,"Relaciones internacionales, migración y asuntos exteriores","Relaciones internacionales, migración y asuntos exteriores",2,2
+313,128,"Relaciones internacionales, migración y asuntos exteriores","Relaciones internacionales, migración y asuntos exteriores",1,1
+313,203,"Relaciones internacionales, migración y asuntos exteriores",Desarrollo social y derechos humanos,4,4
+314,001,Seguridad y defensa,Administración pública,1,1
+314,004,Seguridad y defensa,Seguridad y defensa,4,4
+315A,001,"Hacienda, finanzas y fisco",Administración pública,8,12
+315A,006,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",2,2
+315A,015,"Hacienda, finanzas y fisco",Administración pública,2,3
+315A,025,"Hacienda, finanzas y fisco",Administración pública,1,1
+315A,039,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",5,17
+315A,040,"Hacienda, finanzas y fisco","Economía, comercio y empresa",2,5
+315A,044,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,3
+315A,053,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+315A,086,"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",1,1
+315A,088,"Hacienda, finanzas y fisco",Administración pública,1,1
+315A,089,"Hacienda, finanzas y fisco",Administración pública,1,1
+315A,113,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+315A,115,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+315A,117,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+315A,118,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+315A,126,"Hacienda, finanzas y fisco",Trabajo y seguridad social,2,7
+315A,138,"Hacienda, finanzas y fisco",Administración pública,2,3
+315A,146,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1,1
+315A,151,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+315A,152,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",15,39
+315A,160,"Hacienda, finanzas y fisco",Administración pública,6,8
+315A,173,"Hacienda, finanzas y fisco",Trabajo y seguridad social,2,2
+315A,184,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,2
+315A,191,"Hacienda, finanzas y fisco",Administración pública,1,4
+315A,192,"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",6,7
+315A,195,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+315A,197,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,1
+315A,212,"Hacienda, finanzas y fisco",Seguridad y defensa,1,1
+315A,215,"Hacienda, finanzas y fisco",Salud,1,1
+315A,219,"Hacienda, finanzas y fisco",Administración pública,1,1
+315A,226,"Hacienda, finanzas y fisco",Seguridad y defensa,1,1
+315A,230,"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",1,1
+315A,235,"Hacienda, finanzas y fisco",Desarrollo social y derechos humanos,1,2
+315A,300,"Hacienda, finanzas y fisco",Trabajo y seguridad social,1,1
+316,001,Administración pública,Administración pública,7,8
+316,053,Administración pública,"Hacienda, finanzas y fisco",3,3
+316,266,Administración pública,Administración pública,3,3
+317,001,Administración pública,Administración pública,7,9
+317,010,Administración pública,Justicia y sistema penal,1,1
+317,163,Administración pública,Administración pública,3,3
+317,214,Administración pública,Administración pública,2,2
+317,266,Administración pública,Administración pública,2,2
+318,001,Administración pública,Administración pública,3,3

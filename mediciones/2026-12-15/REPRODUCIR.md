@@ -48,8 +48,9 @@ Rscript codigo/cohesion.R
 | `resultados/diciembre/redes/indice.csv` | Correspondencia de los doce GraphML con la macromateria de origen |
 | `auditoria/equivalencia_pdf_markdown.json` | Comparación de ocurrencias, vínculos y 13 GraphML en las dos ejecuciones |
 | `auditoria/control_integridad.json` | Páginas, títulos, rótulos, pasajes y controles agregados |
-| `auditoria/anclas_sin_articulo_destino.csv` | Nueve referencias cuyo artículo de destino requiere revisión |
+| `auditoria/anclas_sin_articulo_destino.csv` | Listado inicial de nueve localizadores. El dictamen documental de cada uno figura en [nueve_localizadores.csv](atlas/nueve_localizadores.csv) |
 | `pasajes_discapacidad.csv` | Las 42 menciones de las siete leyes con título, artículo, página y enlace al PDF |
 
 Un artículo puede citar al mismo ordenamiento con y sin número de artículo de destino. Por eso los conteos de incidencias con y sin localizador pueden solaparse. En la suma de la red principal, cada combinación de artículo y norma de destino cuenta sólo una vez.
+
 
