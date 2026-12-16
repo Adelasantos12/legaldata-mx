@@ -1,0 +1,13 @@
+ATLAS NORMTRACE · México · corte del 15 de diciembre de 2026
+
+Descomprime el ZIP completo en una carpeta. Abre red_federal.html en un navegador reciente. El enlace a Actores y responsabilidades abre la segunda vista. Cada mapa, sus filtros y los textos congelados funcionan desde archivos locales. El PDF oficial de cada disposición y el sitio de Gephi Lite requieren conexión.
+
+En el mapa federal puedes alternar entre leyes o artículos citantes y ordenamientos citados, abrir uno de los doce sectores o explorar las siete leyes de discapacidad. Las vistas de actores distinguen menciones nominales y actuaciones con adjudicación jurídica.
+
+La carpeta boveda/2026-12-15/ contiene los 322 Markdown originales, incluidos los textos históricos y de aplicación posterior documentados en el corte. Los enlaces a artículos del mapa abren una vista de lectura con su encabezado y referencia a página. El Markdown íntegro se conserva por separado.
+
+En Gephi de escritorio, abre cualquiera de los seis archivos de gephi/. En Gephi Lite, importa el mismo archivo como grafo local. Para estudiar a los actores de discapacidad, abre mandatos-discapacidad.gexf. El atlas federal también permite exportar el filtro actual.
+
+Fuente: https://github.com/Adelasantos12/legaldata-mx · datos y código del corte 9027d1b. Las vistas de esta copia sólo cambian el destino de los enlaces de evidencia y navegación para la consulta local. La fuente pública es https://github.com/Adelasantos12/legaldata-mx.
+
+Abre interpretacion/index.html para consultar la lectura teórica y la matriz dirigida. La metodología enlaza los algoritmos y el paquete de réplica. Los nexos a las leyes citadas en la lectura conducen a los textos locales del corte.
