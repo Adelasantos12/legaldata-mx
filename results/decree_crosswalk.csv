@@ -1,0 +1,69 @@
+"decree_article","title_as_enacted","catalogue_id","sector","exact_identity","articles_nominal","articles_audited"
+"1","Código Civil Federal","002","Justicia y sistema penal",TRUE,29,29
+"2","Código de Comercio","003","Economía, comercio y empresa",TRUE,7,7
+"3","Código Fiscal de la Federación","006","Hacienda, finanzas y fisco",TRUE,1,1
+"4","Código Militar de Procedimientos Penales","007","Justicia y sistema penal",TRUE,1,1
+"5","Código Nacional de Procedimientos Penales","009","Justicia y sistema penal",TRUE,1,1
+"6","Ley Agraria","014","Medio ambiente, territorio y recursos naturales",TRUE,1,1
+"7","Ley de Ahorro y Crédito Popular","018","Hacienda, finanzas y fisco",TRUE,1,1
+"8","Ley de Asociaciones Público Privadas","025","Administración pública",TRUE,1,1
+"9","Ley de Asociaciones Religiosas y Culto Público","026","Desarrollo social y derechos humanos",TRUE,1,1
+"10","Ley de Concursos Mercantiles","036","Economía, comercio y empresa",TRUE,1,1
+"11","Ley de Desarrollo Sustentable de la Caña de Azúcar","042","Economía, comercio y empresa",TRUE,2,2
+"12","Ley de Firma Electrónica Avanzada","052","Administración pública",TRUE,1,1
+"13","Ley de Fondos de Aseguramiento Agropecuario y Rural","057","Hacienda, finanzas y fisco",TRUE,1,1
+"14","Ley de Fondos de Inversión","058","Hacienda, finanzas y fisco",TRUE,1,1
+"15","Ley de Instituciones de Crédito","063","Hacienda, finanzas y fisco",TRUE,2,2
+"16","Ley de Instituciones de Seguros y de Fianzas","064","Hacienda, finanzas y fisco",TRUE,4,4
+"17","Ley de la Fiscalía General de la República","074","Justicia y sistema penal",TRUE,1,1
+"18","Ley de los Sistemas de Ahorro para el Retiro","081","Trabajo y seguridad social",TRUE,1,1
+"19","Ley de Navegación y Comercio Marítimos","085","Medio ambiente, territorio y recursos naturales",TRUE,3,3
+"20","Ley de Obras Públicas y Servicios Relacionados con las Mismas","086","Infraestructura, comunicaciones y transporte",TRUE,2,2
+"21","Ley de la Policía Federal","076","Seguridad y defensa",TRUE,1,1
+"22","Ley de Protección y Defensa al Usuario de Servicios Financieros","095","Hacienda, finanzas y fisco",TRUE,5,5
+"23","Ley de Responsabilidad Civil por Daños Nucleares","098","Medio ambiente, territorio y recursos naturales",TRUE,1,1
+"24","Ley de Seguridad Nacional","100","Seguridad y defensa",TRUE,1,1
+"25","Ley de Sistemas de Pagos","101","Hacienda, finanzas y fisco",TRUE,3,3
+"26","Ley de Uniones de Crédito","106","Hacienda, finanzas y fisco",TRUE,1,1
+"27","Ley de Vertimientos en las Zonas Marinas Mexicanas","107","Medio ambiente, territorio y recursos naturales",TRUE,1,1
+"28","Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas","116","Seguridad y defensa",TRUE,7,7
+"29","Ley del Mercado de Valores","122","Hacienda, finanzas y fisco",TRUE,1,1
+"30","Ley del Sistema Nacional de Información Estadística y Geográfica","132","Administración pública",TRUE,1,1
+"31","Ley del Sistema Público de Radiodifusión del Estado Mexicano","134","Infraestructura, comunicaciones y transporte",TRUE,1,1
+"32","Ley Federal de Competencia Económica","140","Economía, comercio y empresa",TRUE,3,3
+"33","Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional","151","Trabajo y seguridad social",TRUE,1,1
+"34","Ley Federal de Procedimiento Administrativo","153","Administración pública",TRUE,1,1
+"35","Ley Federal de Procedimiento Contencioso Administrativo","154","Justicia y sistema penal",TRUE,4,4
+"36","Ley Federal de Protección a la Propiedad Industrial","156","Economía, comercio y empresa",TRUE,2,2
+"37","Ley Federal de Protección al Consumidor","157","Economía, comercio y empresa",TRUE,2,2
+"38","Ley Federal de Protección de Datos Personales en Posesión de los Particulares","158","Administración pública",TRUE,1,1
+"39","Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas","159","Educación, ciencia, cultura y deporte",TRUE,1,1
+"40","Ley Federal de Responsabilidad Ambiental","161","Medio ambiente, territorio y recursos naturales",TRUE,9,9
+"41","Ley Federal de Telecomunicaciones y Radiodifusión",,,FALSE,,
+"42","Ley Federal del Derecho de Autor","170","Educación, ciencia, cultura y deporte",TRUE,2,2
+"43","Ley Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas","175","Seguridad y defensa",TRUE,3,3
+"44","Ley Federal para Prevenir y Eliminar la Discriminación","181","Desarrollo social y derechos humanos",TRUE,1,1
+"45","Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos","183","Educación, ciencia, cultura y deporte",TRUE,1,1
+"46","Ley General de Archivos","186","Administración pública",TRUE,1,1
+"47","Ley General de Bienes Nacionales","189","Administración pública",TRUE,2,2
+"48","Ley General de Cultura Física y Deporte","193","Educación, ciencia, cultura y deporte",TRUE,1,1
+"49","Ley General de Organizaciones y Actividades Auxiliares del Crédito","207","Hacienda, finanzas y fisco",TRUE,1,1
+"50","Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados","213","Administración pública",TRUE,1,1
+"51","Ley General de Turismo","220","Economía, comercio y empresa",TRUE,1,1
+"52","Ley General del Equilibrio Ecológico y la Protección al Ambiente","223","Medio ambiente, territorio y recursos naturales",TRUE,1,1
+"53","Ley para la Transparencia y Ordenamiento de los Servicios Financieros","284","Hacienda, finanzas y fisco",TRUE,1,1
+"54","Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo","285","Hacienda, finanzas y fisco",TRUE,1,1
+"55","Ley para Regular las Agrupaciones Financieras","286","Hacienda, finanzas y fisco",TRUE,1,1
+"56","Ley para Regular las Instituciones de Tecnología Financiera","287","Hacienda, finanzas y fisco",TRUE,1,1
+"57","Ley Reglamentaria de la Fracción VI del Artículo 76 de la Constitución Política de los Estados Unidos Mexicanos","299","Administración pública",TRUE,1,1
+"58","Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos","300","Trabajo y seguridad social",TRUE,1,1
+"59","Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos","302","Justicia y sistema penal",TRUE,1,1
+"60","Ley Reglamentaria del artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos en Materia del Derecho de Réplica","306","Desarrollo social y derechos humanos",TRUE,2,2
+"61","Ley sobre la Celebración de Tratados","312","Relaciones internacionales, migración y asuntos exteriores",TRUE,1,1
+"62","Ley General del Sistema de Medios de Impugnación en Materia Electoral","224","Justicia y sistema penal",TRUE,2,2
+"63","Ley de Aeropuertos","016","Infraestructura, comunicaciones y transporte",TRUE,0,1
+"64","Ley de Aviación Civil","027","Infraestructura, comunicaciones y transporte",TRUE,0,1
+"65","Ley de Caminos, Puentes y Autotransporte Federal","032","Infraestructura, comunicaciones y transporte",TRUE,0,1
+"66","Ley de Vías Generales de Comunicación","108","Infraestructura, comunicaciones y transporte",TRUE,0,1
+"67","Ley General para Prevenir, Sancionar y Erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos","241","Justicia y sistema penal",TRUE,1,1
+"68","Ley Reglamentaria del Servicio Ferroviario","307","Infraestructura, comunicaciones y transporte",TRUE,0,1

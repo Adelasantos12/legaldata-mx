@@ -1,0 +1,316 @@
+id,title,sector,ordinary_articles
+001,CONSTITUCIÓN Política de los Estados Unidos Mexicanos,Administración pública,136
+002,CÓDIGO Civil Federal,Justicia y sistema penal,3103
+003,CÓDIGO de Comercio,"Economía, comercio y empresa",1641
+004,CÓDIGO de Justicia Militar,Seguridad y defensa,953
+005,CÓDIGO Federal de Procedimientos Civiles,Justicia y sistema penal,630
+006,CÓDIGO Fiscal de la Federación,"Hacienda, finanzas y fisco",421
+007,CÓDIGO Militar de Procedimientos Penales,Justicia y sistema penal,452
+008,CÓDIGO Nacional de Procedimientos Civiles y Familiares,Justicia y sistema penal,1191
+009,CÓDIGO Nacional de Procedimientos Penales,Justicia y sistema penal,490
+010,CÓDIGO Penal Federal,Justicia y sistema penal,563
+011,ESTATUTO de Gobierno del Distrito Federal,Administración pública,145
+012,"IMPUESTO sobre Servicios Expresamente Declarados de Interés Público por Ley, en los que Intervengan Empresas Concesionarias de Bienes del Dominio Directo de la Nación (LEY que establece, reforma y adiciona las disposiciones relativas a diversos impuestos)","Hacienda, finanzas y fisco",7
+013,LEY Aduanera,"Economía, comercio y empresa",277
+014,LEY Agraria,"Medio ambiente, territorio y recursos naturales",201
+015,"LEY de Adquisiciones, Arrendamientos y Servicios del Sector Público",Administración pública,120
+016,LEY de Aeropuertos,"Infraestructura, comunicaciones y transporte",106
+017,LEY de Aguas Nacionales,"Medio ambiente, territorio y recursos naturales",215
+018,LEY de Ahorro y Crédito Popular,"Hacienda, finanzas y fisco",232
+019,LEY de Amnistía,Justicia y sistema penal,9
+020,LEY de Amnistía,Justicia y sistema penal,4
+021,"LEY de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos",Justicia y sistema penal,272
+022,LEY de Ascensos de la Armada de México,Seguridad y defensa,57
+023,"LEY de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional",Seguridad y defensa,78
+024,LEY de Asistencia Social,Desarrollo social y derechos humanos,68
+025,LEY de Asociaciones Público Privadas,Administración pública,143
+026,LEY de Asociaciones Religiosas y Culto Público,Desarrollo social y derechos humanos,37
+027,LEY de Aviación Civil,"Infraestructura, comunicaciones y transporte",151
+028,LEY de Ayuda Alimentaria para los Trabajadores,Trabajo y seguridad social,22
+029,LEY de Biocombustibles,"Medio ambiente, territorio y recursos naturales",46
+030,LEY de Bioseguridad de Organismos Genéticamente Modificados,"Medio ambiente, territorio y recursos naturales",124
+031,LEY de Cámaras Empresariales y sus Confederaciones,"Medio ambiente, territorio y recursos naturales",45
+032,"LEY de Caminos, Puentes y Autotransporte Federal","Infraestructura, comunicaciones y transporte",93
+033,LEY de Capitalización del Procampo,"Economía, comercio y empresa",22
+034,LEY de Carrera Judicial del Poder Judicial de la Federación,Justicia y sistema penal,74
+035,LEY de Comercio Exterior,"Economía, comercio y empresa",109
+036,LEY de Concursos Mercantiles,"Economía, comercio y empresa",355
+037,LEY de Contribución de Mejoras por Obras Públicas Federales de Infraestructura Hidráulica,"Hacienda, finanzas y fisco",15
+038,LEY de Cooperación Internacional para el Desarrollo,"Relaciones internacionales, migración y asuntos exteriores",42
+039,LEY de Coordinación Fiscal,"Hacienda, finanzas y fisco",67
+040,LEY de Desarrollo Rural Sustentable,"Economía, comercio y empresa",193
+041,LEY de Desarrollo Sustentable de la Cafeticultura,"Economía, comercio y empresa",85
+042,LEY de Desarrollo Sustentable de la Caña de Azúcar,"Economía, comercio y empresa",150
+043,"LEY de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional",Seguridad y defensa,57
+044,LEY de Disciplina Financiera de las Entidades Federativas y los Municipios,"Hacienda, finanzas y fisco",65
+045,LEY de Disciplina para el Personal de la Armada de México,Seguridad y defensa,80
+046,LEY de Economía Digital para Pagos Digitales y Electrónicos,"Economía, comercio y empresa",22
+047,"LEY de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional",Seguridad y defensa,52
+048,LEY de Educación Naval,"Educación, ciencia, cultura y deporte",24
+049,LEY de Energía para el Campo,"Economía, comercio y empresa",14
+050,LEY de Expropiación,Administración pública,25
+051,LEY de Extradición Internacional,Justicia y sistema penal,38
+052,LEY de Firma Electrónica Avanzada,Administración pública,31
+053,LEY de Fiscalización y Rendición de Cuentas de la Federación,"Hacienda, finanzas y fisco",115
+054,LEY de Fomento a la Confianza Ciudadana,"Economía, comercio y empresa",17
+055,LEY de Fomento a la Industria Vitivinícola,"Economía, comercio y empresa",35
+056,LEY de Fomento para la Lectura y el Libro,"Educación, ciencia, cultura y deporte",28
+057,LEY de Fondos de Aseguramiento Agropecuario y Rural,"Hacienda, finanzas y fisco",96
+058,LEY de Fondos de Inversión,"Hacienda, finanzas y fisco",195
+059,LEY de Geotermia,"Medio ambiente, territorio y recursos naturales",66
+060,LEY de Infraestructura de la Calidad,"Infraestructura, comunicaciones y transporte",165
+061A,LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026,"Hacienda, finanzas y fisco",34
+062,LEY de Ingresos sobre Hidrocarburos,"Hacienda, finanzas y fisco",64
+063,LEY de Instituciones de Crédito,"Hacienda, finanzas y fisco",491
+064,LEY de Instituciones de Seguros y de Fianzas,"Hacienda, finanzas y fisco",510
+065,LEY de Inversión Extranjera,"Economía, comercio y empresa",47
+066,LEY de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos,"Medio ambiente, territorio y recursos naturales",38
+067,LEY de la Casa de Moneda de México,"Hacienda, finanzas y fisco",17
+068,LEY de la Comisión Nacional Bancaria y de Valores,"Hacienda, finanzas y fisco",31
+069,LEY de la Comisión Nacional de Energía,"Medio ambiente, territorio y recursos naturales",28
+070,LEY de la Comisión Nacional de los Derechos Humanos,Desarrollo social y derechos humanos,86
+071,LEY de la Economía Social y Solidaria,Desarrollo social y derechos humanos,58
+072,"LEY de la Empresa Pública del Estado, Comisión Federal de Electricidad","Medio ambiente, territorio y recursos naturales",131
+073,"LEY de la Empresa Pública del Estado, Petróleos Mexicanos","Medio ambiente, territorio y recursos naturales",126
+074,LEY de la Fiscalía General de la República,Justicia y sistema penal,101
+075,LEY de la Guardia Nacional,Seguridad y defensa,96
+076,LEY de la Policía Federal,Seguridad y defensa,55
+077,LEY de los Derechos de las Personas Adultas Mayores,Desarrollo social y derechos humanos,52
+078,LEY de los Husos Horarios en los Estados Unidos Mexicanos,Administración pública,7
+079,LEY de los Impuestos Generales de Importación y de Exportación,"Hacienda, finanzas y fisco",2
+080,LEY de los Institutos Nacionales de Salud,Salud,60
+081,LEY de los Sistemas de Ahorro para el Retiro,Trabajo y seguridad social,148
+082,LEY de Migración,"Relaciones internacionales, migración y asuntos exteriores",162
+083,LEY de Minería,"Medio ambiente, territorio y recursos naturales",79
+084,LEY de Nacionalidad,"Relaciones internacionales, migración y asuntos exteriores",37
+085,LEY de Navegación y Comercio Marítimos,"Medio ambiente, territorio y recursos naturales",334
+086,LEY de Obras Públicas y Servicios Relacionados con las Mismas,"Infraestructura, comunicaciones y transporte",133
+087,LEY de Organizaciones Ganaderas,"Economía, comercio y empresa",26
+088,LEY de Planeación,Administración pública,48
+089,LEY de Planeación y Transición Energética,Administración pública,100
+090,"LEY de Premios, Estímulos y Recompensas Civiles",Administración pública,145
+091,LEY de Productos Orgánicos,"Economía, comercio y empresa",50
+092,LEY de Protección al Ahorro Bancario,"Hacienda, finanzas y fisco",95
+093,LEY de Protección al Comercio y la Inversión de Normas Extranjeras que Contravengan el Derecho Internacional,"Relaciones internacionales, migración y asuntos exteriores",9
+094,LEY de Protección del Espacio Aéreo Mexicano,Seguridad y defensa,26
+095,LEY de Protección y Defensa al Usuario de Servicios Financieros,"Hacienda, finanzas y fisco",129
+096,LEY de Puertos,"Infraestructura, comunicaciones y transporte",73
+097,LEY de Recompensas de la Armada de México,Seguridad y defensa,71
+098,LEY de Responsabilidad Civil por Daños Nucleares,"Medio ambiente, territorio y recursos naturales",31
+100,LEY de Seguridad Nacional,Seguridad y defensa,76
+101,LEY de Sistemas de Pagos,"Hacienda, finanzas y fisco",44
+102,LEY de Sociedades de Responsabilidad Limitada de Interés Público,"Economía, comercio y empresa",13
+103,LEY de Sociedades de Solidaridad Social,Desarrollo social y derechos humanos,43
+104,LEY de Tesorería de la Federación,"Hacienda, finanzas y fisco",60
+105,LEY de Transparencia y de Fomento a la Competencia en el Crédito Garantizado,"Hacienda, finanzas y fisco",23
+106,LEY de Uniones de Crédito,"Hacienda, finanzas y fisco",151
+107,LEY de Vertimientos en las Zonas Marinas Mexicanas,"Medio ambiente, territorio y recursos naturales",68
+108,LEY de Vías Generales de Comunicación,"Infraestructura, comunicaciones y transporte",593
+109,LEY de Vivienda,"Infraestructura, comunicaciones y transporte",97
+110,LEY del Banco de México,"Hacienda, finanzas y fisco",73
+111,LEY del Diario Oficial de la Federación y Gacetas Gubernamentales,Administración pública,20
+112,LEY del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo,"Hacienda, finanzas y fisco",25
+113,LEY del Impuesto al Valor Agregado,"Hacienda, finanzas y fisco",80
+114,LEY del Impuesto Especial sobre Producción y Servicios,"Hacienda, finanzas y fisco",70
+115,LEY del Impuesto sobre la Renta,"Hacienda, finanzas y fisco",242
+116,LEY del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas,Seguridad y defensa,231
+117,LEY del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado,Trabajo y seguridad social,259
+118,LEY del Instituto del Fondo Nacional de la Vivienda para los Trabajadores,Trabajo y seguridad social,95
+119,LEY del Instituto del Fondo Nacional para el Consumo de los Trabajadores,Trabajo y seguridad social,33
+120,LEY del Instituto Mexicano de la Juventud,Desarrollo social y derechos humanos,20
+121,LEY del Instituto Nacional de los Pueblos Indígenas,Desarrollo social y derechos humanos,29
+122,LEY del Mercado de Valores,"Hacienda, finanzas y fisco",463
+123,LEY del Registro Público Vehicular,"Infraestructura, comunicaciones y transporte",27
+124,LEY del Sector Eléctrico,"Medio ambiente, territorio y recursos naturales",188
+125,LEY del Sector Hidrocarburos,"Medio ambiente, territorio y recursos naturales",166
+126,LEY del Seguro Social,Trabajo y seguridad social,385
+127,LEY del Servicio de Administración Tributaria,"Hacienda, finanzas y fisco",41
+128,LEY del Servicio Exterior Mexicano,"Relaciones internacionales, migración y asuntos exteriores",86
+129,LEY del Servicio Militar,Seguridad y defensa,65
+130,LEY del Servicio Postal Mexicano,"Infraestructura, comunicaciones y transporte",72
+131,LEY del Servicio Profesional de Carrera en la Administración Pública Federal,Administración pública,80
+132,LEY del Sistema Nacional de Información Estadística y Geográfica,Administración pública,134
+133,LEY del Sistema Nacional de Investigación e Inteligencia en Materia de Seguridad Pública,Seguridad y defensa,51
+134,LEY del Sistema Público de Radiodifusión del Estado Mexicano,"Infraestructura, comunicaciones y transporte",32
+135,LEY en Materia de Telecomunicaciones y Radiodifusión,"Infraestructura, comunicaciones y transporte",299
+136,LEY Federal contra la Delincuencia Organizada,Justicia y sistema penal,57
+137,LEY Federal de Armas de Fuego y Explosivos,Seguridad y defensa,125
+138,LEY Federal de Austeridad Republicana,Administración pública,30
+139,LEY Federal de Cine y el Audiovisual,"Educación, ciencia, cultura y deporte",68
+140,LEY Federal de Competencia Económica,"Economía, comercio y empresa",153
+141,LEY Federal de Consulta Popular,Administración pública,65
+142,LEY Federal de Correduría Pública,"Economía, comercio y empresa",23
+143,LEY Federal de Declaración Especial de Ausencia para Personas Desaparecidas,Justicia y sistema penal,33
+144,LEY Federal de Defensoría Pública,Justicia y sistema penal,42
+145,LEY Federal de Derechos,"Hacienda, finanzas y fisco",788
+146,LEY Federal de Deuda Pública,"Hacienda, finanzas y fisco",32
+147,LEY Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil,Desarrollo social y derechos humanos,32
+148,LEY Federal de Juegos y Sorteos,Administración pública,17
+149,LEY Federal de las Entidades Paraestatales,Administración pública,69
+150,LEY Federal de los Derechos del Contribuyente,"Hacienda, finanzas y fisco",24
+151,"LEY Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional",Trabajo y seguridad social,177
+152,LEY Federal de Presupuesto y Responsabilidad Hacendaria,"Hacienda, finanzas y fisco",124
+153,LEY Federal de Procedimiento Administrativo,Administración pública,119
+154,LEY Federal de Procedimiento Contencioso Administrativo,Justicia y sistema penal,135
+155,"LEY Federal de Producción, Certificación y Comercio de Semillas","Economía, comercio y empresa",42
+156,LEY Federal de Protección a la Propiedad Industrial,"Economía, comercio y empresa",427
+157,LEY Federal de Protección al Consumidor,"Economía, comercio y empresa",190
+158,LEY Federal de Protección de Datos Personales en Posesión de los Particulares,Administración pública,64
+159,Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas,"Educación, ciencia, cultura y deporte",75
+160,LEY Federal de Remuneraciones de los Servidores Públicos,Administración pública,34
+161,LEY Federal de Responsabilidad Ambiental,"Medio ambiente, territorio y recursos naturales",56
+162,LEY Federal de Responsabilidad Patrimonial del Estado,Justicia y sistema penal,35
+163,LEY Federal de Responsabilidades de los Servidores Públicos,Administración pública,94
+164,LEY Federal de Revocación de Mandato,Administración pública,61
+165,LEY Federal de Sanidad Animal,"Medio ambiente, territorio y recursos naturales",177
+166,LEY Federal de Sanidad Vegetal,"Medio ambiente, territorio y recursos naturales",97
+167,LEY Federal de Seguridad Privada,Seguridad y defensa,50
+168,LEY Federal de Variedades Vegetales,"Economía, comercio y empresa",48
+169,LEY Federal de Zonas Económicas Especiales,"Economía, comercio y empresa",50
+170,LEY Federal del Derecho de Autor,"Educación, ciencia, cultura y deporte",259
+171,LEY Federal del Impuesto sobre Automóviles Nuevos,"Hacienda, finanzas y fisco",14
+172,LEY Federal del Mar,"Medio ambiente, territorio y recursos naturales",65
+173,LEY Federal del Trabajo,Trabajo y seguridad social,1266
+174,"LEY Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos",Salud,31
+175,LEY Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas,Seguridad y defensa,75
+176,LEY Federal para el Fomento de la Microindustria y la Actividad Artesanal,"Economía, comercio y empresa",45
+177,LEY Federal para el Fomento y Protección del Maíz Nativo,"Economía, comercio y empresa",13
+178,LEY Federal para la Administración y Enajenación de Bienes del Sector Público,Administración pública,100
+179,LEY Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita,"Hacienda, finanzas y fisco",73
+180,LEY Federal para la Protección a Personas que Intervienen en el Procedimiento Penal,Justicia y sistema penal,52
+181,LEY Federal para Prevenir y Eliminar la Discriminación,Desarrollo social y derechos humanos,109
+182,LEY Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos,Justicia y sistema penal,24
+183,"LEY Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos","Educación, ciencia, cultura y deporte",62
+184,LEY General de Acceso de las Mujeres a una Vida Libre de Violencias,Desarrollo social y derechos humanos,107
+185,LEY General de Aguas,"Medio ambiente, territorio y recursos naturales",45
+186,LEY General de Archivos,Administración pública,123
+187,"LEY General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano","Medio ambiente, territorio y recursos naturales",119
+188,LEY General de Bibliotecas,"Educación, ciencia, cultura y deporte",45
+189,LEY General de Bienes Nacionales,Administración pública,158
+190,LEY General de Cambio Climático,"Medio ambiente, territorio y recursos naturales",116
+191,LEY General de Comunicación Social,Administración pública,45
+192,LEY General de Contabilidad Gubernamental,"Hacienda, finanzas y fisco",87
+193,LEY General de Cultura Física y Deporte,"Educación, ciencia, cultura y deporte",157
+194,LEY General de Cultura y Derechos Culturales,"Educación, ciencia, cultura y deporte",42
+195,LEY General de Derechos Lingüísticos de los Pueblos Indígenas,Desarrollo social y derechos humanos,25
+196,LEY General de Desarrollo Forestal Sustentable,"Medio ambiente, territorio y recursos naturales",173
+197,LEY General de Desarrollo Social,Desarrollo social y derechos humanos,87
+198,LEY General de Economía Circular,"Medio ambiente, territorio y recursos naturales",49
+199,LEY General de Educación,"Educación, ciencia, cultura y deporte",183
+200,LEY General de Educación Superior,"Educación, ciencia, cultura y deporte",77
+201,LEY General de Instituciones y Procedimientos Electorales,Administración pública,542
+202,LEY General de la Alimentación Adecuada y Sostenible,Desarrollo social y derechos humanos,111
+203,"LEY General de los Derechos de Niñas, Niños y Adolescentes",Desarrollo social y derechos humanos,181
+205,LEY General de Mecanismos Alternativos de Solución de Controversias,Justicia y sistema penal,144
+206,LEY General de Movilidad y Seguridad Vial,"Infraestructura, comunicaciones y transporte",82
+207,LEY General de Organizaciones y Actividades Auxiliares del Crédito,"Hacienda, finanzas y fisco",265
+208,LEY General de Partidos Políticos,Administración pública,97
+209,LEY General de Pesca y Acuacultura Sustentables,"Economía, comercio y empresa",167
+210,LEY General de Población,Desarrollo social y derechos humanos,165
+211,"LEY General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil",Desarrollo social y derechos humanos,76
+212,LEY General de Protección Civil,Seguridad y defensa,94
+213,LEY General de Protección de Datos Personales en Posesión de Sujetos Obligados,Administración pública,137
+214,LEY General de Responsabilidades Administrativas,Administración pública,235
+215,LEY General de Salud,Salud,733
+216,LEY General de Sociedades Cooperativas,"Economía, comercio y empresa",123
+217,LEY General de Sociedades Mercantiles,"Economía, comercio y empresa",277
+218,LEY General de Títulos y Operaciones de Crédito,"Hacienda, finanzas y fisco",463
+219,LEY General de Transparencia y Acceso a la Información Pública,Administración pública,216
+220,LEY General de Turismo,"Economía, comercio y empresa",73
+221,LEY General de Víctimas,Justicia y sistema penal,202
+222,LEY General de Vida Silvestre,"Medio ambiente, territorio y recursos naturales",143
+223,LEY General del Equilibrio Ecológico y la Protección al Ambiente,"Medio ambiente, territorio y recursos naturales",270
+224,LEY General del Sistema de Medios de Impugnación en Materia Electoral,Justicia y sistema penal,118
+225,LEY General del Sistema Nacional Anticorrupción,Administración pública,60
+226,LEY General del Sistema Nacional de Seguridad Pública,Seguridad y defensa,147
+227,LEY General del Sistema para la Carrera de las Maestras y los Maestros,"Educación, ciencia, cultura y deporte",107
+228,LEY General en Materia de Delitos Electorales,Justicia y sistema penal,29
+229,"LEY General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas",Justicia y sistema penal,191
+230,"LEY General en materia de Humanidades, Ciencias, Tecnologías e Innovación","Educación, ciencia, cultura y deporte",100
+231,LEY General para el Control del Tabaco,Salud,57
+232,LEY General para el Fortalecimiento y Armonización Catastral y Registral,"Medio ambiente, territorio y recursos naturales",45
+233,LEY General para la Atención y Protección a Personas con la Condición del Espectro Autista,Salud,18
+234,LEY General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia,Salud,32
+235,LEY General para la Igualdad Sustantiva entre Mujeres y Hombres,Desarrollo social y derechos humanos,52
+236,LEY General para la Inclusión de las Personas con Discapacidad,Desarrollo social y derechos humanos,60
+237,LEY General para la Prevención Social de la Violencia y la Delincuencia,Desarrollo social y derechos humanos,30
+238,LEY General para la Prevención y Gestión Integral de los Residuos,"Medio ambiente, territorio y recursos naturales",126
+239,"LEY General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes",Justicia y sistema penal,96
+240,"Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos",Justicia y sistema penal,43
+241,"LEY General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos",Justicia y sistema penal,126
+242,"LEY General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos",Justicia y sistema penal,48
+243,LEY Monetaria de los Estados Unidos Mexicanos,"Hacienda, finanzas y fisco",24
+244,LEY Nacional de Ejecución Penal,Justicia y sistema penal,207
+245,LEY Nacional de Extinción de Dominio,Justicia y sistema penal,251
+246,LEY Nacional de Mecanismos Alternativos de Solución de Controversias en Materia Penal,Justicia y sistema penal,52
+247,LEY Nacional del Registro de Detenciones,Seguridad y defensa,36
+248,LEY Nacional del Sistema Integral de Justicia Penal para Adolescentes,Justicia y sistema penal,266
+249,LEY Nacional para Eliminar Trámites Burocráticos,Administración pública,114
+250,LEY Nacional sobre el Uso de la Fuerza,Seguridad y defensa,44
+251,LEY Orgánica de la Administración Pública Federal,Administración pública,72
+252,LEY Orgánica de la Armada de México,Seguridad y defensa,101
+253,LEY Orgánica de la Procuraduría de la Defensa del Contribuyente,"Hacienda, finanzas y fisco",28
+254,LEY Orgánica de la Procuraduría General de Justicia del Distrito Federal,Justicia y sistema penal,84
+255,LEY Orgánica de la Universidad Autónoma Agraria Antonio Narro,"Medio ambiente, territorio y recursos naturales",26
+256,LEY Orgánica de la Universidad Autónoma Metropolitana,"Educación, ciencia, cultura y deporte",37
+257,LEY Orgánica de la Universidad Nacional Autónoma de México,"Educación, ciencia, cultura y deporte",18
+258,LEY Orgánica de los Tribunales Agrarios,Justicia y sistema penal,30
+259,LEY Orgánica de Nacional Financiera,"Hacienda, finanzas y fisco",38
+260,LEY Orgánica de Sociedad Hipotecaria Federal,"Hacienda, finanzas y fisco",38
+261,LEY Orgánica del Banco del Bienestar,"Hacienda, finanzas y fisco",41
+262,LEY Orgánica del Banco Nacional de Comercio Exterior,"Hacienda, finanzas y fisco",37
+263,LEY Orgánica del Banco Nacional de Obras y Servicios Públicos,"Hacienda, finanzas y fisco",36
+264,"LEY Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada",Seguridad y defensa,59
+265,LEY Orgánica del Centro Federal de Conciliación y Registro Laboral,Trabajo y seguridad social,25
+266,LEY Orgánica del Congreso General de los Estados Unidos Mexicanos,Administración pública,151
+267,LEY Orgánica del Ejército y Fuerza Aérea Mexicanos,Seguridad y defensa,233
+268,LEY Orgánica del Instituto Nacional de Antropología e Historia,"Educación, ciencia, cultura y deporte",20
+269,LEY Orgánica del Instituto Politécnico Nacional,"Educación, ciencia, cultura y deporte",34
+270,LEY Orgánica del Poder Judicial de la Federación,Justicia y sistema penal,307
+271,LEY Orgánica del Seminario de Cultura Mexicana,"Educación, ciencia, cultura y deporte",16
+272,LEY Orgánica del Tribunal Federal de Justicia Administrativa,Justicia y sistema penal,70
+273,LEY para Conservar la Neutralidad del País,"Relaciones internacionales, migración y asuntos exteriores",4
+274,LEY para Determinar el Valor de la Unidad de Medida y Actualización,"Hacienda, finanzas y fisco",5
+275,"LEY para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa","Economía, comercio y empresa",26
+276,"LEY para el Diálogo, la Conciliación y la Paz Digna en Chiapas",Desarrollo social y derechos humanos,13
+277,LEY para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar,"Infraestructura, comunicaciones y transporte",141
+278,LEY para el uso y protección de la denominación y del emblema de la Cruz Roja,Desarrollo social y derechos humanos,20
+279,LEY para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional,"Economía, comercio y empresa",21
+280,"LEY para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México",Seguridad y defensa,25
+281,"LEY para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos",Seguridad y defensa,37
+282,LEY para la Protección de Personas Defensoras de Derechos Humanos y Periodistas,Desarrollo social y derechos humanos,67
+284,LEY para la Transparencia y Ordenamiento de los Servicios Financieros,"Hacienda, finanzas y fisco",88
+285,LEY para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo,"Hacienda, finanzas y fisco",144
+286,LEY para Regular las Agrupaciones Financieras,"Hacienda, finanzas y fisco",193
+287,LEY para Regular las Instituciones de Tecnología Financiera,"Hacienda, finanzas y fisco",145
+288,LEY para Regular las Sociedades de Información Crediticia,"Hacienda, finanzas y fisco",85
+289,LEY que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su Ejecución,"Hacienda, finanzas y fisco",10
+290,"LEY que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura","Hacienda, finanzas y fisco",14
+291,LEY que crea el Instituto Nacional de Bellas Artes y Literatura,"Educación, ciencia, cultura y deporte",16
+292,LEY que crea la Agencia Espacial Mexicana,"Educación, ciencia, cultura y deporte",17
+293,LEY que crea la Universidad Autónoma Chapingo,"Educación, ciencia, cultura y deporte",16
+294,LEY que Crea la Universidad del Ejército y Fuerza Aérea,Seguridad y defensa,7
+295,"LEY que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan Isótopos Hendibles que puedan Producir Energía Nuclear","Medio ambiente, territorio y recursos naturales",16
+296,"LEY que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento","Hacienda, finanzas y fisco",11
+297,"LEY que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo","Hacienda, finanzas y fisco",12
+298,LEY Reglamentaria de la Fracción V del Artículo 76 de la Constitución General de la República,Administración pública,15
+299,LEY Reglamentaria de la fracción VI del artículo 76 de la Constitución Política de los Estados Unidos Mexicanos,Administración pública,25
+300,"LEY Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos",Trabajo y seguridad social,25
+301,"LEY Reglamentaria de la Fracción XVIII del Artículo 73 Constitucional, en lo que se Refiere a la Facultad del Congreso para Dictar Reglas para Determinar el Valor Relativo de la Moneda Extranjera","Hacienda, finanzas y fisco",1
+302,LEY Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos,Justicia y sistema penal,74
+303,LEY Reglamentaria del Artículo 27 Constitucional en Materia Nuclear,"Medio ambiente, territorio y recursos naturales",52
+304,"LEY Reglamentaria del Artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de Mejora Continua de la Educación","Educación, ciencia, cultura y deporte",68
+305,"LEY Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en la Ciudad de México",Administración pública,73
+306,"LEY Reglamentaria del artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica",Desarrollo social y derechos humanos,42
+307,LEY Reglamentaria del Servicio Ferroviario,"Infraestructura, comunicaciones y transporte",69
+308,"LEY sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociaciones Agrícolas","Economía, comercio y empresa",19
+309,LEY Sobre el Contrato de Seguro,"Hacienda, finanzas y fisco",210
+310,"LEY sobre el Escudo, la Bandera y el Himno Nacionales",Administración pública,70
+311,LEY Sobre la Aprobación de Tratados Internacionales en Materia Económica,"Relaciones internacionales, migración y asuntos exteriores",14
+312,LEY sobre la Celebración de Tratados,"Relaciones internacionales, migración y asuntos exteriores",11
+313,"LEY sobre Refugiados, Protección Complementaria y Asilo Político","Relaciones internacionales, migración y asuntos exteriores",79
+314,ORDENANZA General de la Armada,Seguridad y defensa,1868
+315A,PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026,"Hacienda, finanzas y fisco",39
+316,REGLAMENTO de la Cámara de Diputados,Administración pública,323
+317,REGLAMENTO del Senado de la República,Administración pública,317
+318,REGLAMENTO para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos,Administración pública,214

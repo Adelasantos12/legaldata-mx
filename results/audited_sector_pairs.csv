@@ -1,0 +1,145 @@
+"source_sector","target_sector","n"
+"Administración pública","Administración pública",368
+"Desarrollo social y derechos humanos","Administración pública",134
+"Economía, comercio y empresa","Administración pública",118
+"Educación, ciencia, cultura y deporte","Administración pública",125
+"Hacienda, finanzas y fisco","Administración pública",229
+"Infraestructura, comunicaciones y transporte","Administración pública",104
+"Justicia y sistema penal","Administración pública",296
+"Medio ambiente, territorio y recursos naturales","Administración pública",193
+"Relaciones internacionales, migración y asuntos exteriores","Administración pública",36
+"Salud","Administración pública",32
+"Seguridad y defensa","Administración pública",104
+"Trabajo y seguridad social","Administración pública",48
+"Administración pública","Desarrollo social y derechos humanos",13
+"Desarrollo social y derechos humanos","Desarrollo social y derechos humanos",20
+"Economía, comercio y empresa","Desarrollo social y derechos humanos",6
+"Educación, ciencia, cultura y deporte","Desarrollo social y derechos humanos",8
+"Hacienda, finanzas y fisco","Desarrollo social y derechos humanos",13
+"Infraestructura, comunicaciones y transporte","Desarrollo social y derechos humanos",10
+"Justicia y sistema penal","Desarrollo social y derechos humanos",33
+"Medio ambiente, territorio y recursos naturales","Desarrollo social y derechos humanos",0
+"Relaciones internacionales, migración y asuntos exteriores","Desarrollo social y derechos humanos",18
+"Salud","Desarrollo social y derechos humanos",2
+"Seguridad y defensa","Desarrollo social y derechos humanos",4
+"Trabajo y seguridad social","Desarrollo social y derechos humanos",3
+"Administración pública","Economía, comercio y empresa",19
+"Desarrollo social y derechos humanos","Economía, comercio y empresa",3
+"Economía, comercio y empresa","Economía, comercio y empresa",94
+"Educación, ciencia, cultura y deporte","Economía, comercio y empresa",8
+"Hacienda, finanzas y fisco","Economía, comercio y empresa",254
+"Infraestructura, comunicaciones y transporte","Economía, comercio y empresa",34
+"Justicia y sistema penal","Economía, comercio y empresa",17
+"Medio ambiente, territorio y recursos naturales","Economía, comercio y empresa",38
+"Relaciones internacionales, migración y asuntos exteriores","Economía, comercio y empresa",2
+"Salud","Economía, comercio y empresa",0
+"Seguridad y defensa","Economía, comercio y empresa",4
+"Trabajo y seguridad social","Economía, comercio y empresa",6
+"Administración pública","Educación, ciencia, cultura y deporte",14
+"Desarrollo social y derechos humanos","Educación, ciencia, cultura y deporte",5
+"Economía, comercio y empresa","Educación, ciencia, cultura y deporte",3
+"Educación, ciencia, cultura y deporte","Educación, ciencia, cultura y deporte",51
+"Hacienda, finanzas y fisco","Educación, ciencia, cultura y deporte",22
+"Infraestructura, comunicaciones y transporte","Educación, ciencia, cultura y deporte",1
+"Justicia y sistema penal","Educación, ciencia, cultura y deporte",6
+"Medio ambiente, territorio y recursos naturales","Educación, ciencia, cultura y deporte",2
+"Relaciones internacionales, migración y asuntos exteriores","Educación, ciencia, cultura y deporte",0
+"Salud","Educación, ciencia, cultura y deporte",1
+"Seguridad y defensa","Educación, ciencia, cultura y deporte",0
+"Trabajo y seguridad social","Educación, ciencia, cultura y deporte",2
+"Administración pública","Hacienda, finanzas y fisco",61
+"Desarrollo social y derechos humanos","Hacienda, finanzas y fisco",2
+"Economía, comercio y empresa","Hacienda, finanzas y fisco",111
+"Educación, ciencia, cultura y deporte","Hacienda, finanzas y fisco",15
+"Hacienda, finanzas y fisco","Hacienda, finanzas y fisco",1034
+"Infraestructura, comunicaciones y transporte","Hacienda, finanzas y fisco",42
+"Justicia y sistema penal","Hacienda, finanzas y fisco",38
+"Medio ambiente, territorio y recursos naturales","Hacienda, finanzas y fisco",52
+"Relaciones internacionales, migración y asuntos exteriores","Hacienda, finanzas y fisco",1
+"Salud","Hacienda, finanzas y fisco",8
+"Seguridad y defensa","Hacienda, finanzas y fisco",22
+"Trabajo y seguridad social","Hacienda, finanzas y fisco",33
+"Administración pública","Infraestructura, comunicaciones y transporte",14
+"Desarrollo social y derechos humanos","Infraestructura, comunicaciones y transporte",1
+"Economía, comercio y empresa","Infraestructura, comunicaciones y transporte",10
+"Educación, ciencia, cultura y deporte","Infraestructura, comunicaciones y transporte",1
+"Hacienda, finanzas y fisco","Infraestructura, comunicaciones y transporte",31
+"Infraestructura, comunicaciones y transporte","Infraestructura, comunicaciones y transporte",28
+"Justicia y sistema penal","Infraestructura, comunicaciones y transporte",5
+"Medio ambiente, territorio y recursos naturales","Infraestructura, comunicaciones y transporte",21
+"Relaciones internacionales, migración y asuntos exteriores","Infraestructura, comunicaciones y transporte",0
+"Salud","Infraestructura, comunicaciones y transporte",0
+"Seguridad y defensa","Infraestructura, comunicaciones y transporte",3
+"Trabajo y seguridad social","Infraestructura, comunicaciones y transporte",3
+"Administración pública","Justicia y sistema penal",45
+"Desarrollo social y derechos humanos","Justicia y sistema penal",14
+"Economía, comercio y empresa","Justicia y sistema penal",29
+"Educación, ciencia, cultura y deporte","Justicia y sistema penal",12
+"Hacienda, finanzas y fisco","Justicia y sistema penal",98
+"Infraestructura, comunicaciones y transporte","Justicia y sistema penal",28
+"Justicia y sistema penal","Justicia y sistema penal",366
+"Medio ambiente, territorio y recursos naturales","Justicia y sistema penal",44
+"Relaciones internacionales, migración y asuntos exteriores","Justicia y sistema penal",3
+"Salud","Justicia y sistema penal",12
+"Seguridad y defensa","Justicia y sistema penal",60
+"Trabajo y seguridad social","Justicia y sistema penal",10
+"Administración pública","Medio ambiente, territorio y recursos naturales",30
+"Desarrollo social y derechos humanos","Medio ambiente, territorio y recursos naturales",1
+"Economía, comercio y empresa","Medio ambiente, territorio y recursos naturales",26
+"Educación, ciencia, cultura y deporte","Medio ambiente, territorio y recursos naturales",2
+"Hacienda, finanzas y fisco","Medio ambiente, territorio y recursos naturales",33
+"Infraestructura, comunicaciones y transporte","Medio ambiente, territorio y recursos naturales",15
+"Justicia y sistema penal","Medio ambiente, territorio y recursos naturales",7
+"Medio ambiente, territorio y recursos naturales","Medio ambiente, territorio y recursos naturales",195
+"Relaciones internacionales, migración y asuntos exteriores","Medio ambiente, territorio y recursos naturales",0
+"Salud","Medio ambiente, territorio y recursos naturales",2
+"Seguridad y defensa","Medio ambiente, territorio y recursos naturales",1
+"Trabajo y seguridad social","Medio ambiente, territorio y recursos naturales",0
+"Administración pública","Relaciones internacionales, migración y asuntos exteriores",3
+"Desarrollo social y derechos humanos","Relaciones internacionales, migración y asuntos exteriores",3
+"Economía, comercio y empresa","Relaciones internacionales, migración y asuntos exteriores",2
+"Educación, ciencia, cultura y deporte","Relaciones internacionales, migración y asuntos exteriores",1
+"Hacienda, finanzas y fisco","Relaciones internacionales, migración y asuntos exteriores",6
+"Infraestructura, comunicaciones y transporte","Relaciones internacionales, migración y asuntos exteriores",1
+"Justicia y sistema penal","Relaciones internacionales, migración y asuntos exteriores",11
+"Medio ambiente, territorio y recursos naturales","Relaciones internacionales, migración y asuntos exteriores",0
+"Relaciones internacionales, migración y asuntos exteriores","Relaciones internacionales, migración y asuntos exteriores",9
+"Salud","Relaciones internacionales, migración y asuntos exteriores",0
+"Seguridad y defensa","Relaciones internacionales, migración y asuntos exteriores",2
+"Trabajo y seguridad social","Relaciones internacionales, migración y asuntos exteriores",0
+"Administración pública","Salud",2
+"Desarrollo social y derechos humanos","Salud",15
+"Economía, comercio y empresa","Salud",0
+"Educación, ciencia, cultura y deporte","Salud",2
+"Hacienda, finanzas y fisco","Salud",9
+"Infraestructura, comunicaciones y transporte","Salud",0
+"Justicia y sistema penal","Salud",20
+"Medio ambiente, territorio y recursos naturales","Salud",10
+"Relaciones internacionales, migración y asuntos exteriores","Salud",0
+"Salud","Salud",21
+"Seguridad y defensa","Salud",4
+"Trabajo y seguridad social","Salud",2
+"Administración pública","Seguridad y defensa",8
+"Desarrollo social y derechos humanos","Seguridad y defensa",10
+"Economía, comercio y empresa","Seguridad y defensa",1
+"Educación, ciencia, cultura y deporte","Seguridad y defensa",4
+"Hacienda, finanzas y fisco","Seguridad y defensa",8
+"Infraestructura, comunicaciones y transporte","Seguridad y defensa",0
+"Justicia y sistema penal","Seguridad y defensa",48
+"Medio ambiente, territorio y recursos naturales","Seguridad y defensa",3
+"Relaciones internacionales, migración y asuntos exteriores","Seguridad y defensa",1
+"Salud","Seguridad y defensa",1
+"Seguridad y defensa","Seguridad y defensa",97
+"Trabajo y seguridad social","Seguridad y defensa",0
+"Administración pública","Trabajo y seguridad social",13
+"Desarrollo social y derechos humanos","Trabajo y seguridad social",11
+"Economía, comercio y empresa","Trabajo y seguridad social",12
+"Educación, ciencia, cultura y deporte","Trabajo y seguridad social",16
+"Hacienda, finanzas y fisco","Trabajo y seguridad social",65
+"Infraestructura, comunicaciones y transporte","Trabajo y seguridad social",10
+"Justicia y sistema penal","Trabajo y seguridad social",11
+"Medio ambiente, territorio y recursos naturales","Trabajo y seguridad social",5
+"Relaciones internacionales, migración y asuntos exteriores","Trabajo y seguridad social",5
+"Salud","Trabajo y seguridad social",4
+"Seguridad y defensa","Trabajo y seguridad social",5
+"Trabajo y seguridad social","Trabajo y seguridad social",107
