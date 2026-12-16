@@ -23,18 +23,20 @@ details.method{margin:14px 0 20px;border-top:1px solid var(--rule);border-bottom
 footer{padding-bottom:18px;color:var(--muted);font-size:.78rem}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
 @media(max-width:860px){.work{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--rule);max-height:none}.plot{height:clamp(345px,52vh,510px)}.legend{gap:5px 10px}}
 @media(max-width:500px){header{padding-top:13px}.numbers{grid-template-columns:repeat(2,1fr)}.metric:nth-child(2){border-right:0}.metric:nth-child(-n+2){border-bottom:1px solid var(--rule)}.filters{align-items:start}.views{gap:4px}.views button{font-size:.82rem;padding:7px 8px}.mapHead{padding:8px}.tools button{padding:4px 6px}.plot{height:365px}.mapHead small{max-width:200px}}
+.views a{align-self:center;margin:2px 8px;color:#075e5c;font-weight:650}.gephi{padding:9px 14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-top:1px solid var(--rule);font-size:.87rem}.gephi button{border:0;background:none;text-decoration:underline;color:#075e5c;cursor:pointer;font:inherit;padding:0}.filters{flex-wrap:wrap}.filters label{min-width:0}@media(min-width:880px){.filters{display:grid;grid-template-columns:minmax(155px,1fr) minmax(150px,.85fr) minmax(220px,1.35fr)}}@media(max-width:700px){.filters{display:grid;grid-template-columns:1fr 1fr}.filters .lookup{grid-column:1/-1}.filters select{max-width:100%;min-width:0;width:100%}}
 </style>
 <header><div class="brand"><span class="wordmark">NormTrace</span><span>México federal · 15 de diciembre de 2026</span></div><h1>Red de remisiones federales</h1><p>Explora qué leyes citan a otras, cómo se conectan los sectores y qué artículos documentan cada remisión.</p></header>
 <main>
-<nav class="views" aria-label="Ámbito de la red"><button data-scope="federal" aria-pressed="true">Sistema federal</button><button data-scope="sector" aria-pressed="false">Por sector</button><button data-scope="cohort" aria-pressed="false">Discapacidad</button><div class="scopeOptions" id="scopeOptions" hidden><select id="sector" aria-label="Sector"></select><select id="flow" aria-label="Sentido respecto del sector"><option value="out">Emitidas por el sector</option><option value="in">Recibidas por el sector</option><option value="inside">Sólo dentro del sector</option></select></div></nav>
+<nav class="views" aria-label="Ámbito de la red"><button data-scope="federal" aria-pressed="true">Sistema federal</button><button data-scope="sector" aria-pressed="false">Por sector</button><button data-scope="cohort" aria-pressed="false">Discapacidad</button><a href="actores/index.html">Actores y responsabilidades →</a><div class="scopeOptions" id="scopeOptions" hidden><select id="sector" aria-label="Sector"></select><select id="flow" aria-label="Sentido respecto del sector"><option value="out">Emitidas por el sector</option><option value="in">Recibidas por el sector</option><option value="inside">Sólo dentro del sector</option></select></div></nav>
 <div class="filters"><label>Representación<select id="mode"><option value="ley">Leyes y remisiones</option><option value="dos">Artículos citantes y leyes citadas</option></select></label>
+<label>Disposición visual<select id="layout"><option value="circular">Circular por sector</option><option value="estructura">Por conexiones o por modo</option></select></label>
 <div class="lookup"><label>Buscar una ley en esta vista<input type="search" id="search" autocomplete="off" aria-controls="matches" placeholder="Título, sigla del archivo o identificador"></label><div class="matches" id="matches" hidden></div></div></div>
 <div class="numbers" id="numbers" aria-label="Totales de la vista"></div>
-<section class="work" aria-label="Red interactiva y evidencia"><div class="map"><div class="mapHead"><div><h2 id="plotTitle">Sistema federal</h2><small id="mapKey">La flecha señala la ley citada.</small></div><div class="tools"><button id="minus" aria-label="Alejar">−</button><button id="plus" aria-label="Acercar">+</button><button id="fit">Ajustar</button></div></div><div class="plot"><canvas id="plot" role="img" aria-label="Red de remisiones; los mismos vínculos se pueden consultar en el panel de leyes."></canvas><div id="tip" class="tooltip" hidden></div></div><div id="legend" class="legend" aria-label="Sectores"></div></div>
+<section class="work" aria-label="Red interactiva y evidencia"><div class="map"><div class="mapHead"><div><h2 id="plotTitle">Sistema federal</h2><small id="mapKey">La flecha señala la ley citada.</small></div><div class="tools"><button id="minus" aria-label="Alejar">−</button><button id="plus" aria-label="Acercar">+</button><button id="fit">Ajustar</button></div></div><div class="plot"><canvas id="plot" role="img" aria-label="Red de remisiones; los mismos vínculos se pueden consultar en el panel de leyes."></canvas><div id="tip" class="tooltip" hidden></div></div><div id="legend" class="legend" aria-label="Sectores"></div><div class="gephi"><button id="exportView">Descargar esta vista en GEXF</button><a id="gephiOnline" rel="noopener" target="_blank">Abrir red en Gephi Lite</a></div></div>
 <aside id="panel" aria-label="Leyes y evidencia"><p>Cargando la red…</p></aside></section>
 <details class="method"><summary>Cómo se construyó y se midió la red</summary>
 <p>La bóveda contiene 322 instrumentos. La selección principal incluye 315, con el Código Federal de Procedimientos Civiles en transición gradual. Se buscaron denominaciones reconocidas en el articulado ordinario. Los artículos transitorios y los instrumentos históricos o de efectos futuros siguen disponibles en la bóveda. Las remisiones implícitas y las siglas fuera del diccionario quedan fuera del conteo.</p>
-<p>La unidad de medición es un artículo que menciona a otro ordenamiento. Un artículo que nombra tres veces la misma ley aporta un vínculo y tres menciones. En el mapa de leyes agrupamos por ordenamiento de origen. El grosor de cada flecha aumenta con el número de artículos que sostienen esa dirección. El color identifica la macromateria asignada. El tamaño del círculo crece con el número de conexiones representadas. La distancia en pantalla se usa para distribuir los nodos.</p>
+<p>La unidad de medición es un artículo que menciona a otro ordenamiento. Un artículo que nombra tres veces la misma ley aporta un vínculo y tres menciones. En el mapa de leyes agrupamos por ordenamiento de origen. El grosor de cada flecha aumenta con el número de artículos que sostienen esa dirección. El color identifica la macromateria asignada. El tamaño del círculo crece con el número de conexiones representadas. El círculo ordena por sector y por identificador. La opción «Por conexiones o por modo» recupera el diseño previo de resortes para el sistema y las bandas para el grafo de artículos. La disposición visual conserva las mismas incidencias y pesos.</p>
 <p>La vista de discapacidad contiene siete leyes seleccionadas por su relación con la Convención sobre los Derechos de las Personas con Discapacidad. Cada remisión tiene un contexto propio que puede consultarse en la evidencia. En la vista sectorial, «emitidas» incluye los destinos de otros sectores y «recibidas» incluye las leyes de origen externas.</p>
 <p>En la red bimodal calculamos densidad y ciclos de cuatro. En la subred de artículos que citan al menos dos leyes se contrastó la coincidencia de sector mediante modularidad bipartita y permutaciones. En el mapa de leyes, la intermediación mide el paso por trayectorias dirigidas de longitud mínima. La inferencia jurídica sobre competencia, jerarquía o aplicación efectiva requiere leer las disposiciones.</p>
 <p><a href="https://doi.org/10.1017/9781108985000" target="_blank" rel="noopener">Knoke, Diani, Hollway y Christopoulos (2021)</a> · <a href="https://github.com/Adelasantos12/legaldata-mx/tree/main/mediciones/2026-12-15" target="_blank" rel="noopener">Medición, controles y archivos GraphML</a></p></details>
@@ -50,6 +52,7 @@ function button(text,fn,cls){const b=el("button",text,cls);b.onclick=fn;return b
 const pinned="https://github.com/Adelasantos12/legaldata-mx/blob/fd987be82e7873b391af5fbdf20182b3309ed8cd/";
 const shortS=["Administración pública","Desarrollo social y DD. HH.","Economía y comercio","Educación y cultura","Hacienda y finanzas","Infraestructura y transporte","Justicia","Medio ambiente y territorio","Relaciones internacionales","Salud","Seguridad y defensa","Trabajo y seguridad social"];
 let data,all,cset,scope="federal",sector=0,flow="out",mode="ley",selected=null,pair=null,article=null,neighbor="out",ranking="citas";
+let shape="circular";
 let baseEdges=[],scopeLaws=[],edges=[],displayNodes=[],points=[],strokes=[],zoom=1,pan=[0,0],pointer=null,screen=[],box={},resize;
 const cv=$("plot"),ctx=cv.getContext("2d");
 function percent(x){return new Intl.NumberFormat("es-MX",{style:"percent",maximumFractionDigits:2}).format(x)}
@@ -108,15 +111,26 @@ function layout(){
   bb.forEach((i,j)=>node("l"+i,"ley",i,...band(j,bb.length,1),deg.get(i)||0,sh(i)));
   edges.forEach(e=>e.rows.forEach(r=>strokes.push({p:pmap.get(articleKey(e.a,r[0])),q:pmap.get("l"+e.b),w:r[2],a:e.a,b:e.b})));
  }
+ if(shape==="circular"){
+  const order=(a,b)=>data.nodes[a.law][3]-data.nodes[b.law][3]||a.law-b.law||(a.art||"").localeCompare(b.art||"","es",{numeric:true});
+  function ring(list,radius){
+   list.sort(order);if(!list.length)return;
+   const changes=list.reduce((acc,p,j)=>acc+(j>0&&data.nodes[p.law][3]!==data.nodes[list[j-1].law][3]?1:0),0);
+   const gap=list.length<16?0:Math.max(1,list.length*.0045),den=list.length+gap*(changes+1);let slot=0;
+   list.forEach((p,j)=>{if(j&&data.nodes[p.law][3]!==data.nodes[list[j-1].law][3])slot+=gap;const a=2*Math.PI*slot/den-Math.PI/2;p.x=radius*Math.cos(a);p.y=radius*Math.sin(a);slot++})
+  }
+  if(points.length===1){points[0].x=0;points[0].y=0}
+  else if(mode==="ley")ring(points.slice(),1);else{ring(points.filter(p=>p.type==="art"),1);ring(points.filter(p=>p.type==="ley"),.57)}
+ }
  zoom=1;pan=[0,0];draw()
 }
 function geometry(){
  const rect=cv.parentElement.getBoundingClientRect();const w=Math.max(100,rect.width),h=Math.max(100,rect.height),ratio=Math.min(window.devicePixelRatio||1,2.5);
  if(cv.width!==Math.round(w*ratio)||cv.height!==Math.round(h*ratio)){cv.width=Math.round(w*ratio);cv.height=Math.round(h*ratio)}
  ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,w,h);box={w,h};
- const sx=(w/2-20)/1.13,sy=(h/2-24)/1.1;
+ const unit=Math.max(12,Math.min(w,h)/2-31),sx=shape==="circular"?unit:(w/2-20)/1.13,sy=shape==="circular"?unit:(h/2-24)/1.1;
  points.forEach(p=>{p.xp=w/2+p.x*sx*zoom+pan[0];p.yp=h/2+p.y*sy*zoom+pan[1];
-  p.r=p.type==="art"?(points.length>500?1.8:points.length>75?2.9:4.8):Math.min(13,Math.max(3,2.8+Math.sqrt(p.n)*.7))+(points.length<14?2:0)});
+  p.r=p.type==="art"?(points.length>500?1.8:points.length>75?2.9:4.8):Math.min(13,Math.max(3,2.8+Math.sqrt(p.n)*.7))+(points.length<14?2:0);if(shape==="circular"&&points.length>150)p.r=p.type==="art"?1.25:Math.min(p.r,2.8+Math.log2(zoom+1)*.6)});
 }
 function draw(){
  if(!data)return;geometry();const crowded=strokes.length>180,small=points.length<20;
@@ -125,11 +139,12 @@ function draw(){
  for(const e of strokes){
   const p=e.p,q=e.q;let dx=q.xp-p.xp,dy=q.yp-p.yp;const d=Math.hypot(dx,dy)||1;
   const curve=mode==="ley"&&allPairs.has(e.b+"-"+e.a)?Math.min(16,d*.12):0;
-  const cx=(p.xp+q.xp)/2-dy/d*curve,cy=(p.yp+q.yp)/2+dx/d*curve;
+  const pull=shape==="circular"&&mode==="ley"?.24:0,midX=box.w/2+pan[0],midY=box.h/2+pan[1];
+  const cx=(p.xp+q.xp)/2*(1-pull)+midX*pull-dy/d*curve,cy=(p.yp+q.yp)/2*(1-pull)+midY*pull+dx/d*curve;
   const angle=Math.atan2(q.yp-cy,q.xp-cx),endx=q.xp-Math.cos(angle)*(q.r+1),endy=q.yp-Math.sin(angle)*(q.r+1);
   const active=article!==null&&p.id===article;
   ctx.globalAlpha=active?.92:crowded?(zoom>2?.22:.16):strokes.length>42?.27:.69;
-  ctx.strokeStyle=active?"#93382c":small?data.colors[data.nodes[e.a][3]]:"#436b69";
+  ctx.strokeStyle=active?"#93382c":small||shape==="circular"?data.colors[data.nodes[e.a][3]]:"#436b69";
   ctx.lineWidth=Math.min(small?5:2.8,(small?1.0:.45)+Math.log2(1+e.w)*(small?.64:.34));
   ctx.beginPath();ctx.moveTo(p.xp,p.yp);ctx.quadraticCurveTo(cx,cy,endx,endy);ctx.stroke();
   if(!crowded||zoom>=1.8||active){const h=small?7:4.3;ctx.fillStyle=ctx.strokeStyle;ctx.beginPath();ctx.moveTo(endx,endy);ctx.lineTo(endx-h*Math.cos(angle-.44),endy-h*Math.sin(angle-.44));ctx.lineTo(endx-h*Math.cos(angle+.44),endy-h*Math.sin(angle+.44));ctx.closePath();ctx.fill()}
@@ -153,7 +168,10 @@ function metric(container,value,text){const d=el("div",undefined,"metric");d.app
 function numbers(){
  const alls=new Set();let inc=0,mentions=0;edges.forEach(e=>{inc+=e.rows.length;mentions+=e.mentions;e.rows.forEach(r=>alls.add(articleKey(e.a,r[0])))});
  const n=$("numbers");n.replaceChildren();metric(n,displayNodes.length,"leyes en la vista");metric(n,edges.length,"conexiones ley → ley");metric(n,inc,"vínculos artículo → ley");metric(n,mentions,"menciones");
- $("plotTitle").textContent=scopeName();$("mapKey").textContent=mode==="ley"?"La flecha señala la ley citada. El grosor indica cuántos artículos la citan.":"Rombos a la izquierda: artículos citantes. Círculos a la derecha: leyes citadas.";
+ $("plotTitle").textContent=scopeName();$("mapKey").textContent=mode==="ley"?"La flecha señala la ley citada. El grosor indica cuántos artículos la citan.":shape==="circular"?"Rombos exteriores de artículos citantes y círculos interiores de leyes citadas.":"Artículos citantes a la izquierda y leyes citadas a la derecha.";
+ const name=(mode==="ley"?"leyes-":"articulos-")+(scope==="cohort"?"discapacidad":"federales");
+ $("gephiOnline").textContent="Gephi Lite · "+(scope==="cohort"?"red completa de discapacidad":"red federal completa");
+ $("gephiOnline").href="https://lite.gephi.org/?file="+encodeURIComponent("https://adelasantos12.github.io/legaldata-mx/gephi/"+name+".gexf");
  cv.setAttribute("aria-label",scopeName()+". "+fmt(alls.size)+" artículos citantes, "+fmt(inc)+" vínculos. Explora las leyes y los artículos en el panel.");
  $("live").textContent=scopeName()+". "+fmt(displayNodes.length)+" leyes y "+fmt(inc)+" vínculos artículo a ley."
 }
@@ -208,7 +226,18 @@ function findLaw(){const q=fold($("search").value.trim());const m=$("matches");m
 function hit(x,y){let best=null,dist=Infinity;for(const p of screen){const d=Math.hypot(x-p.xp,y-p.yp);if(d<=Math.max(7,p.r+3)&&d<dist){best=p;dist=d}}return best}
 function zoomBy(f,x=box.w/2,y=box.h/2){const z=Math.max(.65,Math.min(8,zoom*f)),r=z/zoom;pan=[(pan[0]-(x-box.w/2))*r+(x-box.w/2),(pan[1]-(y-box.h/2))*r+(y-box.h/2)];zoom=z;draw()}
 function coords(e){const b=cv.getBoundingClientRect();return [e.clientX-b.left,e.clientY-b.top]}
+function exportView(){
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
+ const xml=['<?xml version="1.0" encoding="UTF-8"?><gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2"><graph mode="static" defaultedgetype="directed"><attributes class="node"><attribute id="0" title="modo" type="string"/><attribute id="1" title="sector" type="string"/><attribute id="2" title="ley" type="string"/></attributes><attributes class="edge"><attribute id="0" title="menciones" type="integer"/></attributes><nodes>'];
+ const id=p=>p.type==="ley"?"L"+data.nodes[p.law][0]:"A"+data.nodes[p.law][0]+"_"+p.art;
+ const pesos=new Map(edges.map(e=>[e.a+"-"+e.b,e.mentions]));
+ for(const p of points){const n=data.nodes[p.law],c=data.colors[n[3]],rgb=[1,3,5].map(j=>parseInt(c.slice(j,j+2),16)),lab=p.type==="ley"?n[1]:n[2]+" · art. "+p.art;
+  xml.push('<node id="'+esc(id(p))+'" label="'+esc(lab)+'"><attvalues><attvalue for="0" value="'+(p.type==="ley"?"Ley":"Artículo")+'"/><attvalue for="1" value="'+esc(data.sectors[n[3]])+'"/><attvalue for="2" value="'+esc(n[0])+'"/></attvalues><viz:position x="'+(p.x*800).toFixed(3)+'" y="'+(-p.y*800).toFixed(3)+'" z="0"/><viz:color r="'+rgb[0]+'" g="'+rgb[1]+'" b="'+rgb[2]+'"/><viz:size value="'+(p.type==="ley"?5:2)+'"/><viz:shape value="'+(p.type==="ley"?"disc":"diamond")+'"/></node>')}
+ xml.push('</nodes><edges>');strokes.forEach((e,i)=>xml.push('<edge id="'+i+'" source="'+esc(id(e.p))+'" target="'+esc(id(e.q))+'" weight="'+(mode==="ley"?e.w:1)+'"><attvalues><attvalue for="0" value="'+(mode==="ley"?pesos.get(e.a+"-"+e.b):e.w)+'"/></attvalues></edge>'));xml.push('</edges></graph></gexf>');
+ const url=URL.createObjectURL(new Blob(xml,{type:"application/xml"})),a=el("a");a.href=url;a.download="NormTrace-"+scope+"-"+mode+"-2026-12-15.gexf";a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+}
 function bind(){
+ $("layout").onchange=e=>{shape=e.target.value;refresh()};$("exportView").onclick=exportView;
  document.querySelectorAll("[data-scope]").forEach(b=>b.onclick=()=>setScope(b.dataset.scope));
  data.sectors.forEach((s,i)=>{$("sector").append(makeOption(s,i));const b=button("",()=>{flow="out";setScope("sector",i)});b.title=s;b.setAttribute("aria-label","Ver "+s);b.append(dot(i),document.createTextNode(shortS[i]));$("legend").append(b)});
  $("sector").onchange=e=>setScope("sector",Number(e.target.value));$("flow").onchange=e=>{flow=e.target.value;setScope("sector",sector)};

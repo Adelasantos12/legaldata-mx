@@ -1,0 +1,28 @@
+actor,nombre,tipo,incidencias,leyes,funciones,T,C,E,P,base,binario,solo_titulares,sin_peso_verbal,sin_peso_modal,minimo_verbal,coordinacion_paritaria,reparto_por_disposicion,rango_base,rango_binario,rango_solo_titulares,rango_sin_peso_verbal,rango_sin_peso_modal,rango_minimo_verbal,rango_coordinacion_paritaria,rango_reparto_por_disposicion
+salud,Secretaría de Salud,Dependencia federal,6,2,6,6,0,0,0,5.0,6,5.0,6,5.0,4.75,5.0,3.715151515151515,1,1,1,1,1,1,1,1
+sep,Secretaría de Educación Pública,Dependencia federal,2,1,2,1,1,0,0,1.5,2,1,1.5,1.5,1.5,2,1.3333333333333333,7,6,7,7,7,7,5,5
+conadis,Consejo Nacional para el Desarrollo y la Inclusión de las Personas con Discapacidad,Organismo federal,5,1,4,4,1,0,0,3.75,5,3.25,3.75,4.5,3.5625,4.25,2.9166666666666665,2,2,2,2,2,2,2,2
+ent,Gobiernos de las entidades federativas,Orden de gobierno,4,3,4,4,0,0,0,2.5,4,2.5,3.5,3.0,2.5,2.5,0.8818181818181818,3,3,3,3,3,3,3,13
+mun,Gobiernos municipales,Orden de gobierno,3,2,3,3,0,0,0,1.875,3,1.875,2.25,2.5,1.875,1.875,0.875,6,4,6,5,4,6,7,14
+priv,Sector privado (convenios de asistencia social),Categoría colectiva,1,1,1,0,0,0,1,0.0,0,0.0,0.0,0,0.0,0.0,0.0,26,26,20,26,26,26,26,26
+social,Sector social (convenios de asistencia social),Categoría colectiva,1,1,1,0,0,0,1,0.0,0,0.0,0.0,0,0.0,0.0,0.0,26,26,20,26,26,26,26,26
+sector_salud,Sector Salud,Categoría colectiva,1,1,1,1,0,0,0,1,1,1,1,1,1,1,1.0,8,8,7,8,8,8,8,6
+trabajo,Secretaría del Trabajo y Previsión Social,Dependencia federal,1,1,1,1,0,0,0,1,1,1,1,1,0.5,1,1.0,8,8,7,8,8,18,8,6
+vivienda,Instituciones públicas de vivienda,Categoría administrativa,1,1,1,1,0,0,0,1,1,1,1,1,1,1,1.0,8,8,7,8,8,8,8,6
+sct,Secretaría de Comunicaciones y Transportes,Denominación que emplea la disposición,1,1,1,1,0,0,0,1,1,1,1,1,1,1,0.5,8,8,7,8,8,8,8,16
+aut_trans,Autoridades competentes en transporte (art. 19 LGIPD),Categoría administrativa,1,1,1,0,1,0,0,0.5,1,0,0.5,0.5,0.5,1,0.25,19,8,20,21,19,18,8,22
+emp_trans,Empresas privadas (art. 19 LGIPD),Categoría colectiva,1,1,1,0,1,0,0,0.5,1,0,0.5,0.5,0.5,1,0.25,19,8,20,21,19,18,8,22
+sedesol,Secretaría de Desarrollo Social,Denominación que emplea la disposición,1,1,1,1,0,0,0,1,1,1,1,1,1,1,1.0,8,8,7,8,8,8,8,6
+inegi,Instituto Nacional de Estadística y Geografía,Organismo público,1,1,1,0,1,0,0,0.5,1,0,0.5,0.5,0.5,1,0.3333333333333333,19,8,20,21,19,18,8,19
+conade,Comisión Nacional de Cultura Física y Deporte,Organismo federal,1,1,1,1,0,0,0,1,1,1,1,1,1,1,0.6666666666666666,8,8,7,8,8,8,8,15
+dep_adapt,Asociaciones deportivas nacionales de deporte adaptado,Categoría colectiva,1,1,1,0,1,0,0,0.5,1,0,0.5,0.5,0.5,1,0.3333333333333333,19,8,20,21,19,18,8,19
+cultura,Secretaría de Cultura,Dependencia federal,1,1,1,1,0,0,0,0.5,1,0.5,1,0.5,0.5,0.5,0.5,19,8,19,8,19,18,23,16
+turismo,Secretaría de Turismo,Dependencia federal,1,1,1,1,0,0,0,1,1,1,1,1,1,1,1.0,8,8,7,8,8,8,8,6
+organismo172,Organismo federal de asistencia social del artículo 172 LGS,Organismo identificado por remisión,1,1,1,0,0,1,0,0.375,1,0.0,0.75,0.375,0.375,0.375,0.13636363636363635,24,8,20,20,24,24,25,24
+otras_inst,Otras instituciones públicas (art. 180 LGS),Categoría administrativa,1,1,1,0,1,0,0,0.25,1,0.0,0.5,0.25,0.25,0.5,0.1,25,8,20,21,25,25,23,25
+estado,Estado mexicano (art. 63 LGE),Sujeto colectivo estatal,1,1,1,1,0,0,0,1,1,1,1,1,1,1,1.0,8,8,7,8,8,8,8,6
+educativas,"Autoridades educativas, en su ámbito de competencia",Categoría administrativa,3,1,2,3,0,0,0,2.5,3,2.5,3,2.5,2.5,2.5,2.5,3,4,3,4,4,3,3,3
+empleadores,Personas empleadoras,Categoría de sujetos privados o públicos,2,1,2,2,0,0,0,2,2,2,2,2,2,2,1.5,5,6,5,6,6,5,5,4
+representantes,Representantes de las personas empleadoras,Categoría de sujetos,1,1,1,1,0,0,0,1,1,1,1,1,1,1,0.5,8,8,7,8,8,8,8,16
+med_preventiva,Servicios de medicina preventiva del IMSS,Unidad o servicio institucional,1,1,1,1,0,0,0,1,1,1,1,1,1,1,1.0,8,8,7,8,8,8,8,6
+federacion,Federación,Orden de gobierno,1,1,1,1,0,0,0,1,1,1,1,1,1,1,0.3333333333333333,8,8,7,8,8,8,8,19
