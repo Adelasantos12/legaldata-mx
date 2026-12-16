@@ -1,0 +1,22 @@
+﻿id_a,ley_a,id_b,ley_b,presencia,menciones_a_b,menciones_b_a,articulos_a_b,articulos_b_a
+109,LEY de Vivienda,126,LEY del Seguro Social,0,0,0,,
+109,LEY de Vivienda,173,LEY Federal del Trabajo,0,0,0,,
+109,LEY de Vivienda,199,LEY General de Educación,0,0,0,,
+109,LEY de Vivienda,206,LEY General de Movilidad y Seguridad Vial,0,0,0,,
+109,LEY de Vivienda,215,LEY General de Salud,0,0,0,,
+109,LEY de Vivienda,236,LEY General para la Inclusión de las Personas con Discapacidad,0,0,0,,
+126,LEY del Seguro Social,173,LEY Federal del Trabajo,1,22,10,103 | 12 | 15 A | 193 | 224 | 239-G | 256 | 27 | 289 | 290 | 43 | 49 | 5 A | 53 | 55 | 78,132 | 141 | 145 | 146 | 170 Bis | 283 | 42 | 43 | 899-A
+126,LEY del Seguro Social,199,LEY General de Educación,0,0,0,,
+126,LEY del Seguro Social,206,LEY General de Movilidad y Seguridad Vial,0,0,0,,
+126,LEY del Seguro Social,215,LEY General de Salud,0,0,0,,
+126,LEY del Seguro Social,236,LEY General para la Inclusión de las Personas con Discapacidad,0,0,0,,
+173,LEY Federal del Trabajo,199,LEY General de Educación,1,1,1,283,152
+173,LEY Federal del Trabajo,206,LEY General de Movilidad y Seguridad Vial,0,0,0,,
+173,LEY Federal del Trabajo,215,LEY General de Salud,1,1,1,353-A,127
+173,LEY Federal del Trabajo,236,LEY General para la Inclusión de las Personas con Discapacidad,1,0,1,,59
+199,LEY General de Educación,206,LEY General de Movilidad y Seguridad Vial,0,0,0,,
+199,LEY General de Educación,215,LEY General de Salud,1,2,0,75 | 75 Bis,
+199,LEY General de Educación,236,LEY General para la Inclusión de las Personas con Discapacidad,1,1,1,68,15
+206,LEY General de Movilidad y Seguridad Vial,215,LEY General de Salud,0,0,0,,
+206,LEY General de Movilidad y Seguridad Vial,236,LEY General para la Inclusión de las Personas con Discapacidad,1,1,0,3,
+215,LEY General de Salud,236,LEY General para la Inclusión de las Personas con Discapacidad,0,0,0,,

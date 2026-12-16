@@ -1,0 +1,2623 @@
+[
+  {
+    "num": "001",
+    "fields": [
+      "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
+      "DOF 05/02/1917",
+      "Nueva reforma",
+      "DOF 07/10/2026"
+    ]
+  },
+  {
+    "num": "002",
+    "fields": [
+      "CÓDIGO Civil Federal",
+      "DOF 26/05/1928",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "003",
+    "fields": [
+      "CÓDIGO de Comercio",
+      "DOF 07/10/1889",
+      "DOF 18/02/2026"
+    ]
+  },
+  {
+    "num": "004",
+    "fields": [
+      "CÓDIGO de Justicia Militar",
+      "DOF 31/08/1933",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "005",
+    "fields": [
+      "CÓDIGO Federal de Procedimientos Civiles",
+      "DOF 24/02/1943",
+      "(Abrogado en un plazo que no exceda del 01/04/2027)",
+      "Notificación",
+      "17/06/2025",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "006",
+    "fields": [
+      "CÓDIGO Fiscal de la Federación",
+      "DOF 31/12/1981",
+      "DOF 09/04/2026"
+    ]
+  },
+  {
+    "num": "007",
+    "fields": [
+      "CÓDIGO Militar de Procedimientos Penales",
+      "DOF 16/05/2016",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "008",
+    "fields": [
+      "CÓDIGO Nacional de Procedimientos Civiles y Familiares",
+      "DOF 07/06/2023",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "009",
+    "fields": [
+      "CÓDIGO Nacional de Procedimientos Penales",
+      "DOF 05/03/2014",
+      "DOF 28/11/2025"
+    ]
+  },
+  {
+    "num": "010",
+    "fields": [
+      "CÓDIGO Penal Federal",
+      "DOF 14/08/1931",
+      "Nueva reforma",
+      "DOF 13/11/2026"
+    ]
+  },
+  {
+    "num": "011",
+    "fields": [
+      "ESTATUTO de Gobierno del Distrito Federal",
+      "DOF 26/07/1994",
+      "DOF 27/06/2014"
+    ]
+  },
+  {
+    "num": "012",
+    "fields": [
+      "IMPUESTO sobre Servicios Expresamente Declarados de Interés Público por Ley, en los que Intervengan Empresas Concesionarias de Bienes del Dominio Directo de la Nación (LEY que establece, reforma y adiciona las disposiciones relativas a diversos impuestos)",
+      "DOF 31/12/1968",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "013",
+    "fields": [
+      "LEY Aduanera",
+      "DOF 15/12/1995",
+      "Nueva reforma",
+      "DOF 23/10/2026"
+    ]
+  },
+  {
+    "num": "014",
+    "fields": [
+      "LEY Agraria",
+      "DOF 26/02/1992",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "015",
+    "fields": [
+      "LEY de Adquisiciones, Arrendamientos y Servicios del Sector Público",
+      "DOF 16/04/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "016",
+    "fields": [
+      "LEY de Aeropuertos",
+      "DOF 22/12/1995",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "017",
+    "fields": [
+      "LEY de Aguas Nacionales",
+      "DOF 01/12/1992",
+      "DOF 11/12/2025"
+    ]
+  },
+  {
+    "num": "018",
+    "fields": [
+      "LEY de Ahorro y Crédito Popular",
+      "DOF 04/06/2001",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "019",
+    "fields": [
+      "LEY de Amnistía",
+      "DOF 22/04/2020",
+      "DOF 14/06/2024"
+    ]
+  },
+  {
+    "num": "020",
+    "fields": [
+      "LEY de Amnistía",
+      "DOF 22/01/1994",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "021",
+    "fields": [
+      "LEY de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos",
+      "DOF 02/04/2013",
+      "DOF 16/10/2025"
+    ]
+  },
+  {
+    "num": "022",
+    "fields": [
+      "LEY de Ascensos de la Armada de México",
+      "DOF 25/06/2004",
+      "DOF 17/12/2025"
+    ]
+  },
+  {
+    "num": "023",
+    "fields": [
+      "LEY de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional",
+      "(Antes \"Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos\")",
+      "DOF 30/10/2003",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "024",
+    "fields": [
+      "LEY de Asistencia Social",
+      "DOF 02/09/2004",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "025",
+    "fields": [
+      "LEY de Asociaciones Público Privadas",
+      "DOF 16/01/2012",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "026",
+    "fields": [
+      "LEY de Asociaciones Religiosas y Culto Público",
+      "DOF 15/07/1992",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "027",
+    "fields": [
+      "LEY de Aviación Civil",
+      "DOF 12/05/1995",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "028",
+    "fields": [
+      "LEY de Ayuda Alimentaria para los Trabajadores",
+      "DOF 17/01/2011",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "029",
+    "fields": [
+      "LEY de Biocombustibles",
+      "DOF 18/03/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "030",
+    "fields": [
+      "LEY de Bioseguridad de Organismos Genéticamente Modificados",
+      "DOF 18/03/2005",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "031",
+    "fields": [
+      "LEY de Cámaras Empresariales y sus Confederaciones",
+      "DOF 20/01/2005",
+      "DOF 12/04/2019"
+    ]
+  },
+  {
+    "num": "032",
+    "fields": [
+      "LEY de Caminos, Puentes y Autotransporte Federal",
+      "DOF 22/12/1993",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "033",
+    "fields": [
+      "LEY de Capitalización del Procampo",
+      "DOF 31/12/2001",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "034",
+    "fields": [
+      "LEY de Carrera Judicial del Poder Judicial de la Federación",
+      "DOF 02/01/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "035",
+    "fields": [
+      "LEY de Comercio Exterior",
+      "DOF 27/07/1993",
+      "DOF 01/05/2026"
+    ]
+  },
+  {
+    "num": "036",
+    "fields": [
+      "LEY de Concursos Mercantiles",
+      "DOF 12/05/2000",
+      "DOF 16/01/2026",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "037",
+    "fields": [
+      "LEY de Contribución de Mejoras por Obras Públicas Federales de Infraestructura Hidráulica",
+      "DOF 26/12/1990",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "038",
+    "fields": [
+      "LEY de Cooperación Internacional para el Desarrollo",
+      "DOF 06/04/2011",
+      "DOF 06/11/2020"
+    ]
+  },
+  {
+    "num": "039",
+    "fields": [
+      "LEY de Coordinación Fiscal",
+      "DOF 27/12/1978",
+      "DOF 03/01/2024"
+    ]
+  },
+  {
+    "num": "040",
+    "fields": [
+      "LEY de Desarrollo Rural Sustentable",
+      "DOF 07/12/2001",
+      "DOF 07/06/2024"
+    ]
+  },
+  {
+    "num": "041",
+    "fields": [
+      "LEY de Desarrollo Sustentable de la Cafeticultura",
+      "DOF 19/12/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "042",
+    "fields": [
+      "LEY de Desarrollo Sustentable de la Caña de Azúcar",
+      "DOF 22/08/2005",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "043",
+    "fields": [
+      "LEY de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional",
+      "(Antes \"Ley de Disciplina del Ejército y Fuerza Aérea Mexicanos\")",
+      "DOF 15/03/1926",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "044",
+    "fields": [
+      "LEY de Disciplina Financiera de las Entidades Federativas y los Municipios",
+      "DOF 27/04/2016",
+      "DOF 10/05/2022"
+    ]
+  },
+  {
+    "num": "045",
+    "fields": [
+      "LEY de Disciplina para el Personal de la Armada de México",
+      "DOF 13/12/2002",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "046",
+    "fields": [
+      "LEY de Economía Digital para Pagos Digitales y Electrónicos",
+      "DOF 04/11/2026",
+      "Nueva Ley",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "047",
+    "fields": [
+      "LEY de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional",
+      "(Antes \"Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos\")",
+      "DOF 23/12/2005",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "048",
+    "fields": [
+      "LEY de Educación Naval",
+      "DOF 12/03/2019",
+      "DOF 24/03/2023"
+    ]
+  },
+  {
+    "num": "049",
+    "fields": [
+      "LEY de Energía para el Campo",
+      "DOF 30/12/2002",
+      "DOF 28/12/2012"
+    ]
+  },
+  {
+    "num": "050",
+    "fields": [
+      "LEY de Expropiación",
+      "DOF 25/11/1936",
+      "DOF 27/01/2012"
+    ]
+  },
+  {
+    "num": "051",
+    "fields": [
+      "LEY de Extradición Internacional",
+      "DOF 29/12/1975",
+      "DOF 20/05/2021"
+    ]
+  },
+  {
+    "num": "052",
+    "fields": [
+      "LEY de Firma Electrónica Avanzada",
+      "DOF 11/01/2012",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "053",
+    "fields": [
+      "LEY de Fiscalización y Rendición de Cuentas de la Federación",
+      "DOF 18/07/2016",
+      "DOF 15/05/2026"
+    ]
+  },
+  {
+    "num": "054",
+    "fields": [
+      "LEY de Fomento a la Confianza Ciudadana",
+      "DOF 20/01/2020",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "055",
+    "fields": [
+      "LEY de Fomento a la Industria Vitivinícola",
+      "DOF 23/05/2018",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "056",
+    "fields": [
+      "LEY de Fomento para la Lectura y el Libro",
+      "DOF 24/07/2008",
+      "DOF 29/11/2023"
+    ]
+  },
+  {
+    "num": "057",
+    "fields": [
+      "LEY de Fondos de Aseguramiento Agropecuario y Rural",
+      "DOF 13/05/2005",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "058",
+    "fields": [
+      "LEY de Fondos de Inversión",
+      "(Antes \"Ley de Sociedades de Inversión\")",
+      "DOF 04/06/2001",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "059",
+    "fields": [
+      "LEY de Geotermia",
+      "DOF 18/03/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "060",
+    "fields": [
+      "LEY de Infraestructura de la Calidad",
+      "DOF 01/07/2020",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "061",
+    "fields": [
+      "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+      "DOF 13/11/2026",
+      "Nueva Ley en vigor el 01/01/2027",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "061A",
+    "fields": [
+      "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+      "DOF 07/11/2025",
+      "Ley abrogada el 01/01/2027",
+      "DOF 13/11/2026"
+    ]
+  },
+  {
+    "num": "062",
+    "fields": [
+      "LEY de Ingresos sobre Hidrocarburos",
+      "DOF 11/08/2014",
+      "DOF 28/12/2025"
+    ]
+  },
+  {
+    "num": "063",
+    "fields": [
+      "LEY de Instituciones de Crédito",
+      "DOF 18/07/1990",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "064",
+    "fields": [
+      "LEY de Instituciones de Seguros y de Fianzas",
+      "DOF 04/04/2013",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "065",
+    "fields": [
+      "LEY de Inversión Extranjera",
+      "DOF 27/12/1993",
+      "Nueva reforma",
+      "DOF 19/11/2026"
+    ]
+  },
+  {
+    "num": "066",
+    "fields": [
+      "LEY de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos",
+      "DOF 11/08/2014",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "067",
+    "fields": [
+      "LEY de la Casa de Moneda de México",
+      "DOF 20/01/1986",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "068",
+    "fields": [
+      "LEY de la Comisión Nacional Bancaria y de Valores",
+      "DOF 28/04/1995",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "069",
+    "fields": [
+      "LEY de la Comisión Nacional de Energía",
+      "DOF 18/03/2025",
+      "DOF 26/12/2025",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "070",
+    "fields": [
+      "LEY de la Comisión Nacional de los Derechos Humanos",
+      "DOF 29/06/1992",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "071",
+    "fields": [
+      "LEY de la Economía Social y Solidaria",
+      "(Antes \"Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía\")",
+      "DOF 23/05/2012",
+      "DOF 16/04/2025"
+    ]
+  },
+  {
+    "num": "072",
+    "fields": [
+      "LEY de la Empresa Pública del Estado, Comisión Federal de Electricidad",
+      "DOF 18/03/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "073",
+    "fields": [
+      "LEY de la Empresa Pública del Estado, Petróleos Mexicanos",
+      "DOF 18/03/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "074",
+    "fields": [
+      "LEY de la Fiscalía General de la República",
+      "DOF 20/05/2021",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "075",
+    "fields": [
+      "LEY de la Guardia Nacional",
+      "DOF 16/07/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "076",
+    "fields": [
+      "LEY de la Policía Federal",
+      "DOF 01/06/2009",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "077",
+    "fields": [
+      "LEY de los Derechos de las Personas Adultas Mayores",
+      "DOF 25/06/2002",
+      "DOF 14/06/2024"
+    ]
+  },
+  {
+    "num": "078",
+    "fields": [
+      "LEY de los Husos Horarios en los Estados Unidos Mexicanos",
+      "DOF 28/10/2022",
+      "DOF 29/11/2022"
+    ]
+  },
+  {
+    "num": "079",
+    "fields": [
+      "LEY de los Impuestos Generales de Importación y de Exportación",
+      "DOF 07/06/2022",
+      "Nueva modificación",
+      "DOF 13/10/2026"
+    ]
+  },
+  {
+    "num": "080",
+    "fields": [
+      "LEY de los Institutos Nacionales de Salud",
+      "DOF 26/05/2000",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "081",
+    "fields": [
+      "LEY de los Sistemas de Ahorro para el Retiro",
+      "DOF 23/05/1996",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "082",
+    "fields": [
+      "LEY de Migración",
+      "DOF 25/05/2011",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "083",
+    "fields": [
+      "LEY de Minería",
+      "(Antes \"Ley Minera\")",
+      "DOF 26/06/1992",
+      "DOF 08/05/2023"
+    ]
+  },
+  {
+    "num": "084",
+    "fields": [
+      "LEY de Nacionalidad",
+      "DOF 23/01/1998",
+      "DOF 23/04/2012"
+    ]
+  },
+  {
+    "num": "085",
+    "fields": [
+      "LEY de Navegación y Comercio Marítimos",
+      "DOF 01/06/2006",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "086",
+    "fields": [
+      "LEY de Obras Públicas y Servicios Relacionados con las Mismas",
+      "DOF 04/01/2000",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "087",
+    "fields": [
+      "LEY de Organizaciones Ganaderas",
+      "DOF 06/01/1999",
+      "DOF 09/04/2012"
+    ]
+  },
+  {
+    "num": "088",
+    "fields": [
+      "LEY de Planeación",
+      "DOF 05/01/1983",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "089",
+    "fields": [
+      "LEY de Planeación y Transición Energética",
+      "DOF 18/03/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "090",
+    "fields": [
+      "LEY de Premios, Estímulos y Recompensas Civiles",
+      "DOF 31/12/1975",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "091",
+    "fields": [
+      "LEY de Productos Orgánicos",
+      "DOF 07/02/2006",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "092",
+    "fields": [
+      "LEY de Protección al Ahorro Bancario",
+      "DOF 19/01/1999",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "093",
+    "fields": [
+      "LEY de Protección al Comercio y la Inversión de Normas Extranjeras que Contravengan el Derecho Internacional",
+      "DOF 23/10/1996",
+      "DOF 09/04/2012"
+    ]
+  },
+  {
+    "num": "094",
+    "fields": [
+      "LEY de Protección del Espacio Aéreo Mexicano",
+      "DOF 01/03/2023",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "095",
+    "fields": [
+      "LEY de Protección y Defensa al Usuario de Servicios Financieros",
+      "DOF 18/01/1999",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "096",
+    "fields": [
+      "LEY de Puertos",
+      "DOF 19/07/1993",
+      "DOF 07/12/2020"
+    ]
+  },
+  {
+    "num": "097",
+    "fields": [
+      "LEY de Recompensas de la Armada de México",
+      "DOF 14/01/1985",
+      "DOF 22/11/2021"
+    ]
+  },
+  {
+    "num": "098",
+    "fields": [
+      "LEY de Responsabilidad Civil por Daños Nucleares",
+      "DOF 31/12/1974",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "099",
+    "fields": [
+      "LEY de Seguridad Interior",
+      "DOF 21/12/2017",
+      "(Declaratoria de Invalidez de la Ley DOF 30/05/2019)",
+      "DOF 30/05/2019",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "100",
+    "fields": [
+      "LEY de Seguridad Nacional",
+      "DOF 31/01/2005",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "101",
+    "fields": [
+      "LEY de Sistemas de Pagos",
+      "DOF 12/12/2002",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "102",
+    "fields": [
+      "LEY de Sociedades de Responsabilidad Limitada de Interés Público",
+      "DOF 31/08/1934",
+      "DOF 09/04/2012"
+    ]
+  },
+  {
+    "num": "103",
+    "fields": [
+      "LEY de Sociedades de Solidaridad Social",
+      "DOF 27/05/1976",
+      "DOF 24/04/2018"
+    ]
+  },
+  {
+    "num": "104",
+    "fields": [
+      "LEY de Tesorería de la Federación",
+      "DOF 30/12/2015",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "105",
+    "fields": [
+      "LEY de Transparencia y de Fomento a la Competencia en el Crédito Garantizado",
+      "DOF 30/12/2002",
+      "DOF 10/01/2014"
+    ]
+  },
+  {
+    "num": "106",
+    "fields": [
+      "LEY de Uniones de Crédito",
+      "DOF 20/08/2008",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "107",
+    "fields": [
+      "LEY de Vertimientos en las Zonas Marinas Mexicanas",
+      "DOF 17/01/2014",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "108",
+    "fields": [
+      "LEY de Vías Generales de Comunicación",
+      "DOF 19/02/1940",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "109",
+    "fields": [
+      "LEY de Vivienda",
+      "DOF 27/06/2006",
+      "DOF 29/04/2026"
+    ]
+  },
+  {
+    "num": "110",
+    "fields": [
+      "LEY del Banco de México",
+      "DOF 23/12/1993",
+      "DOF 10/01/2014"
+    ]
+  },
+  {
+    "num": "111",
+    "fields": [
+      "LEY del Diario Oficial de la Federación y Gacetas Gubernamentales",
+      "DOF 24/12/1986",
+      "DOF 10/06/2019"
+    ]
+  },
+  {
+    "num": "112",
+    "fields": [
+      "LEY del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo",
+      "DOF 11/08/2014",
+      "DOF 18/03/2025"
+    ]
+  },
+  {
+    "num": "113",
+    "fields": [
+      "LEY del Impuesto al Valor Agregado",
+      "DOF 29/12/1978",
+      "DOF 12/11/2021"
+    ]
+  },
+  {
+    "num": "114",
+    "fields": [
+      "LEY del Impuesto Especial sobre Producción y Servicios",
+      "DOF 30/12/1980",
+      "DOF 22/12/2025"
+    ]
+  },
+  {
+    "num": "115",
+    "fields": [
+      "LEY del Impuesto sobre la Renta",
+      "DOF 11/12/2013",
+      "Nueva reforma",
+      "DOF 13/11/2026"
+    ]
+  },
+  {
+    "num": "116",
+    "fields": [
+      "LEY del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas",
+      "DOF 09/07/2003",
+      "Notificación",
+      "15/01/2026",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "117",
+    "fields": [
+      "LEY del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado",
+      "DOF 31/03/2007",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "118",
+    "fields": [
+      "LEY del Instituto del Fondo Nacional de la Vivienda para los Trabajadores",
+      "DOF 24/04/1972",
+      "DOF 21/02/2025"
+    ]
+  },
+  {
+    "num": "119",
+    "fields": [
+      "LEY del Instituto del Fondo Nacional para el Consumo de los Trabajadores",
+      "DOF 24/04/2006",
+      "DOF 03/01/2024"
+    ]
+  },
+  {
+    "num": "120",
+    "fields": [
+      "LEY del Instituto Mexicano de la Juventud",
+      "DOF 06/01/1999",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "121",
+    "fields": [
+      "LEY del Instituto Nacional de los Pueblos Indígenas",
+      "DOF 04/12/2018",
+      "DOF 29/12/2023"
+    ]
+  },
+  {
+    "num": "122",
+    "fields": [
+      "LEY del Mercado de Valores",
+      "DOF 30/12/2005",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "123",
+    "fields": [
+      "LEY del Registro Público Vehicular",
+      "DOF 01/09/2004",
+      "DOF 20/05/2021"
+    ]
+  },
+  {
+    "num": "124",
+    "fields": [
+      "LEY del Sector Eléctrico",
+      "DOF 18/03/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "125",
+    "fields": [
+      "LEY del Sector Hidrocarburos",
+      "DOF 18/03/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "126",
+    "fields": [
+      "LEY del Seguro Social",
+      "DOF 21/12/1995",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "127",
+    "fields": [
+      "LEY del Servicio de Administración Tributaria",
+      "DOF 15/12/1995",
+      "DOF 04/12/2018"
+    ]
+  },
+  {
+    "num": "128",
+    "fields": [
+      "LEY del Servicio Exterior Mexicano",
+      "DOF 04/01/1994",
+      "DOF 19/04/2018"
+    ]
+  },
+  {
+    "num": "129",
+    "fields": [
+      "LEY del Servicio Militar",
+      "DOF 11/09/1940",
+      "DOF 18/05/2022"
+    ]
+  },
+  {
+    "num": "130",
+    "fields": [
+      "LEY del Servicio Postal Mexicano",
+      "DOF 24/12/1986",
+      "DOF 19/01/2023"
+    ]
+  },
+  {
+    "num": "131",
+    "fields": [
+      "LEY del Servicio Profesional de Carrera en la Administración Pública Federal",
+      "DOF 10/04/2003",
+      "DOF 09/01/2006"
+    ]
+  },
+  {
+    "num": "132",
+    "fields": [
+      "LEY del Sistema Nacional de Información Estadística y Geográfica",
+      "DOF 16/04/2008",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "133",
+    "fields": [
+      "LEY del Sistema Nacional de Investigación e Inteligencia en Materia de Seguridad Pública",
+      "DOF 16/07/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "134",
+    "fields": [
+      "LEY del Sistema Público de Radiodifusión del Estado Mexicano",
+      "DOF 14/07/2014",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "135",
+    "fields": [
+      "LEY en Materia de Telecomunicaciones y Radiodifusión",
+      "DOF 16/07/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "136",
+    "fields": [
+      "LEY Federal contra la Delincuencia Organizada",
+      "DOF 07/11/1996",
+      "DOF 28/11/2025"
+    ]
+  },
+  {
+    "num": "137",
+    "fields": [
+      "LEY Federal de Armas de Fuego y Explosivos",
+      "DOF 11/01/1972",
+      "DOF 29/05/2025"
+    ]
+  },
+  {
+    "num": "138",
+    "fields": [
+      "LEY Federal de Austeridad Republicana",
+      "DOF 19/11/2019",
+      "DOF 16/04/2025"
+    ]
+  },
+  {
+    "num": "139",
+    "fields": [
+      "LEY Federal de Cine y el Audiovisual",
+      "DOF 22/05/2026",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "140",
+    "fields": [
+      "LEY Federal de Competencia Económica",
+      "DOF 23/05/2014",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "141",
+    "fields": [
+      "LEY Federal de Consulta Popular",
+      "DOF 14/03/2014",
+      "DOF 19/05/2021"
+    ]
+  },
+  {
+    "num": "142",
+    "fields": [
+      "LEY Federal de Correduría Pública",
+      "DOF 29/12/1992",
+      "DOF 09/04/2012"
+    ]
+  },
+  {
+    "num": "143",
+    "fields": [
+      "LEY Federal de Declaración Especial de Ausencia para Personas Desaparecidas",
+      "DOF 22/06/2018",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "144",
+    "fields": [
+      "LEY Federal de Defensoría Pública",
+      "DOF 28/05/1998",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "145",
+    "fields": [
+      "LEY Federal de Derechos",
+      "DOF 31/12/1981",
+      "Nueva reforma",
+      "DOF 13/11/2026"
+    ]
+  },
+  {
+    "num": "146",
+    "fields": [
+      "LEY Federal de Deuda Pública",
+      "(Antes \"Ley General de Deuda Pública\")",
+      "DOF 31/12/1976",
+      "DOF 30/01/2018"
+    ]
+  },
+  {
+    "num": "147",
+    "fields": [
+      "LEY Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil",
+      "DOF 09/02/2004",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "148",
+    "fields": [
+      "LEY Federal de Juegos y Sorteos",
+      "DOF 31/12/1947",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "149",
+    "fields": [
+      "LEY Federal de las Entidades Paraestatales",
+      "DOF 14/05/1986",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "150",
+    "fields": [
+      "LEY Federal de los Derechos del Contribuyente",
+      "DOF 23/06/2005",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "151",
+    "fields": [
+      "LEY Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional",
+      "DOF 28/12/1963",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "152",
+    "fields": [
+      "LEY Federal de Presupuesto y Responsabilidad Hacendaria",
+      "DOF 30/03/2006",
+      "DOF 09/04/2026"
+    ]
+  },
+  {
+    "num": "153",
+    "fields": [
+      "LEY Federal de Procedimiento Administrativo",
+      "DOF 04/08/1994",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "154",
+    "fields": [
+      "LEY Federal de Procedimiento Contencioso Administrativo",
+      "DOF 01/12/2005",
+      "DOF 09/06/2026"
+    ]
+  },
+  {
+    "num": "155",
+    "fields": [
+      "LEY Federal de Producción, Certificación y Comercio de Semillas",
+      "DOF 15/06/2007",
+      "DOF 11/05/2018"
+    ]
+  },
+  {
+    "num": "156",
+    "fields": [
+      "LEY Federal de Protección a la Propiedad Industrial",
+      "DOF 01/07/2020",
+      "Nueva reforma",
+      "DOF 13/11/2026"
+    ]
+  },
+  {
+    "num": "157",
+    "fields": [
+      "LEY Federal de Protección al Consumidor",
+      "DOF 24/12/1992",
+      "DOF 23/12/2025"
+    ]
+  },
+  {
+    "num": "158",
+    "fields": [
+      "LEY Federal de Protección de Datos Personales en Posesión de los Particulares",
+      "DOF 20/03/2025",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "159",
+    "fields": [
+      "Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas",
+      "DOF 17/01/2022",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "160",
+    "fields": [
+      "LEY Federal de Remuneraciones de los Servidores Públicos",
+      "DOF 19/05/2021",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "161",
+    "fields": [
+      "LEY Federal de Responsabilidad Ambiental",
+      "DOF 07/06/2013",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "162",
+    "fields": [
+      "LEY Federal de Responsabilidad Patrimonial del Estado",
+      "DOF 31/12/2004",
+      "DOF 29/12/2023"
+    ]
+  },
+  {
+    "num": "163",
+    "fields": [
+      "LEY Federal de Responsabilidades de los Servidores Públicos",
+      "DOF 31/12/1982",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "164",
+    "fields": [
+      "LEY Federal de Revocación de Mandato",
+      "DOF 14/09/2021",
+      "DOF 26/09/2022",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "165",
+    "fields": [
+      "LEY Federal de Sanidad Animal",
+      "DOF 25/07/2007",
+      "DOF 21/05/2024"
+    ]
+  },
+  {
+    "num": "166",
+    "fields": [
+      "LEY Federal de Sanidad Vegetal",
+      "DOF 05/01/1994",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "167",
+    "fields": [
+      "LEY Federal de Seguridad Privada",
+      "DOF 06/07/2006",
+      "DOF 17/10/2011"
+    ]
+  },
+  {
+    "num": "168",
+    "fields": [
+      "LEY Federal de Variedades Vegetales",
+      "DOF 25/10/1996",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "169",
+    "fields": [
+      "LEY Federal de Zonas Económicas Especiales",
+      "DOF 01/06/2016",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "170",
+    "fields": [
+      "LEY Federal del Derecho de Autor",
+      "DOF 24/12/1996",
+      "DOF 14/05/2026"
+    ]
+  },
+  {
+    "num": "171",
+    "fields": [
+      "LEY Federal del Impuesto sobre Automóviles Nuevos",
+      "DOF 30/12/1996",
+      "DOF 28/12/2025"
+    ]
+  },
+  {
+    "num": "172",
+    "fields": [
+      "LEY Federal del Mar",
+      "DOF 08/01/1986",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "173",
+    "fields": [
+      "LEY Federal del Trabajo",
+      "DOF 01/04/1970",
+      "DOF 14/05/2026"
+    ]
+  },
+  {
+    "num": "174",
+    "fields": [
+      "LEY Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos",
+      "DOF 26/12/1997",
+      "DOF 03/05/2023"
+    ]
+  },
+  {
+    "num": "175",
+    "fields": [
+      "LEY Federal para el Control de Sustancias Químicas Susceptibles de Desvío para la Fabricación de Armas Químicas",
+      "DOF 09/06/2009",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "176",
+    "fields": [
+      "LEY Federal para el Fomento de la Microindustria y la Actividad Artesanal",
+      "DOF 26/01/1988",
+      "DOF 27/03/2023"
+    ]
+  },
+  {
+    "num": "177",
+    "fields": [
+      "LEY Federal para el Fomento y Protección del Maíz Nativo",
+      "DOF 13/04/2020",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "178",
+    "fields": [
+      "LEY Federal para la Administración y Enajenación de Bienes del Sector Público",
+      "DOF 19/12/2002",
+      "DOF 30/04/2024"
+    ]
+  },
+  {
+    "num": "179",
+    "fields": [
+      "LEY Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita",
+      "DOF 17/10/2012",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "180",
+    "fields": [
+      "LEY Federal para la Protección a Personas que Intervienen en el Procedimiento Penal",
+      "DOF 08/06/2012",
+      "DOF 20/05/2021"
+    ]
+  },
+  {
+    "num": "181",
+    "fields": [
+      "LEY Federal para Prevenir y Eliminar la Discriminación",
+      "DOF 11/06/2003",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "182",
+    "fields": [
+      "LEY Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos",
+      "DOF 12/01/2016",
+      "DOF 12/11/2021"
+    ]
+  },
+  {
+    "num": "183",
+    "fields": [
+      "LEY Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos",
+      "DOF 06/05/1972",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "184",
+    "fields": [
+      "LEY General de Acceso de las Mujeres a una Vida Libre de Violencias",
+      "(Antes \"Ley General de Acceso de las Mujeres a una Vida Libre de Violencia\")",
+      "DOF 01/02/2007",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "185",
+    "fields": [
+      "LEY General de Aguas",
+      "DOF 11/12/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "186",
+    "fields": [
+      "LEY General de Archivos",
+      "DOF 15/06/2018",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "187",
+    "fields": [
+      "LEY General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano",
+      "DOF 28/11/2016",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "188",
+    "fields": [
+      "LEY General de Bibliotecas",
+      "DOF 01/06/2021",
+      "DOF 29/11/2023"
+    ]
+  },
+  {
+    "num": "189",
+    "fields": [
+      "LEY General de Bienes Nacionales",
+      "DOF 20/05/2004",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "190",
+    "fields": [
+      "LEY General de Cambio Climático",
+      "DOF 06/06/2012",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "191",
+    "fields": [
+      "LEY General de Comunicación Social",
+      "DOF 11/05/2018",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "192",
+    "fields": [
+      "LEY General de Contabilidad Gubernamental",
+      "DOF 31/12/2008",
+      "DOF 14/05/2026"
+    ]
+  },
+  {
+    "num": "193",
+    "fields": [
+      "LEY General de Cultura Física y Deporte",
+      "DOF 07/06/2013",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "194",
+    "fields": [
+      "LEY General de Cultura y Derechos Culturales",
+      "DOF 19/06/2017",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "195",
+    "fields": [
+      "LEY General de Derechos Lingüísticos de los Pueblos Indígenas",
+      "DOF 13/03/2003",
+      "DOF 18/10/2023"
+    ]
+  },
+  {
+    "num": "196",
+    "fields": [
+      "LEY General de Desarrollo Forestal Sustentable",
+      "DOF 05/06/2018",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "197",
+    "fields": [
+      "LEY General de Desarrollo Social",
+      "DOF 20/01/2004",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "198",
+    "fields": [
+      "LEY General de Economía Circular",
+      "DOF 19/01/2026",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "199",
+    "fields": [
+      "LEY General de Educación",
+      "DOF 30/09/2019",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "200",
+    "fields": [
+      "LEY General de Educación Superior",
+      "DOF 20/04/2021",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "201",
+    "fields": [
+      "LEY General de Instituciones y Procedimientos Electorales",
+      "DOF 23/05/2014",
+      "DOF 02/06/2026"
+    ]
+  },
+  {
+    "num": "202",
+    "fields": [
+      "LEY General de la Alimentación Adecuada y Sostenible",
+      "DOF 17/04/2024",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "203",
+    "fields": [
+      "LEY General de los Derechos de Niñas, Niños y Adolescentes",
+      "DOF 04/12/2014",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "204",
+    "fields": [
+      "LEY General de los Medios de Impugnación en Materia Electoral",
+      "DOF 02/03/2023",
+      "(Declaratoria de Invalidez de la Ley DOF 24/11/2023)",
+      "DOF 24/11/2023",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "205",
+    "fields": [
+      "LEY General de Mecanismos Alternativos de Solución de Controversias",
+      "DOF 26/01/2024",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "206",
+    "fields": [
+      "LEY General de Movilidad y Seguridad Vial",
+      "DOF 17/05/2022",
+      "DOF 29/12/2023"
+    ]
+  },
+  {
+    "num": "207",
+    "fields": [
+      "LEY General de Organizaciones y Actividades Auxiliares del Crédito",
+      "DOF 14/01/1985",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "208",
+    "fields": [
+      "LEY General de Partidos Políticos",
+      "DOF 23/05/2014",
+      "DOF 24/11/2023",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "209",
+    "fields": [
+      "LEY General de Pesca y Acuacultura Sustentables",
+      "DOF 24/07/2007",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "210",
+    "fields": [
+      "LEY General de Población",
+      "DOF 07/01/1974",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "211",
+    "fields": [
+      "LEY General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil",
+      "DOF 24/10/2011",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "212",
+    "fields": [
+      "LEY General de Protección Civil",
+      "DOF 06/06/2012",
+      "DOF 21/12/2023"
+    ]
+  },
+  {
+    "num": "213",
+    "fields": [
+      "LEY General de Protección de Datos Personales en Posesión de Sujetos Obligados",
+      "DOF 20/03/2025",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "214",
+    "fields": [
+      "LEY General de Responsabilidades Administrativas",
+      "DOF 18/07/2016",
+      "DOF 15/12/2025"
+    ]
+  },
+  {
+    "num": "215",
+    "fields": [
+      "LEY General de Salud",
+      "DOF 07/02/1984",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "216",
+    "fields": [
+      "LEY General de Sociedades Cooperativas",
+      "DOF 03/08/1994",
+      "DOF 16/04/2025"
+    ]
+  },
+  {
+    "num": "217",
+    "fields": [
+      "LEY General de Sociedades Mercantiles",
+      "DOF 04/08/1934",
+      "DOF 26/12/2025"
+    ]
+  },
+  {
+    "num": "218",
+    "fields": [
+      "LEY General de Títulos y Operaciones de Crédito",
+      "DOF 27/08/1932",
+      "DOF 26/03/2024"
+    ]
+  },
+  {
+    "num": "219",
+    "fields": [
+      "LEY General de Transparencia y Acceso a la Información Pública",
+      "DOF 20/03/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "220",
+    "fields": [
+      "LEY General de Turismo",
+      "DOF 17/06/2009",
+      "Nueva reforma",
+      "DOF 13/11/2026"
+    ]
+  },
+  {
+    "num": "221",
+    "fields": [
+      "LEY General de Víctimas",
+      "DOF 09/01/2013",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "222",
+    "fields": [
+      "LEY General de Vida Silvestre",
+      "DOF 03/07/2000",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "223",
+    "fields": [
+      "LEY General del Equilibrio Ecológico y la Protección al Ambiente",
+      "DOF 28/01/1988",
+      "DOF 19/01/2026"
+    ]
+  },
+  {
+    "num": "224",
+    "fields": [
+      "LEY General del Sistema de Medios de Impugnación en Materia Electoral",
+      "DOF 22/11/1996",
+      "(\"Recupera vigencia\" por Declaratoria de Invalidez DOF 24/11/2023)",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "225",
+    "fields": [
+      "LEY General del Sistema Nacional Anticorrupción",
+      "DOF 18/07/2016",
+      "DOF 20/05/2021"
+    ]
+  },
+  {
+    "num": "226",
+    "fields": [
+      "LEY General del Sistema Nacional de Seguridad Pública",
+      "DOF 16/07/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "227",
+    "fields": [
+      "LEY General del Sistema para la Carrera de las Maestras y los Maestros",
+      "DOF 30/09/2019",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "228",
+    "fields": [
+      "LEY General en Materia de Delitos Electorales",
+      "DOF 23/05/2014",
+      "DOF 20/05/2021"
+    ]
+  },
+  {
+    "num": "229",
+    "fields": [
+      "LEY General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas",
+      "DOF 17/11/2017",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "230",
+    "fields": [
+      "LEY General en materia de Humanidades, Ciencias, Tecnologías e Innovación",
+      "DOF 08/05/2023",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "231",
+    "fields": [
+      "LEY General para el Control del Tabaco",
+      "DOF 30/05/2008",
+      "DOF 17/02/2022"
+    ]
+  },
+  {
+    "num": "232",
+    "fields": [
+      "LEY General para el Fortalecimiento y Armonización Catastral y Registral",
+      "DOF 23/10/2026",
+      "Nueva Ley",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "233",
+    "fields": [
+      "LEY General para la Atención y Protección a Personas con la Condición del Espectro Autista",
+      "DOF 30/04/2015",
+      "DOF 27/05/2016"
+    ]
+  },
+  {
+    "num": "234",
+    "fields": [
+      "LEY General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia",
+      "DOF 07/01/2021",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "235",
+    "fields": [
+      "LEY General para la Igualdad Sustantiva entre Mujeres y Hombres",
+      "(Antes \"Ley General para la Igualdad entre Mujeres y Hombres\")",
+      "DOF 02/08/2006",
+      "DOF 15/01/2026"
+    ]
+  },
+  {
+    "num": "236",
+    "fields": [
+      "LEY General para la Inclusión de las Personas con Discapacidad",
+      "DOF 30/05/2011",
+      "DOF 14/06/2024"
+    ]
+  },
+  {
+    "num": "237",
+    "fields": [
+      "LEY General para la Prevención Social de la Violencia y la Delincuencia",
+      "DOF 24/01/2012",
+      "DOF 04/05/2021"
+    ]
+  },
+  {
+    "num": "238",
+    "fields": [
+      "LEY General para la Prevención y Gestión Integral de los Residuos",
+      "DOF 08/10/2003",
+      "DOF 19/01/2026"
+    ]
+  },
+  {
+    "num": "239",
+    "fields": [
+      "LEY General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes",
+      "DOF 26/06/2017",
+      "DOF 28/04/2022"
+    ]
+  },
+  {
+    "num": "240",
+    "fields": [
+      "Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos",
+      "DOF 28/11/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "241",
+    "fields": [
+      "LEY General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos",
+      "DOF 14/06/2012",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "242",
+    "fields": [
+      "LEY General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos",
+      "DOF 30/11/2010",
+      "DOF 20/05/2021"
+    ]
+  },
+  {
+    "num": "243",
+    "fields": [
+      "LEY Monetaria de los Estados Unidos Mexicanos",
+      "DOF 27/07/1931",
+      "DOF 19/01/2026"
+    ]
+  },
+  {
+    "num": "244",
+    "fields": [
+      "LEY Nacional de Ejecución Penal",
+      "DOF 16/06/2016",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "245",
+    "fields": [
+      "LEY Nacional de Extinción de Dominio",
+      "DOF 09/08/2019",
+      "DOF 28/11/2025"
+    ]
+  },
+  {
+    "num": "246",
+    "fields": [
+      "LEY Nacional de Mecanismos Alternativos de Solución de Controversias en Materia Penal",
+      "DOF 29/12/2014",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "247",
+    "fields": [
+      "LEY Nacional del Registro de Detenciones",
+      "DOF 27/05/2019",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "248",
+    "fields": [
+      "LEY Nacional del Sistema Integral de Justicia Penal para Adolescentes",
+      "DOF 16/06/2016",
+      "DOF 20/12/2022"
+    ]
+  },
+  {
+    "num": "249",
+    "fields": [
+      "LEY Nacional para Eliminar Trámites Burocráticos",
+      "DOF 16/07/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "250",
+    "fields": [
+      "LEY Nacional sobre el Uso de la Fuerza",
+      "DOF 27/05/2019",
+      "DOF 24/01/2024"
+    ]
+  },
+  {
+    "num": "251",
+    "fields": [
+      "LEY Orgánica de la Administración Pública Federal",
+      "DOF 29/12/1976",
+      "DOF 07/05/2026"
+    ]
+  },
+  {
+    "num": "252",
+    "fields": [
+      "LEY Orgánica de la Armada de México",
+      "DOF 07/11/2025",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "253",
+    "fields": [
+      "LEY Orgánica de la Procuraduría de la Defensa del Contribuyente",
+      "DOF 04/09/2006",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "254",
+    "fields": [
+      "LEY Orgánica de la Procuraduría General de Justicia del Distrito Federal",
+      "DOF 20/06/2011",
+      "DOF 24/02/2012"
+    ]
+  },
+  {
+    "num": "255",
+    "fields": [
+      "LEY Orgánica de la Universidad Autónoma Agraria Antonio Narro",
+      "DOF 26/04/2006",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "256",
+    "fields": [
+      "LEY Orgánica de la Universidad Autónoma Metropolitana",
+      "DOF 17/12/1973",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "257",
+    "fields": [
+      "LEY Orgánica de la Universidad Nacional Autónoma de México",
+      "DOF 06/01/1945",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "258",
+    "fields": [
+      "LEY Orgánica de los Tribunales Agrarios",
+      "DOF 26/02/1992",
+      "DOF 23/01/1998"
+    ]
+  },
+  {
+    "num": "259",
+    "fields": [
+      "LEY Orgánica de Nacional Financiera",
+      "DOF 26/12/1986",
+      "DOF 10/01/2014"
+    ]
+  },
+  {
+    "num": "260",
+    "fields": [
+      "LEY Orgánica de Sociedad Hipotecaria Federal",
+      "DOF 11/10/2001",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "261",
+    "fields": [
+      "LEY Orgánica del Banco del Bienestar",
+      "(Antes \"Ley Orgánica del Banco del Ahorro Nacional y Servicios Financieros\")",
+      "DOF 01/06/2001",
+      "DOF 19/07/2019"
+    ]
+  },
+  {
+    "num": "262",
+    "fields": [
+      "LEY Orgánica del Banco Nacional de Comercio Exterior",
+      "DOF 20/01/1986",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "263",
+    "fields": [
+      "LEY Orgánica del Banco Nacional de Obras y Servicios Públicos",
+      "DOF 20/01/1986",
+      "DOF 01/04/2024"
+    ]
+  },
+  {
+    "num": "264",
+    "fields": [
+      "LEY Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada",
+      "DOF 13/01/1986",
+      "DOF 10/01/2014"
+    ]
+  },
+  {
+    "num": "265",
+    "fields": [
+      "LEY Orgánica del Centro Federal de Conciliación y Registro Laboral",
+      "DOF 06/01/2020",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "266",
+    "fields": [
+      "LEY Orgánica del Congreso General de los Estados Unidos Mexicanos",
+      "DOF 03/09/1999",
+      "DOF 07/07/2025"
+    ]
+  },
+  {
+    "num": "267",
+    "fields": [
+      "LEY Orgánica del Ejército y Fuerza Aérea Mexicanos",
+      "DOF 26/12/1986",
+      "DOF 16/07/2025"
+    ]
+  },
+  {
+    "num": "268",
+    "fields": [
+      "LEY Orgánica del Instituto Nacional de Antropología e Historia",
+      "DOF 03/02/1939",
+      "DOF 17/12/2015"
+    ]
+  },
+  {
+    "num": "269",
+    "fields": [
+      "LEY Orgánica del Instituto Politécnico Nacional",
+      "DOF 29/12/1981",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "270",
+    "fields": [
+      "LEY Orgánica del Poder Judicial de la Federación",
+      "DOF 20/12/2024",
+      "DOF 28/11/2025"
+    ]
+  },
+  {
+    "num": "271",
+    "fields": [
+      "LEY Orgánica del Seminario de Cultura Mexicana",
+      "DOF 31/12/1949",
+      "DOF 11/05/2022"
+    ]
+  },
+  {
+    "num": "272",
+    "fields": [
+      "LEY Orgánica del Tribunal Federal de Justicia Administrativa",
+      "DOF 18/07/2016",
+      "DOF 16/10/2025"
+    ]
+  },
+  {
+    "num": "273",
+    "fields": [
+      "LEY para Conservar la Neutralidad del País",
+      "DOF 10/11/1939",
+      "DOF 21/06/2018"
+    ]
+  },
+  {
+    "num": "274",
+    "fields": [
+      "LEY para Determinar el Valor de la Unidad de Medida y Actualización",
+      "DOF 30/12/2016",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "275",
+    "fields": [
+      "LEY para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa",
+      "DOF 30/12/2002",
+      "DOF 20/10/2023"
+    ]
+  },
+  {
+    "num": "276",
+    "fields": [
+      "LEY para el Diálogo, la Conciliación y la Paz Digna en Chiapas",
+      "DOF 11/03/1995",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "277",
+    "fields": [
+      "LEY para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar",
+      "DOF 09/04/2026",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "278",
+    "fields": [
+      "LEY para el uso y protección de la denominación y del emblema de la Cruz Roja",
+      "DOF 23/03/2007",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "279",
+    "fields": [
+      "LEY para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional",
+      "DOF 06/05/2015",
+      "DOF 17/04/2024"
+    ]
+  },
+  {
+    "num": "280",
+    "fields": [
+      "LEY para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México",
+      "DOF 14/06/2004",
+      "DOF 12/06/2009"
+    ]
+  },
+  {
+    "num": "281",
+    "fields": [
+      "LEY para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos",
+      "DOF 09/02/2006",
+      "DOF 03/05/2024"
+    ]
+  },
+  {
+    "num": "282",
+    "fields": [
+      "LEY para la Protección de Personas Defensoras de Derechos Humanos y Periodistas",
+      "DOF 25/06/2012",
+      "DOF 28/04/2022"
+    ]
+  },
+  {
+    "num": "283",
+    "fields": [
+      "LEY para la Transparencia, Prevención y Combate de Prácticas Indebidas en Materia de Contratación de Publicidad",
+      "DOF 03/06/2021",
+      "(Declaratoria de Invalidez de la Ley DOF 22/12/2023)",
+      "DOF 22/12/2023",
+      "Sentencia SCJN"
+    ]
+  },
+  {
+    "num": "284",
+    "fields": [
+      "LEY para la Transparencia y Ordenamiento de los Servicios Financieros",
+      "DOF 15/06/2007",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "285",
+    "fields": [
+      "LEY para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo",
+      "DOF 13/08/2009",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "286",
+    "fields": [
+      "LEY para Regular las Agrupaciones Financieras",
+      "DOF 10/01/2014",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "287",
+    "fields": [
+      "LEY para Regular las Instituciones de Tecnología Financiera",
+      "DOF 09/03/2018",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "288",
+    "fields": [
+      "LEY para Regular las Sociedades de Información Crediticia",
+      "DOF 15/01/2002",
+      "DOF 24/01/2024"
+    ]
+  },
+  {
+    "num": "289",
+    "fields": [
+      "LEY que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su Ejecución",
+      "DOF 05/01/1982",
+      "DOF 29/12/2014"
+    ]
+  },
+  {
+    "num": "290",
+    "fields": [
+      "LEY que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura",
+      "DOF 31/12/1954",
+      "DOF 09/04/2012"
+    ]
+  },
+  {
+    "num": "291",
+    "fields": [
+      "LEY que crea el Instituto Nacional de Bellas Artes y Literatura",
+      "DOF 31/12/1946",
+      "DOF 17/12/2015"
+    ]
+  },
+  {
+    "num": "292",
+    "fields": [
+      "LEY que crea la Agencia Espacial Mexicana",
+      "DOF 30/07/2010",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "293",
+    "fields": [
+      "LEY que crea la Universidad Autónoma Chapingo",
+      "DOF 30/12/1974",
+      "DOF 30/12/1977"
+    ]
+  },
+  {
+    "num": "294",
+    "fields": [
+      "LEY que Crea la Universidad del Ejército y Fuerza Aérea",
+      "DOF 29/12/1975",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "295",
+    "fields": [
+      "LEY que Declara Reservas Mineras Nacionales los Yacimientos de Uranio, Torio y las demás Substancias de las cuales se Obtengan Isótopos Hendibles que puedan Producir Energía Nuclear",
+      "DOF 26/01/1950",
+      "DOF 12/01/1972"
+    ]
+  },
+  {
+    "num": "296",
+    "fields": [
+      "LEY que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento",
+      "DOF 31/12/1960",
+      "DOF 06/06/2025"
+    ]
+  },
+  {
+    "num": "297",
+    "fields": [
+      "LEY que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo",
+      "DOF 19/12/1959",
+      "DOF 29/12/2014"
+    ]
+  },
+  {
+    "num": "298",
+    "fields": [
+      "LEY Reglamentaria de la Fracción V del Artículo 76 de la Constitución General de la República",
+      "DOF 29/12/1978",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "299",
+    "fields": [
+      "LEY Reglamentaria de la fracción VI del artículo 76 de la Constitución Política de los Estados Unidos Mexicanos",
+      "DOF 31/08/2007",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "300",
+    "fields": [
+      "LEY Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos",
+      "DOF 30/12/1983",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "301",
+    "fields": [
+      "LEY Reglamentaria de la Fracción XVIII del Artículo 73 Constitucional, en lo que se Refiere a la Facultad del Congreso para Dictar Reglas para Determinar el Valor Relativo de la Moneda Extranjera",
+      "DOF 27/12/1982",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "302",
+    "fields": [
+      "LEY Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos",
+      "DOF 11/05/1995",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "303",
+    "fields": [
+      "LEY Reglamentaria del Artículo 27 Constitucional en Materia Nuclear",
+      "DOF 04/02/1985",
+      "DOF 09/04/2012"
+    ]
+  },
+  {
+    "num": "304",
+    "fields": [
+      "LEY Reglamentaria del Artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de Mejora Continua de la Educación",
+      "DOF 30/09/2019",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "305",
+    "fields": [
+      "LEY Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en la Ciudad de México",
+      "(Antes \"Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en el Distrito Federal\")",
+      "DOF 26/05/1945",
+      "DOF 19/01/2018"
+    ]
+  },
+  {
+    "num": "306",
+    "fields": [
+      "LEY Reglamentaria del artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica",
+      "DOF 04/11/2015",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "307",
+    "fields": [
+      "LEY Reglamentaria del Servicio Ferroviario",
+      "DOF 12/05/1995",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "308",
+    "fields": [
+      "LEY sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociaciones Agrícolas",
+      "DOF 27/08/1932",
+      "DOF 09/04/2012"
+    ]
+  },
+  {
+    "num": "309",
+    "fields": [
+      "LEY Sobre el Contrato de Seguro",
+      "DOF 31/08/1935",
+      "DOF 04/04/2013"
+    ]
+  },
+  {
+    "num": "310",
+    "fields": [
+      "LEY sobre el Escudo, la Bandera y el Himno Nacionales",
+      "DOF 08/02/1984",
+      "DOF 21/07/2025"
+    ]
+  },
+  {
+    "num": "311",
+    "fields": [
+      "LEY Sobre la Aprobación de Tratados Internacionales en Materia Económica",
+      "DOF 02/09/2004",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "312",
+    "fields": [
+      "LEY sobre la Celebración de Tratados",
+      "DOF 02/01/1992",
+      "DOF 14/11/2025"
+    ]
+  },
+  {
+    "num": "313",
+    "fields": [
+      "LEY sobre Refugiados, Protección Complementaria y Asilo Político",
+      "(Antes \"Ley sobre Refugiados y Protección Complementaria\")",
+      "DOF 27/01/2011",
+      "DOF 18/02/2022"
+    ]
+  },
+  {
+    "num": "314",
+    "fields": [
+      "ORDENANZA General de la Armada",
+      "DOF 01 al 08/01/1912",
+      "DOF 19/10/2000"
+    ]
+  },
+  {
+    "num": "315",
+    "fields": [
+      "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2027",
+      "DOF 27/11/2026",
+      "Nuevo Presupuesto en vigor el 01/01/2027",
+      "Sin reforma"
+    ]
+  },
+  {
+    "num": "315A",
+    "fields": [
+      "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026",
+      "DOF 21/11/2025",
+      "Presupuesto abrogado el 01/01/2027",
+      "DOF 27/11/2026"
+    ]
+  },
+  {
+    "num": "316",
+    "fields": [
+      "REGLAMENTO de la Cámara de Diputados",
+      "DOF 24/12/2010",
+      "DOF 07/05/2025"
+    ]
+  },
+  {
+    "num": "317",
+    "fields": [
+      "REGLAMENTO del Senado de la República",
+      "DOF 04/06/2010",
+      "DOF 06/12/2024"
+    ]
+  },
+  {
+    "num": "318",
+    "fields": [
+      "REGLAMENTO para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos",
+      "DOF 20/03/1934",
+      "DOF 24/12/2010"
+    ]
+  },
+  {
+    "num": "A",
+    "fields": [
+      "LEY Federal de Cinematografía",
+      "DOF 29/12/1992",
+      "Ley Abrogada",
+      "DOF 22/05/2026"
+    ]
+  },
+  {
+    "num": "A",
+    "fields": [
+      "LEY sobre Elaboración y Venta de Café Tostado",
+      "DOF 25/05/1972",
+      "Ley Abrogada",
+      "DOF 19/12/2025"
+    ]
+  }
+]
