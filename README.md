@@ -13,6 +13,18 @@ Cada archivo conserva el título oficial y una identidad estable. Las dos leyes 
 
 El catálogo reúne 314 instrumentos seleccionados, uno en transición gradual, cinco históricos y dos publicados para el ejercicio 2027. La fecha del último acto y la fecha de efectos se registran por separado. La Ley de Ingresos y el Presupuesto de Egresos de 2026 permanecen en la selección principal. El PDF de la Ley Federal de Cinematografía conserva una leyenda antigua de vigencia y su ficha del catálogo registra la abrogación.
 
+## Atlas, metodología e interpretación
+
+- [Abrir la red federal y las doce redes sectoriales](https://adelasantos12.github.io/legaldata-mx/) · [Explorar actores y responsabilidades](https://adelasantos12.github.io/legaldata-mx/actores/)
+- [Leer qué significan los resultados para la gobernanza y los derechos](mediciones/2026-12-15/atlas/interpretacion/README.md) · [Lectura en la web y matriz interactiva](https://adelasantos12.github.io/legaldata-mx/interpretacion/)
+- [Método, fórmula de ponderación y reproducción](mediciones/2026-12-15/atlas/interpretacion/METODOLOGIA.md) · [Algoritmo verbal en Python](mediciones/2026-12-15/atlas/actores/algoritmo_verbos.py) · [Extractor de remisiones](codigo/medir.py)
+- [Resultados del contraste con grados fijos](mediciones/2026-12-15/atlas/interpretacion/resultados/resumen_contraste.json) · [Informe ilustrado](mediciones/2026-12-15/atlas/interpretacion/NormTrace_interpretacion_red_federal_2026-12-15.pdf)
+- [Descargar el atlas portátil con 322 Markdown y seis grafos para Gephi](https://github.com/Adelasantos12/legaldata-mx/archive/refs/heads/atlas-portatil-2026-12-15.zip)
+
+De 5,626 vínculos artículo–ordenamiento, 3,236 cruzan materias. En el piloto de discapacidad, 27 actores o categorías participan en 28 actuaciones codificadas. La lectura teórica sigue una remisión hasta su función jurídica y una atribución hasta su sujeto, modalidad y ámbito de competencia.
+
+El archivo portátil se descarga como un ZIP generado por GitHub a partir de la rama del corte. Incluye los dos visores, la lectura teórica, 322 Markdown, seis grafos GEXF y la réplica de la medición. Tras descomprimirlo, se abre `red_federal.html`.
+
 ## Medición de las remisiones
 
 [Abrir el atlas interactivo en GitHub Pages](https://adelasantos12.github.io/legaldata-mx/) · [Ver el atlas en PDF](https://adelasantos12.github.io/legaldata-mx/atlas_remisiones_2026-12-15.pdf)
@@ -22,4 +34,5 @@ La red principal contiene 5,626 vínculos artículo–ordenamiento. En las siete
 Proyecto de Adela Santos. Fuente documental primaria, [Cámara de Diputados del H. Congreso de la Unión](https://www.diputados.gob.mx/LeyesBiblio/index.htm).
 
 [Mapa interactivo de remisiones por sector, evidencia por artículo y medición de discapacidad](mediciones/2026-12-15/atlas/README.md).
+
 

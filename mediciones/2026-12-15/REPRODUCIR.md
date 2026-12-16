@@ -53,4 +53,11 @@ Rscript codigo/cohesion.R
 
 Un artículo puede citar al mismo ordenamiento con y sin número de artículo de destino. Por eso los conteos de incidencias con y sin localizador pueden solaparse. En la suma de la red principal, cada combinación de artículo y norma de destino cuenta sólo una vez.
 
+## Interpretación y control de recurrencia
 
+[Metodología integrada](atlas/interpretacion/METODOLOGIA.md) · [Dos grados fijos y 1,000 simulaciones](atlas/interpretacion/contraste_ciclos.py) · [Índice de responsabilidad formal y ocho escenarios](atlas/actores/README.md). La lectura del corte, la matriz por materia y sus paquetes de réplica se encuentran en [Interpretación](atlas/interpretacion/README.md).
+
+
+El [contraste de junio y diciembre](cdpd_comparacion_junio_diciembre.csv) presenta por separado las 42 direcciones posibles de la cohorte. Para repetirlo se necesita el directorio con los siete Markdown de junio que coincidan con las [huellas archivadas](cdpd_fuentes_junio.csv), y la extracción de diciembre en resultados/diciembre. Desde la raíz se ejecuta `python3 codigo/comparar_cdpd.py /ruta/a/los/siete/markdown/de/junio`. [Código de la comparación](../../codigo/comparar_cdpd.py).
+
+Para volver a generar las páginas web de la lectura y la metodología, se usa la CLI de marked 17.0.5 en PATH y `python3 mediciones/2026-12-15/atlas/interpretacion/construir_paginas.py`. La consulta del sitio y los cálculos científicos no requieren marked.
