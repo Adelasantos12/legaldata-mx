@@ -1,0 +1,493 @@
+{
+  "corte": "2026-12-15",
+  "roles": {
+    "T": "Sujeto de la atribución",
+    "C": "Contraparte de coordinación o elaboración",
+    "E": "Ejecución por conducto de",
+    "P": "Contraparte potencial de convenio"
+  },
+  "actores": {
+    "salud": [
+      "Secretaría de Salud",
+      "Dependencia federal"
+    ],
+    "sep": [
+      "Secretaría de Educación Pública",
+      "Dependencia federal"
+    ],
+    "conadis": [
+      "Consejo Nacional para el Desarrollo y la Inclusión de las Personas con Discapacidad",
+      "Organismo federal"
+    ],
+    "ent": [
+      "Gobiernos de las entidades federativas",
+      "Orden de gobierno"
+    ],
+    "mun": [
+      "Gobiernos municipales",
+      "Orden de gobierno"
+    ],
+    "priv": [
+      "Sector privado (convenios de asistencia social)",
+      "Categoría colectiva"
+    ],
+    "social": [
+      "Sector social (convenios de asistencia social)",
+      "Categoría colectiva"
+    ],
+    "sector_salud": [
+      "Sector Salud",
+      "Categoría colectiva"
+    ],
+    "trabajo": [
+      "Secretaría del Trabajo y Previsión Social",
+      "Dependencia federal"
+    ],
+    "vivienda": [
+      "Instituciones públicas de vivienda",
+      "Categoría administrativa"
+    ],
+    "sct": [
+      "Secretaría de Comunicaciones y Transportes",
+      "Denominación que emplea la disposición"
+    ],
+    "aut_trans": [
+      "Autoridades competentes en transporte (art. 19 LGIPD)",
+      "Categoría administrativa"
+    ],
+    "emp_trans": [
+      "Empresas privadas (art. 19 LGIPD)",
+      "Categoría colectiva"
+    ],
+    "sedesol": [
+      "Secretaría de Desarrollo Social",
+      "Denominación que emplea la disposición"
+    ],
+    "inegi": [
+      "Instituto Nacional de Estadística y Geografía",
+      "Organismo público"
+    ],
+    "conade": [
+      "Comisión Nacional de Cultura Física y Deporte",
+      "Organismo federal"
+    ],
+    "dep_adapt": [
+      "Asociaciones deportivas nacionales de deporte adaptado",
+      "Categoría colectiva"
+    ],
+    "cultura": [
+      "Secretaría de Cultura",
+      "Dependencia federal"
+    ],
+    "turismo": [
+      "Secretaría de Turismo",
+      "Dependencia federal"
+    ],
+    "organismo172": [
+      "Organismo federal de asistencia social del artículo 172 LGS",
+      "Organismo identificado por remisión"
+    ],
+    "otras_inst": [
+      "Otras instituciones públicas (art. 180 LGS)",
+      "Categoría administrativa"
+    ],
+    "estado": [
+      "Estado mexicano (art. 63 LGE)",
+      "Sujeto colectivo estatal"
+    ],
+    "educativas": [
+      "Autoridades educativas, en su ámbito de competencia",
+      "Categoría administrativa"
+    ],
+    "empleadores": [
+      "Personas empleadoras",
+      "Categoría de sujetos privados o públicos"
+    ],
+    "representantes": [
+      "Representantes de las personas empleadoras",
+      "Categoría de sujetos"
+    ],
+    "med_preventiva": [
+      "Servicios de medicina preventiva del IMSS",
+      "Unidad o servicio institucional"
+    ],
+    "federacion": [
+      "Federación",
+      "Orden de gobierno"
+    ]
+  },
+  "mandatos": [
+    {
+      "id": "M01",
+      "ley": "236",
+      "articulo": "7",
+      "parte": "fr. III",
+      "funcion": "Formación",
+      "accion": "Elaborar e implementar programas de formación para la atención en salud",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Elaborar e implementar en coordinación",
+      "fin": "consentimiento libre e informado;",
+      "contexto": "La Secretaría de Salud promoverá",
+      "vinculos": "salud:T sep:C"
+    },
+    {
+      "id": "M02",
+      "ley": "236",
+      "articulo": "8",
+      "parte": "fr. I",
+      "funcion": "Asistencia social",
+      "accion": "Celebrar convenios para promover servicios de asistencia social",
+      "modalidad": "Facultad potestativa",
+      "inicio": "Promover los servicios de asistencia social",
+      "fin": "el país;",
+      "contexto": "El Consejo, los Gobiernos de las Entidades Federativas y de los Municipios podrán celebrar convenios con los sectores privado y social",
+      "vinculos": "conadis:T ent:T mun:T priv:P social:P"
+    },
+    {
+      "id": "M03",
+      "ley": "236",
+      "articulo": "10",
+      "parte": "párr. 1",
+      "funcion": "Información y clasificación",
+      "accion": "Emitir la Clasificación Nacional de Discapacidades",
+      "modalidad": "Encargo de actuación",
+      "inicio": "La Secretaría de Salud en coordinación",
+      "fin": "diseño de políticas públicas.",
+      "contexto": "",
+      "vinculos": "salud:T conadis:C"
+    },
+    {
+      "id": "M04",
+      "ley": "236",
+      "articulo": "10",
+      "parte": "párr. 2",
+      "funcion": "Certificación",
+      "accion": "Expedir el certificado de reconocimiento y calificación de discapacidad",
+      "modalidad": "Encargo de actuación",
+      "inicio": "El Sector Salud expedirá",
+      "fin": "con validez nacional.",
+      "contexto": "",
+      "vinculos": "sector_salud:T"
+    },
+    {
+      "id": "M05",
+      "ley": "236",
+      "articulo": "11",
+      "parte": "fr. II",
+      "funcion": "Inclusión laboral",
+      "accion": "Diseñar y evaluar políticas de inclusión laboral",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Diseñar, ejecutar, evaluar y promover políticas públicas",
+      "fin": "las personas con discapacidad;",
+      "contexto": "La Secretaría del Trabajo y Previsión Social promoverá",
+      "vinculos": "trabajo:T"
+    },
+    {
+      "id": "M06",
+      "ley": "236",
+      "articulo": "12",
+      "parte": "fr. I",
+      "funcion": "Educación inclusiva",
+      "accion": "Diseñar y evaluar los programas de educación especial e inclusiva",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Establecer en el Sistema Educativo Nacional",
+      "fin": "educación inclusiva de personas con discapacidad;",
+      "contexto": "La Secretaría de Educación Pública promoverá",
+      "vinculos": "sep:T"
+    },
+    {
+      "id": "M07",
+      "ley": "236",
+      "articulo": "16",
+      "parte": "fr. II",
+      "funcion": "Supervisión de accesibilidad",
+      "accion": "Supervisar la aplicación de disposiciones de accesibilidad en instalaciones",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Supervisará la aplicación de disposiciones",
+      "fin": "instalaciones públicas o privadas, y",
+      "contexto": "Para tales efectos, el Consejo realizará las siguientes acciones",
+      "vinculos": "conadis:T"
+    },
+    {
+      "id": "M08",
+      "ley": "236",
+      "articulo": "18",
+      "parte": "última oración",
+      "funcion": "Vivienda accesible",
+      "accion": "Facilitar el acceso a créditos o subsidios para la vivienda",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Las instituciones públicas de vivienda otorgarán",
+      "fin": "adaptación de vivienda.",
+      "contexto": "",
+      "vinculos": "vivienda:T"
+    },
+    {
+      "id": "M09",
+      "ley": "236",
+      "articulo": "19",
+      "parte": "fr. I",
+      "funcion": "Accesibilidad del transporte",
+      "accion": "Establecer mecanismos de coordinación para normas y programas de transporte accesible",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Establecer mecanismos de coordinación con autoridades competentes",
+      "fin": "terrestre y marítimo;",
+      "contexto": "La Secretaría de Comunicaciones y Transportes promoverá",
+      "vinculos": "sct:T aut_trans:C emp_trans:C"
+    },
+    {
+      "id": "M10",
+      "ley": "236",
+      "articulo": "21",
+      "parte": "fr. I",
+      "funcion": "Protección social",
+      "accion": "Establecer medidas de acceso a los programas de protección y desarrollo social",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Establecer medidas que garanticen el acceso",
+      "fin": "Desarrollo Social;",
+      "contexto": "La Secretaría de Desarrollo Social promoverá",
+      "vinculos": "sedesol:T"
+    },
+    {
+      "id": "M11",
+      "ley": "236",
+      "articulo": "23",
+      "parte": "párr. 1",
+      "funcion": "Información y clasificación",
+      "accion": "Desarrollar el Sistema Nacional de Información en Discapacidad",
+      "modalidad": "Encargo de actuación",
+      "inicio": "El Consejo en coordinación con el Instituto",
+      "fin": "en instalaciones públicas.",
+      "contexto": "",
+      "vinculos": "conadis:T inegi:C"
+    },
+    {
+      "id": "M12",
+      "ley": "236",
+      "articulo": "24",
+      "parte": "fr. II",
+      "funcion": "Deporte",
+      "accion": "Elaborar el Programa Nacional de Deporte Paralímpico y su presupuesto",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Elaborar con las asociaciones deportivas nacionales",
+      "fin": "y su presupuesto;",
+      "contexto": "La Comisión Nacional de Cultura Física y Deporte promoverá",
+      "vinculos": "conade:T dep_adapt:C"
+    },
+    {
+      "id": "M13",
+      "ley": "236",
+      "articulo": "25",
+      "parte": "fr. II",
+      "funcion": "Cultura",
+      "accion": "Impulsar facilidades de acceso a servicios culturales",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Impulsar que las personas con discapacidad",
+      "fin": "los servicios culturales, y",
+      "contexto": "La Secretaría de Cultura promoverá",
+      "vinculos": "cultura:T"
+    },
+    {
+      "id": "M14",
+      "ley": "236",
+      "articulo": "27",
+      "parte": "fr. I",
+      "funcion": "Turismo accesible",
+      "accion": "Establecer programas y normas de accesibilidad en infraestructura turística",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Establecer programas y normas a fin de que la infraestructura",
+      "fin": "accesibilidad universal;",
+      "contexto": "La Secretaría de Turismo promoverá",
+      "vinculos": "turismo:T"
+    },
+    {
+      "id": "M15",
+      "ley": "236",
+      "articulo": "42",
+      "parte": "fr. I",
+      "funcion": "Planeación",
+      "accion": "Coordinar y elaborar el Programa Nacional para el Desarrollo y la Inclusión",
+      "modalidad": "Atribución expresa",
+      "inicio": "Coordinar y elaborar el Programa Nacional",
+      "fin": "Personas con Discapacidad;",
+      "contexto": "el Consejo tendrá las siguientes atribuciones",
+      "vinculos": "conadis:T"
+    },
+    {
+      "id": "M16",
+      "ley": "215",
+      "articulo": "175",
+      "parte": "primer predicado",
+      "funcion": "Regulación",
+      "accion": "Establecer normas oficiales mexicanas sobre prevención y rehabilitación",
+      "modalidad": "Encargo de actuación",
+      "inicio": "La Secretaría de Salud establecerá",
+      "fin": "rehabilitación de las personas con discapacidad,",
+      "contexto": "",
+      "vinculos": "salud:T"
+    },
+    {
+      "id": "M17",
+      "ley": "215",
+      "articulo": "177",
+      "parte": "artículo",
+      "funcion": "Rehabilitación",
+      "accion": "Promover centros de rehabilitación y la disponibilidad de ayudas funcionales",
+      "modalidad": "Encargo coordinado por ámbitos",
+      "inicio": "La Secretaría de Salud a través del organismo",
+      "fin": "órtesis y ayudas funcionales.",
+      "contexto": "",
+      "vinculos": "salud:T ent:T organismo172:E"
+    },
+    {
+      "id": "M18",
+      "ley": "215",
+      "articulo": "180",
+      "parte": "artículo",
+      "funcion": "Accesibilidad de servicios",
+      "accion": "Promover facilidades para personas con discapacidad donde se presten servicios públicos",
+      "modalidad": "Encargo coordinado por ámbitos",
+      "inicio": "La Secretaría de Salud y los gobiernos",
+      "fin": "para las personas con discapacidad.",
+      "contexto": "",
+      "vinculos": "salud:T ent:T otras_inst:C"
+    },
+    {
+      "id": "M19",
+      "ley": "199",
+      "articulo": "63",
+      "parte": "artículo",
+      "funcion": "Educación inclusiva",
+      "accion": "Proporcionar oportunidades de desarrollar habilidades para la vida y la inclusión laboral",
+      "modalidad": "Encargo de actuación",
+      "inicio": "El Estado proporcionará",
+      "fin": "en la sociedad.",
+      "contexto": "",
+      "vinculos": "estado:T"
+    },
+    {
+      "id": "M20",
+      "ley": "199",
+      "articulo": "64",
+      "parte": "fr. II",
+      "funcion": "Educación inclusiva",
+      "accion": "Ofrecer formatos accesibles para la incorporación a los servicios educativos",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Ofrecer formatos accesibles",
+      "fin": "al servicio escolarizado;",
+      "contexto": "Las autoridades educativas, en el ámbito de su competencia",
+      "vinculos": "educativas:T"
+    },
+    {
+      "id": "M21",
+      "ley": "199",
+      "articulo": "65",
+      "parte": "fr. II",
+      "funcion": "Educación inclusiva",
+      "accion": "Garantizar el aprendizaje de Lengua de Señas Mexicana y español como segunda lengua",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Garantizar la adquisición y aprendizaje",
+      "fin": "discapacidad auditiva;",
+      "contexto": "las autoridades educativas, en el ámbito de su competencia",
+      "vinculos": "educativas:T"
+    },
+    {
+      "id": "M22",
+      "ley": "199",
+      "articulo": "65",
+      "parte": "fr. IV",
+      "funcion": "Ajustes razonables",
+      "accion": "Asegurar ajustes razonables para quienes los requieran",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Asegurar que se realicen ajustes razonables",
+      "fin": "aptitudes sobresalientes y/o trastornos;",
+      "contexto": "las autoridades educativas, en el ámbito de su competencia",
+      "vinculos": "educativas:T"
+    },
+    {
+      "id": "M23",
+      "ley": "173",
+      "articulo": "132",
+      "parte": "fr. XVI Bis",
+      "funcion": "Accesibilidad laboral",
+      "accion": "Contar con instalaciones accesibles en centros con más de 50 trabajadores",
+      "modalidad": "Obligación condicionada",
+      "inicio": "Contar, en los centros de trabajo que tengan más de 50 trabajadores",
+      "fin": "actividades de las personas con discapacidad;",
+      "contexto": "Son obligaciones de las personas empleadoras",
+      "vinculos": "empleadores:T"
+    },
+    {
+      "id": "M24",
+      "ley": "173",
+      "articulo": "133",
+      "parte": "fr. I",
+      "funcion": "No discriminación",
+      "accion": "Abstenerse de rechazar trabajadores por motivos discriminatorios, incluida la discapacidad",
+      "modalidad": "Prohibición con sujetos alternativos",
+      "inicio": "Negarse a aceptar trabajadores por razón",
+      "fin": "acto discriminatorio;",
+      "contexto": "Queda prohibido a las personas empleadoras o a sus representantes",
+      "vinculos": "empleadores:T representantes:T"
+    },
+    {
+      "id": "M25",
+      "ley": "126",
+      "articulo": "110",
+      "parte": "artículo",
+      "funcion": "Prevención y rehabilitación",
+      "accion": "Llevar a cabo programas de prevención y rehabilitación de la discapacidad",
+      "modalidad": "Encargo de actuación",
+      "inicio": "Con el propósito de proteger la salud",
+      "fin": "problemas médico-sociales.",
+      "contexto": "",
+      "vinculos": "med_preventiva:T"
+    },
+    {
+      "id": "M26",
+      "ley": "206",
+      "articulo": "52",
+      "parte": "fr. III",
+      "funcion": "Movilidad accesible",
+      "accion": "Regular los requisitos para obtener la licencia en igualdad de condiciones",
+      "modalidad": "Encargo a tres órdenes de gobierno",
+      "inicio": "Un apartado específico con los requisitos",
+      "fin": "en igualdad de condiciones, y",
+      "contexto": "La Federación, las entidades federativas y los municipios, emitirán las disposiciones",
+      "vinculos": "federacion:T ent:T mun:T"
+    },
+    {
+      "id": "M27",
+      "ley": "206",
+      "articulo": "68",
+      "parte": "fr. XVIII",
+      "funcion": "Accesibilidad del transporte",
+      "accion": "Impulsar el acceso al transporte público de pasajeros y la movilidad incluyente",
+      "modalidad": "Atribución expresa",
+      "inicio": "Impulsar la accesibilidad e inclusión",
+      "fin": ";",
+      "contexto": "Corresponde a los municipios las siguientes atribuciones",
+      "vinculos": "mun:T"
+    },
+    {
+      "id": "M28",
+      "ley": "215",
+      "articulo": "175",
+      "parte": "segundo predicado",
+      "funcion": "Supervisión",
+      "accion": "Coordinar, supervisar y evaluar el cumplimiento de esas normas",
+      "modalidad": "Encargo de actuación",
+      "inicio": "coordinará, supervisará y evaluará",
+      "fin": "que persigan estos fines.",
+      "contexto": "La Secretaría de Salud",
+      "vinculos": "salud:T"
+    }
+  ],
+  "control_sin_actor": {
+    "ley": "109",
+    "articulo": "3",
+    "parte": "primer párrafo",
+    "inicio": "Las disposiciones de esta Ley deberán aplicarse",
+    "fin": "violencias de género.",
+    "razon": "El principio de inclusión comprende la discapacidad. Este párrafo no individualiza al sujeto de una actuación concreta. Los sujetos de los párrafos posteriores están ligados a otros predicados."
+  }
+}

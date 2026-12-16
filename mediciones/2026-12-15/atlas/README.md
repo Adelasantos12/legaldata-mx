@@ -4,9 +4,15 @@
 
 [atlas_remisiones_2026-12-15.pdf](atlas_remisiones_2026-12-15.pdf) contiene catorce láminas vectoriales, una federal, una de discapacidad y una por cada sector de origen.
 
+## Actores, responsabilidades y Gephi
+
+El atlas incluye una [red de actores y responsabilidades en discapacidad](https://adelasantos12.github.io/legaldata-mx/actores/), con 28 disposiciones de acción, 27 actores o categorías y 45 participaciones. Los pasajes se vinculan con el artículo congelado y su página. Los pesos verbales, modales y de rol se contrastan en ocho escenarios. La segunda vista identifica las menciones nominales de 22 dependencias en el conjunto de 315 ordenamientos. [Método, algoritmo y controles](actores/README.md).
+
+La vista de remisiones abre en círculo por sector. Se puede recuperar la geometría previa con «Por conexiones o por modo». La página exporta la selección a GEXF. Los grafos completos incluyen posiciones, colores y atributos compatibles con [Gephi de escritorio y Gephi Lite](gephi/).
+
 ## Cómo leer una conexión
 
-Una flecha sale de la ley citante y llega a la ley citada. El color representa la materia asignada a cada ordenamiento. En la representación de leyes, el grosor indica cuántos artículos distintos de la ley de origen citan a la ley de destino. La posición en pantalla facilita la lectura. La vista de dos modos representa los artículos mediante rombos y los ordenamientos citados mediante círculos. Su disposición en dos bandas permite distinguir los tipos de nodo.
+Una flecha sale de la ley citante y llega a la ley citada. El color representa la materia asignada a cada ordenamiento. En la representación de leyes, el grosor indica cuántos artículos distintos de la ley de origen citan a la ley de destino. La posición en pantalla facilita la lectura. La vista de dos modos representa los artículos mediante rombos y los ordenamientos citados mediante círculos. El diseño circular usa dos anillos para distinguir los modos. La opción por conexiones o por modo recupera la disposición previa en dos bandas.
 
 El panel permite buscar una ley por título, identificador o sigla del archivo. Al seleccionar una ley se pueden consultar sus remisiones salientes y entrantes. Al seleccionar una dirección aparecen todos los artículos que la sustentan, el número de menciones, la primera página de cada artículo que contiene la cita y el Markdown congelado. La vista de discapacidad también muestra los pasajes de sus 42 menciones. En el mapa federal se pueden ordenar las leyes por número de leyes citantes o por intermediación entre sectores.
 
